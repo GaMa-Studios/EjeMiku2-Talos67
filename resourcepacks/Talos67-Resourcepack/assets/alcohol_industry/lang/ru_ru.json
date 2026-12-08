@@ -1,0 +1,90 @@
+{
+  "itemGroup.alcohol_industry": "Алкогольная индустрия",
+
+  "block.alcohol_industry.alcohol_boiler": "Алкогольный котёл",
+
+  "item.alcohol_industry.glass_tube": "Стеклянная трубка",
+  "item.alcohol_industry.temperature_controller": "Контроллер температуры",
+
+  "fluid_type.alcohol_industry.alcohol_base_fluid": "Алкогольная основа",
+  "item.alcohol_industry.alcohol_base_bucket": "Ведро алкогольной основы",
+  "item.alcohol_industry.alcohol_base": "Бутылка алкогольной основы",
+  "block.alcohol_industry.alcohol_base_fluid_block": "Алкогольная основа",
+
+  "fluid_type.alcohol_industry.beer": "Пиво",
+  "item.alcohol_industry.beer_bucket": "Ведро пива",
+  "item.alcohol_industry.beer": "Бутылка пива",
+  "block.alcohol_industry.beer_block": "Пиво",
+
+  "fluid_type.alcohol_industry.vodka": "Водка",
+  "item.alcohol_industry.vodka_bucket": "Ведро водки",
+  "item.alcohol_industry.vodka": "Бутылка водки",
+  "block.alcohol_industry.vodka_block": "Водка",
+
+  "fluid_type.alcohol_industry.whiskey": "Виски",
+  "item.alcohol_industry.whiskey_bucket": "Ведро виски",
+  "item.alcohol_industry.whiskey": "Бутылка виски",
+  "block.alcohol_industry.whiskey_block": "Виски",
+
+  "fluid_type.alcohol_industry.tequila": "Текила",
+  "item.alcohol_industry.tequila_bucket": "Ведро текилы",
+  "item.alcohol_industry.tequila": "Бутылка текилы",
+  "block.alcohol_industry.tequila_block": "Текила",
+
+  "alcohol_industry.goggles.alcohol_boiler": "Информация об алкогольном котле:",
+  "alcohol_industry.goggles.alcohol_boiler.input": "Входной резервуар:",
+  "alcohol_industry.goggles.alcohol_boiler.input_empty": "Входной резервуар: пусто",
+  "alcohol_industry.goggles.alcohol_boiler.output": "Выходной резервуар:",
+  "alcohol_industry.goggles.alcohol_boiler.output_empty": "Выходной резервуар: пусто",
+  "alcohol_industry.goggles.alcohol_boiler.processing": "Обработка:",
+  "alcohol_industry.goggles.alcohol_boiler.heat": "Уровень нагрева:",
+
+  "fluid_type.alcohol_industry.apple_juice": "Яблочный сок",
+  "item.alcohol_industry.apple_juice_bucket": "Ведро яблочного сока",
+  "block.alcohol_industry.apple_juice_block": "Яблочный сок",
+
+  "fluid_type.alcohol_industry.fermented_apple_juice": "Сброженный яблочный сок",
+  "item.alcohol_industry.fermented_apple_juice_bucket": "Ведро сброженного яблочного сока",
+  "block.alcohol_industry.fermented_apple_juice_block": "Сброженный яблочный сок",
+
+  "fluid_type.alcohol_industry.rum": "Ром",
+  "item.alcohol_industry.rum_bucket": "Ведро рома",
+  "item.alcohol_industry.rum": "Бутылка рома",
+  "block.alcohol_industry.rum_block": "Ром",
+
+  "fluid_type.alcohol_industry.cider": "Сидр",
+  "item.alcohol_industry.cider_bucket": "Ведро сидра",
+  "item.alcohol_industry.cider": "Бутылка сидра",
+  "block.alcohol_industry.cider_block": "Сидр",
+
+  "block.alcohol_industry.fermentation_barrel": "Бочка для брожения",
+  "item.alcohol_industry.fermentation_barrel": "Бочка для брожения",
+
+  "alcohol_industry.goggles.fermentation_barrel": "Информация о бочке для брожения:",
+  "alcohol_industry.goggles.fermentation_barrel.contents": "Содержимое:",
+  "alcohol_industry.goggles.fermentation_barrel.fermenting": "Брожение:",
+  "alcohol_industry.goggles.fermentation_barrel.empty": "Пусто",
+
+  "alcohol_industry.jei.alcohol_boiling": "Кипячение алкоголя",
+  "alcohol_industry.jei.alcohol_boiling.info": "Требование к нагреву: %s",
+
+  "fluid_type.alcohol_industry.apple_wine": "Яблочное вино",
+  "item.alcohol_industry.apple_wine_bucket": "Ведро яблочного вина",
+  "item.alcohol_industry.apple_wine": "Бутылка яблочного вина",
+  "block.alcohol_industry.apple_wine_block": "Яблочное вино",
+
+  "alcohol_industry.goggles.fermentation_barrel.stage1": "→ Сброженный яблочный сок",
+  "alcohol_industry.goggles.fermentation_barrel.stage2": "→ Яблочное вино",
+
+  "alcohol_industry.jei.fermentation": "Бочка для брожения",
+
+  "block.alcohol_industry.juice_press": "Пресс для сока",
+  "item.alcohol_industry.juice_press": "Пресс для сока",
+
+  "alcohol_industry.goggles.juice_press": "Информация о прессе для сока:",
+  "alcohol_industry.goggles.juice_press.input": "Вход:",
+  "alcohol_industry.goggles.juice_press.no_input": "Нет входных ресурсов",
+  "alcohol_industry.goggles.juice_press.output": "Сок:",
+
+  "alcohol_industry.jei.juice_press": "Пресс для сока"
+}
