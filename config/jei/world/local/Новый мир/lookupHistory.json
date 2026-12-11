@@ -1,5 +1,10 @@
 [
   {"version":1},
+  {"ingredient":{"id":"ftbquests:missing_item","components":"{\"ftbquests:missing_item\":\"aquamirae:oxygen_tank\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"loconautics:industrial_iron_sheet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_high_seas:rudder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createnuclear:reinforced_glass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:iron_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:sentry_armor_trim_smithing_template"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"aquamirae:ship_graveyard_echo"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"alexsmobs:banana_slug_slime_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},

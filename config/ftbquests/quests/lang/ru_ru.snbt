@@ -1,0 +1,673 @@
+{
+	chapter.001F56BF44587BE1.chapter_subtitle: ["Механика, латунь и первые машины"]
+	chapter.001F56BF44587BE1.title: "Create: основы"
+	chapter.00CD84D11DB17E41.chapter_subtitle: ["Biomancy: плоть, биокузница, сыворотки"]
+	chapter.00CD84D11DB17E41.title: "Биомантия"
+	chapter.0128F6238F6E57CF.chapter_subtitle: ["Create Submarine, High Seas и Abyss"]
+	chapter.0128F6238F6E57CF.title: "Подводные технологии"
+	chapter.04B06309AEB1B25D.chapter_subtitle: ["Create Nuclear: свинец, сталь, уран, реактор"]
+	chapter.04B06309AEB1B25D.title: "Атомная эра"
+	chapter.05814498704808AD.chapter_subtitle: ["Aquaculture, Farmer's/Oceans/Crabber's/Aquaculture Delight, Alcohol Industry"]
+	chapter.05814498704808AD.title: "Рыбалка и кухня"
+	chapter.07B099B7ED0FF75F.chapter_subtitle: ["Create Big Cannons, Create Radar, Create Optical"]
+	chapter.07B099B7ED0FF75F.title: "Пушки, радары, оптика"
+	chapter.09728FD7DC5394DD.chapter_subtitle: ["Старт: как устроен мир, биомы и ресурсы"]
+	chapter.09728FD7DC5394DD.title: "Океанический мир"
+	chapter.09C93A52E40992F1.chapter_subtitle: ["Корабли-призраки, ледяной лабиринт и оружие бездны"]
+	chapter.09C93A52E40992F1.title: "Aquamirae"
+	chapter.0BA916B2363F9C71.chapter_subtitle: ["Loconautics, Let It Walk, Octo Arms, Magneutica"]
+	chapter.0BA916B2363F9C71.title: "Паровозы, ходоки, левитация"
+	chapter.0D38D07CED334113.chapter_subtitle: ["Create Ore Excavation и Create Diesel Generators"]
+	chapter.0D38D07CED334113.title: "Жилы и нефть"
+	chapter.0F668ADF4E0100F5.chapter_subtitle: ["Материалы наших подводных биомов и бездны"]
+	chapter.0F668ADF4E0100F5.title: "Alex's Caves и Mobs в океане"
+	quest.0005A013A2035475.title: "Элерий бездны"
+	quest.0014A4E138987513.quest_desc: ["Крафт: loconautics:industrial_iron_sheet, iron_ingot"]
+	quest.0014A4E138987513.title: "Промышленная труба"
+	quest.001BFD736552FBD5.quest_desc: ["Крафт: create:mechanical_pump, create:propeller, copper_block"]
+	quest.001BFD736552FBD5.title: "Водомётный движитель"
+	quest.0020A175504A6F01.title: "Металлическая стружка"
+	quest.00263078EEFC0843.title: "Серная пыль"
+	quest.0043E9C5B3744F07.quest_desc: ["Падает с утопленников."]
+	quest.0043E9C5B3744F07.title: "Раковина наутилуса"
+	quest.0047A587151940AB.quest_desc: ["Токсичная рыба Серных глубин."]
+	quest.0047A587151940AB.title: "Радгилл"
+	quest.005B77733AB7D45B.quest_desc: ["Рецепт (bio_brewing): biomancy:decaying_additive, biomancy:healing_additive"]
+	quest.005B77733AB7D45B.title: "Очищающая сыворотка"
+	quest.00716265A04FDDC7.title: "Шаблон Ужаса"
+	quest.009AE200DD27234B.quest_desc: ["Рецепт (smithing_transform): template:netherite_upgrade_smithing_template, base:tentaworks:copper_tentacle_rig, addition:#c:ingots/netherite"]
+	quest.009AE200DD27234B.title: "Незеритовая рука-щупальце"
+	quest.00AB2416EEE29CFF.quest_desc: ["Крафт: create:brass_casing, redstone"]
+	quest.00AB2416EEE29CFF.title: "Контроллер огня"
+	quest.00D42D89B7184141.quest_desc: ["Крафт: create:industrial_iron_block, create:redstone_link, loconautics:boiler_tubes"]
+	quest.00D42D89B7184141.title: "Тележка котла"
+	quest.00D8AAC2BE0BF0F7.title: "Червь-наживка"
+	quest.00DD6F56A5EF3E51.quest_desc: ["Крафт: loconautics:industrial_iron_sheet, barrel"]
+	quest.00DD6F56A5EF3E51.title: "Промышленный бак"
+	quest.00E1D1AE7B6B9053.quest_desc: ["Рецепт (mechanical_crafting): create:content_observer, create:electron_tube, create:item_vault, createnuclear:reactor_casing, nether_star, netherite_ingot"]
+	quest.00E1D1AE7B6B9053.title: "Контроллер"
+	quest.00EC79220ED444D3.quest_desc: ["Работает как нож на разделочной доске Farmer's Delight."]
+	quest.00EC79220ED444D3.title: "Филейный нож"
+	quest.010000482FE0D731.quest_desc: ["Крафт: #createbigcannons:gunpowder, create:andesite_casing, create:piston_extension_pole"]
+	quest.010000482FE0D731.title: "Заряжающий"
+	quest.012FDD803316B997.quest_desc: ["Крафт: #c:ingots/zinc, create:andesite_alloy, create:mechanical_bearing"]
+	quest.012FDD803316B997.title: "Подшипник качалки"
+	quest.01434E0B3B911741.title: "Взирающая жемчужина"
+	quest.014CB287015ACFE7.quest_desc: [
+		"Добываются при разделке мобов и сборе плоти."
+		"Рецепт (decomposing): mutton"
+	]
+	quest.014CB287015ACFE7.title: "Кусочки плоти"
+	quest.0162DA3D800F1223.quest_desc: ["Крафт: create:brass_casing, create:electron_tube, crafting_table"]
+	quest.0162DA3D800F1223.title: "Механический крафтер"
+	quest.0164DF0988E06B6B.quest_desc: ["Крафт: #loconautics:plated_boiler_bodies, create:andesite_alloy"]
+	quest.0164DF0988E06B6B.title: "Корпус котла"
+	quest.0165371F1BE6D695.quest_desc: [
+		"Добывается из руды."
+		"Крафт: #c:raw_storage_blocks/lead"
+	]
+	quest.0165371F1BE6D695.title: "Сырой свинец"
+	quest.016546A52AF4F7F7.title: "Руна бури"
+	quest.0181ECF827744099.quest_desc: [""]
+	quest.0181ECF827744099.title: "Добро пожаловать в океан"
+	quest.018E381CD65198CB.quest_desc: ["Крафт: #biomancy:raw_meats, #c:claws, biomancy:living_flesh, slime_ball"]
+	quest.018E381CD65198CB.title: "Биокузница"
+	quest.01A6E532DA245847.quest_desc: ["Рецепт (decomposing): quartz"]
+	quest.01A6E532DA245847.title: "Фрагменты самоцветов"
+	quest.01B0485FBCE21709.quest_desc: ["Рецепт (sequenced_assembly): tinted_glass"]
+	quest.01B0485FBCE21709.title: "Поляризационный фильтр"
+	quest.01B8FF73E271EC17.quest_desc: ["Крафт: #c:buckets/water, #c:ingots/iron, brick, wooden_shovel"]
+	quest.01B8FF73E271EC17.title: "Кастрюля"
+	quest.01CC4E1054B029F9.title: "Плавник"
+	quest.01D36357A9F98B97.quest_desc: ["Крафт: create_submarine:phycological_membrane, blue_wool"]
+	quest.01D36357A9F98B97.title: "Поплавок"
+	quest.01D364D942A5CA31.quest_desc: ["Крафт: #c:plates/brass, #c:storage_blocks/brass, create:andesite_alloy, create:fluid_pipe, create:steam_engine, flint_and_steel"]
+	quest.01D364D942A5CA31.title: "Огромный дизельный двигатель"
+	quest.01DF393B78247285.quest_desc: [
+		"Биотопливо и этанол из растительного сырья."
+		"Крафт: #c:barrels/wooden, create:andesite_alloy"
+	]
+	quest.01DF393B78247285.title: "Ферментатор"
+	quest.01E2DBC1BD5C48C7.quest_desc: ["Океанский аналог Токсичных пещер: сера, радрок, кислотные лужи и гейзеры."]
+	quest.01E2DBC1BD5C48C7.title: "Серные глубины"
+	quest.01E3F44179DA0CBB.quest_desc: ["Крафт: #c:ingots/iron, create:andesite_casing, create:fluid_pipe, create:piston_extension_pole"]
+	quest.01E3F44179DA0CBB.title: "Расточной станок"
+	quest.01FA4BBEE0F8CA07.quest_desc: ["Рецепт (filling): fluid:alcohol_industry:rum, glass_bottle"]
+	quest.01FA4BBEE0F8CA07.title: "Ром"
+	quest.01FD9EC0157A8E83.title: "Морская похлёбка"
+	quest.02038FEBD0AC0B03.title: "Жемчужный блок"
+	quest.0238E10734F71CD3.quest_desc: ["Рецепт (sequenced_assembly): #create:sleepers"]
+	quest.0238E10734F71CD3.title: "Рельсы"
+	quest.02451AB7AAD2CC2B.title: "Сом (ведро)"
+	quest.02457CF7BBBE5C33.quest_desc: ["Крафт: create:precision_mechanism, loconautics:industrial_iron_sheet"]
+	quest.02457CF7BBBE5C33.title: "Манометр"
+	quest.0263D270C079D757.quest_desc: ["Крафт: nether_star, obsidian, soul_soil"]
+	quest.0263D270C079D757.title: "Обогащённая почва душ"
+	quest.026FBA83D6558211.quest_desc: ["Крафт: #c:ingots/iron, #createbigcannons:dusts_redstone, #createbigcannons:gems_quartz, iron_bars"]
+	quest.026FBA83D6558211.title: "Неконтактный взрыватель"
+	quest.0277FA696A1F49EF.title: "Запечённый шипорыб"
+	quest.027F08E95347F8FB.quest_desc: ["Рецепт (sequenced_assembly): create:piston_extension_pole"]
+	quest.027F08E95347F8FB.title: "Привод"
+	quest.028C7ACDC9F45303.title: "Клык удильщика"
+	quest.0290136638D7739F.quest_desc: [
+		"Выплавка в печи."
+		"Крафт: #c:storage_blocks/lead"
+	]
+	quest.0290136638D7739F.title: "Свинцовый слиток"
+	quest.029A99978114FB27.quest_desc: ["Крафт: create:andesite_casing, create:zinc_ingot, create_optical:optical_device, create_optical:zinc_coil"]
+	quest.029A99978114FB27.title: "Голографический источник"
+	quest.02A08FDCE8CB098D.quest_desc: ["Крафт: #loconautics:plated_fireboxes, create:andesite_alloy"]
+	quest.02A08FDCE8CB098D.title: "Топка (андезит)"
+	quest.02CFF3E492565FF5.quest_desc: ["Крафт: create:railway_casing, compass"]
+	quest.02CFF3E492565FF5.title: "Станция"
+	quest.02E5942701FED7E1.quest_desc: ["Крафт: create:white_sail, string"]
+	quest.02E5942701FED7E1.title: "Белый парус"
+	quest.02E5ED36FB288773.quest_desc: [
+		"Уран добывается из руды. Радиоактивен, нужна защита."
+		"Крафт: #c:raw_storage_blocks/uranium"
+	]
+	quest.02E5ED36FB288773.title: "Сырой уран"
+	quest.030F6DB2B7536C19.quest_desc: ["Рецепт (sequenced_assembly): create:iron_sheet"]
+	quest.030F6DB2B7536C19.title: "Промышленное железо"
+	quest.033487DA1FD208F3.title: "Радрок"
+	quest.034D6DEC1F7BC557.quest_desc: ["Добывается из руды в радроке Серных глубин. Облучает при ношении."]
+	quest.034D6DEC1F7BC557.title: "Уран Alex's Caves"
+	quest.03719BF1BA7BFDC7.quest_desc: ["Рецепт (mechanical_crafting): createnuclear:enriched_yellowcake"]
+	quest.03719BF1BA7BFDC7.title: "Урановый стержень"
+	quest.03750E310EB0764B.quest_desc: ["Рецепт (sequenced_assembly): glass_pane"]
+	quest.03750E310EB0764B.title: "Зеркало"
+	quest.038C7C8C87447F23.quest_desc: ["Крафт: #c:stones, create:andesite_casing, create:cogwheel"]
+	quest.038C7C8C87447F23.title: "Жёрнов"
+	quest.039408A390C09FF3.quest_desc: ["Крафт: alcohol_industry:glass_tube, alcohol_industry:temperature_controller, create:fluid_tank, copper_ingot"]
+	quest.039408A390C09FF3.title: "Перегонный куб"
+	quest.039A5A19B14BB1AB.quest_desc: ["Крафт: create:electron_tube, create:industrial_iron_block, lightning_rod"]
+	quest.039A5A19B14BB1AB.title: "Приёмник радара"
+	quest.03A9AB1130DB0677.quest_desc: ["Рецепт (cooking): crabbersdelight:crab"]
+	quest.03A9AB1130DB0677.title: "Варёный краб"
+	quest.03AA6CA2BC395C73.quest_desc: ["Крафт: createdieselgenerators:crude_oil_bucket, gravel, sand"]
+	quest.03AA6CA2BC395C73.title: "Асфальт"
+	quest.03C67142FC29098F.quest_desc: ["Редкая добыча. Выпадает с некоторых мобов."]
+	quest.03C67142FC29098F.title: "Тяжёлая кость"
+	quest.03CF99BB2D490BA5.quest_desc: ["Крафт: #planks, stick"]
+	quest.03CF99BB2D490BA5.title: "Разделочная доска"
+	quest.03D51FEC19B7969D.quest_desc: ["Крафт: create:iron_sheet, chain, iron_block, iron_ingot"]
+	quest.03D51FEC19B7969D.title: "Якорь"
+	quest.03DA1E647F25F527.title: "Поножи бездны"
+	quest.03F36DABDF45A4DD.quest_desc: ["Подземелье призмарина и морских фонарей. Охраняют стражи."]
+	quest.03F36DABDF45A4DD.title: "Призмариновое подземелье"
+	quest.03FAE1C6AC8C291D.quest_desc: ["Крафт: #c:storage_blocks/steel"]
+	quest.03FAE1C6AC8C291D.title: "Сталь"
+	quest.03FB1AA727AEDB5B.quest_desc: ["Для окон лодки. Рецепт усложнён: 4 стекла за 4 осколка морского стекла, железо и кристаллы призмарина."]
+	quest.03FB1AA727AEDB5B.title: "Глубинное стекло"
+	quest.03FB3EB65E58C50F.title: "Компас эха"
+	quest.0402859AB5FCFFF9.quest_desc: ["Рецепт (bio_forging): biomancy:bile, biomancy:elastic_fibers, biomancy:hormone_secretion, biomancy:living_flesh, biomancy:tough_fibers"]
+	quest.0402859AB5FCFFF9.title: "Хризалида"
+	quest.041396FBDBD38743.quest_desc: ["Крафт: create:copper_casing, create:fluid_pipe, chain"]
+	quest.041396FBDBD38743.title: "Скважина"
+	quest.041B51BEB0D73307.quest_desc: ["Редкая находка в Кристальной полости."]
+	quest.041B51BEB0D73307.title: "Кристаллизованная слизь"
+	quest.0431A8A676ADB5C9.quest_desc: ["Янтарный риф"]
+	quest.0431A8A676ADB5C9.title: "Янтарная диковинка"
+	quest.043796084B9D8051.quest_desc: ["Крафт: create:andesite_casing, create:iron_sheet, create:shaft, create_optical:optical_device"]
+	quest.043796084B9D8051.title: "Фокусёр луча"
+	quest.043BADD0DB4CBE01.quest_desc: ["Рецепт (mechanical_crafting): #c:plates/brass, #c:storage_blocks/brass, create:brass_casing, create:brass_tunnel, create:copper_casing, create:electron_tube, create:mechanical_drill"]
+	quest.043BADD0DB4CBE01.title: "Буровая машина"
+	quest.044A6AC81646E163.quest_desc: ["Крафт: create:brass_ingot, create:transmitter, amethyst_shard"]
+	quest.044A6AC81646E163.title: "Бинокль"
+	quest.046F6CCF7C683497.quest_desc: ["Крафт: create:propeller, create:shaft, copper_ingot"]
+	quest.046F6CCF7C683497.title: "Морской глайдер"
+	quest.0474D0A0C360A11B.quest_desc: ["Крафт: biomancy:smooth_primal_flesh_slab"]
+	quest.0474D0A0C360A11B.title: "Гладкая плоть"
+	quest.0475F9C3F1614F27.quest_desc: ["Рецепт (deploying): createnuclear:reactor_casing, hopper"]
+	quest.0475F9C3F1614F27.title: "Приём стержней"
+	quest.047B3AE03B21299F.title: "Сапоги бездны"
+	quest.04843EC211BC9B9B.quest_desc: ["Рецепт (mechanical_crafting): createnuclear:reactor_casing, clock, note_block, repeater"]
+	quest.04843EC211BC9B9B.title: "Сигнализация"
+	quest.04880545FC69AE47.quest_desc: [
+		"Хранит найденные жилы."
+		"Крафт: #c:chests, #c:gems/amethyst, map, writable_book"
+	]
+	quest.04880545FC69AE47.title: "Атлас жил"
+	quest.049FD199FA8BF1E7.quest_desc: ["Рецепт (bio_brewing): biomancy:regenerative_fluid"]
+	quest.049FD199FA8BF1E7.title: "Лечебная присадка"
+	quest.04A0F67CB6A2B3D3.quest_desc: ["Крафт: #c:ingots/klaxium, #c:plates/klaxium"]
+	quest.04A0F67CB6A2B3D3.title: "Стопа"
+	quest.04B211DF763A34E3.quest_desc: [
+		"Нужен для промывки и катализа."
+		"Крафт: create:andesite_casing, create:propeller, create:shaft"
+	]
+	quest.04B211DF763A34E3.title: "Заключённый вентилятор"
+	quest.04B3692143617039.quest_desc: ["Крафт: create:propeller, blast_furnace, lever"]
+	quest.04B3692143617039.title: "Лодочный двигатель"
+	quest.04BBAD7DCCF533BD.quest_desc: ["Крафт: #c:nuggets/iron, #c:plates/iron, create:andesite_casing, create:piston_extension_pole"]
+	quest.04BBAD7DCCF533BD.title: "Сборщик орудий"
+	quest.04C264D981C8F105.title: "Металлолом"
+	quest.04C3ABB37D13FAC7.quest_desc: [
+		"Ядро подводной лодки."
+		"Крафт: #planks, create:crafter_slot_cover, create:transmitter"
+	]
+	quest.04C3ABB37D13FAC7.title: "Командная рубка"
+	quest.04ED50654171DB99.quest_desc: ["Крафт: #c:storage_blocks/thorium"]
+	quest.04ED50654171DB99.title: "Торий"
+	quest.05049BC24E02560F.quest_desc: ["Крафт: #c:ingots/copper, create:andesite_alloy"]
+	quest.05049BC24E02560F.title: "Водолазный нагрудник"
+	quest.05118E5A33406D61.title: "Алый неодимовый слиток"
+	quest.0524F344BBECCB05.quest_desc: ["Рецепт (mechanical_crafting): #c:ingots/zinc, #c:plates/iron, create:andesite_alloy, create:shaft"]
+	quest.0524F344BBECCB05.title: "Кривошип"
+	quest.052580A72008F3F7.quest_desc: ["Рецепт (mechanical_crafting): #c:plates/copper, create:brass_casing, create:copper_backtank, create:precision_mechanism, tentaworks:tentacle"]
+	quest.052580A72008F3F7.title: "Медная рука-щупальце"
+	quest.052A48B071419C29.quest_desc: ["Крафт: create:brass_sheet, create:sturdy_sheet, magneutica:gravity_plate"]
+	quest.052A48B071419C29.title: "Подъёмник-ховер"
+	quest.05320F147E23FE19.quest_desc: [
+		"Подводная жизнедеятельность: кислород от электролизёра."
+		"Крафт: create:electron_tube, create:item_drain, create:nozzle, create:propeller, create:redstone_link"
+	]
+	quest.05320F147E23FE19.title: "Диффузор кислорода"
+	quest.0535FEE81C16FE95.quest_desc: ["Рецепт (decomposing): #c:feathers"]
+	quest.0535FEE81C16FE95.title: "Прочные волокна"
+	quest.0543A93B3B66DE95.quest_desc: ["Рецепт (filling): fluid:alcohol_industry:cider, glass_bottle"]
+	quest.0543A93B3B66DE95.title: "Сидр"
+	quest.054CACA56737A8B7.quest_desc: ["Крафт: #c:ingots/brass, #c:ingots/lead"]
+	quest.054CACA56737A8B7.title: "Ботинки"
+	quest.0558917307E88851.quest_desc: ["Крафт: create:andesite_casing, create:shaft, create_optical:copper_coil, create_optical:optical_device"]
+	quest.0558917307E88851.title: "Оптический приёмник"
+	quest.056A3AE42B8BCA15.quest_desc: ["Рецепт (decomposing): #c:feathers"]
+	quest.056A3AE42B8BCA15.title: "Минеральные фрагменты"
+	quest.0572721EE4457C8F.quest_desc: ["Рецепт (mechanical_crafting): #c:ingots/copper, create:andesite_alloy, create:fluid_pipe, create:precision_mechanism"]
+	quest.0572721EE4457C8F.title: "Картофельная пушка"
+	quest.0573204FDB91D1E1.quest_desc: ["Рецепт (pressing): #c:ingots/klaxium"]
+	quest.0573204FDB91D1E1.title: "Лист клаксиума"
+	quest.05764FCC7037C4E9.title: "Послание в бутылке"
+	quest.05C1226E0CE2564D.quest_desc: ["Жидкость: получается в дистилляторе из нефти. Откройте таблицу и поставьте галочку, когда получите первый дизель (канистра или бак)."]
+	quest.05C1226E0CE2564D.title: "Дизель"
+	quest.05C7143BB41A76E3.quest_desc: ["Базальтовые столбы, дымоходы, магма и незерак на дне."]
+	quest.05C7143BB41A76E3.title: "Термальные глубины"
+	quest.05E625DAAF8F1991.quest_desc: ["Крафт: biomancy:primal_flesh_slab"]
+	quest.05E625DAAF8F1991.title: "Первичная плоть"
+	quest.05F706A0EB737A7F.quest_desc: ["Крафт: #c:ingots/zinc, create:andesite_alloy, dried_kelp"]
+	quest.05F706A0EB737A7F.title: "Голова качалки"
+	quest.05FC599E43402BC1.quest_desc: ["Крафт: #c:ingots/klaxium, create:shaft, let_it_walk:klaxium_casing, let_it_walk:stabilization_module"]
+	quest.05FC599E43402BC1.title: "Ядро ходока"
+	quest.061F2671BC38099B.title: "Оксигелий"
+	quest.06210DDB63F5B0ED.quest_desc: ["Крафт: create:andesite_alloy, create:andesite_casing"]
+	quest.06210DDB63F5B0ED.title: "Депо"
+	quest.062A658BEE1E9D9D.quest_desc: ["Крафт: #planks, create:shaft"]
+	quest.062A658BEE1E9D9D.title: "Большая шестерёнка"
+	quest.0639A8FB66D9B73D.quest_desc: ["Подземный коралловый сад."]
+	quest.0639A8FB66D9B73D.title: "Коралловый грот"
+	quest.063A76E10961B101.quest_desc: [
+		"Глубокие слои требуют декомпрессии."
+		"Крафт: #c:glass_blocks, create:copper_sheet, create:mechanical_pump"
+	]
+	quest.063A76E10961B101.title: "Декомпрессионная камера"
+	quest.0645308AB0E3A967.quest_desc: ["Рецепт (deploying): create:fluid_pipe, createnuclear:reactor_casing"]
+	quest.0645308AB0E3A967.title: "Подача жидкости"
+	quest.064F13A4B2B7EDFF.title: "Трезубец бури"
+	quest.065E9B077F077ABD.quest_desc: ["Крафт: #c:plates/brass, create:andesite_alloy, createdieselgenerators:diesel_engine, polished_blackstone_slab"]
+	quest.065E9B077F077ABD.title: "Большой дизельный двигатель"
+	quest.0670D37A2E8F135B.quest_desc: ["Рецепт (bio_forging): biomancy:bone_fragments, biomancy:exotic_dust, biomancy:flesh_bits, biomancy:living_flesh, biomancy:tough_fibers"]
+	quest.0670D37A2E8F135B.title: "Биолаборатория"
+	quest.067108E4EADC87FF.quest_desc: ["Крафт: #c:plates/copper, create:cogwheel, create:copper_casing, create:precision_mechanism, createdieselgenerators:chemical_sprayer"]
+	quest.067108E4EADC87FF.title: "Химическая турель"
+	quest.06836CAECEFA3B4B.quest_desc: ["Полосы галенита на дне Магнитных пучин."]
+	quest.06836CAECEFA3B4B.title: "Галенит"
+	quest.0684C62B49AAF4B9.title: "Треножная рыба"
+	quest.069CEB384B1E6A1F.quest_desc: ["Крафт: create:analog_lever, create:electron_tube, let_it_walk:klaxium_casing"]
+	quest.069CEB384B1E6A1F.title: "Пульт пилота"
+	quest.06B110DEFF02B005.quest_desc: ["Крафт: create:cogwheel, create:fluid_pipe"]
+	quest.06B110DEFF02B005.title: "Промышленный насос"
+	quest.06B2BAC50896DDF7.quest_desc: ["Крафт: #c:ingots/iron, create:andesite_alloy, create:andesite_casing"]
+	quest.06B2BAC50896DDF7.title: "Механический бур"
+	quest.06B75323E13DF0C5.quest_desc: ["Крафт: #c:plates/iron, #createbigcannons:gunpowder, create:andesite_casing, create:shaft"]
+	quest.06B75323E13DF0C5.title: "Опора орудия"
+	quest.06D260612A090CCB.title: "Шлем бездны"
+	quest.06D68BC25A77ED41.quest_desc: ["Рецепт (bio_forging): biomancy:bone_fragments, biomancy:flesh_bits, biomancy:living_flesh, biomancy:mineral_fragment, biomancy:tough_fibers"]
+	quest.06D68BC25A77ED41.title: "Поножи аколита"
+	quest.06E5C9A1BF599C8D.quest_desc: ["Крафт: #c:plates/klaxium, let_it_walk:articulation_unit"]
+	quest.06E5C9A1BF599C8D.title: "Шарнир ноги"
+	quest.06FA0EFF30DB6661.quest_desc: ["Крафт: #c:ingots/iron, #c:plates/iron, create:andesite_casing"]
+	quest.06FA0EFF30DB6661.title: "Механическая пила"
+	quest.0706616903C85E91.quest_desc: ["Рецепт (mechanical_crafting): #c:stones, #planks, create:andesite_alloy"]
+	quest.0706616903C85E91.title: "Дробильное колесо"
+	quest.070B13F3B560F017.quest_desc: ["Крафт: #biomancy:raw_meats, #c:bones"]
+	quest.070B13F3B560F017.title: "Серп разорения"
+	quest.070C490D4F649627.quest_desc: ["Крафт: biomancy:nutrient_bar"]
+	quest.070C490D4F649627.title: "Питательная паста"
+	quest.071264876AEB0D27.quest_desc: ["Крафт: create:cogwheel, create:fluid_pipe"]
+	quest.071264876AEB0D27.title: "Механический насос"
+	quest.073062D0B4FFD54B.quest_desc: [
+		"Источник жизни: запускает цепочку биокузницы."
+		"Крафт: #biomancy:raw_meats, #c:fangs, biomancy:primordial_core"
+	]
+	quest.073062D0B4FFD54B.title: "Изначальная колыбель"
+	quest.0735364856BFA3DD.quest_desc: ["Выпадают со стражей и из морских фонарей."]
+	quest.0735364856BFA3DD.title: "Кристаллы призмарина"
+	quest.07367D1C3A2B11C1.quest_desc: ["Крафт: copper_block, glass"]
+	quest.07367D1C3A2B11C1.title: "Медный компрессор"
+	quest.073B4B2AC16413EF.quest_desc: ["Подземный биом Biomancy: плоть, шипы и биолампы."]
+	quest.073B4B2AC16413EF.title: "Плотяные каверны"
+	quest.0744C924D76B378D.quest_desc: ["Крафт: #c:ingots/copper, #c:plates/copper"]
+	quest.0744C924D76B378D.title: "Жидкостные трубы"
+	quest.074886907CC8F07F.quest_desc: ["Крафт: #planks, create:shaft"]
+	quest.074886907CC8F07F.title: "Шестерёнка"
+	quest.0775DB632B7C6243.quest_desc: ["Рецепт (decomposing): biomancy:nutrient_paste"]
+	quest.0775DB632B7C6243.title: "Питательные вещества"
+	quest.0782A37F30CC666D.quest_desc: ["Крафт: createbigcannons:bronze_scrap"]
+	quest.0782A37F30CC666D.title: "Бронза"
+	quest.07841C10364593FD.title: "Леска"
+	quest.0789EC81CA7FC937.title: "Алмазная удочка"
+	quest.07A28EE7F5EBC8DF.quest_desc: ["Рецепт (item_application): #c:ingots/steel, create:brass_casing"]
+	quest.07A28EE7F5EBC8DF.title: "Корпус реактора"
+	quest.07AEC64E767874C9.quest_desc: ["Рецепт (sequenced_assembly): create:precision_mechanism"]
+	quest.07AEC64E767874C9.title: "Модуль стабилизации"
+	quest.07F1C97E6917F4AD.title: "Маска химзащиты"
+	quest.080D779AB0054F9D.quest_desc: ["Крафт: #loconautics:plated_fireboxes, create:brass_ingot"]
+	quest.080D779AB0054F9D.title: "Латунная топка"
+	quest.08124601420D9D79.quest_desc: ["Рецепт (bio_forging): biomancy:bile, biomancy:bone_fragments, biomancy:elastic_fibers, biomancy:flesh_bits, biomancy:living_flesh"]
+	quest.08124601420D9D79.title: "Пищеварительный чан"
+	quest.0828B3FE9F48D0A1.quest_desc: ["Крафт: create:electron_tube, create:iron_sheet, note_block, red_stained_glass_pane, redstone_lamp"]
+	quest.0828B3FE9F48D0A1.title: "Промышленная сирена"
+	quest.0830D16BB657B027.quest_desc: ["Рецепт (bio_forging): biomancy:bone_fragments, biomancy:flesh_bits, biomancy:living_flesh, biomancy:mineral_fragment, biomancy:tough_fibers"]
+	quest.0830D16BB657B027.title: "Ботинки аколита"
+	quest.0837E40D2EC23F0B.quest_desc: ["Выпадает со стражей. Блоки призмарина лежат в Призмариновом подземелье (монументы в этом мире отключены)."]
+	quest.0837E40D2EC23F0B.title: "Первые находки"
+	quest.083971FFFC9F0881.quest_desc: ["Крафт: create:chute, create:item_vault, loconautics:industrial_iron_sheet, iron_ingot"]
+	quest.083971FFFC9F0881.title: "Кочегар"
+	quest.0839CBFC753C1D67.quest_desc: ["Крафт: createnuclear:reactor_blueprint_item"]
+	quest.0839CBFC753C1D67.title: "Чертёж реактора"
+	quest.08685E93332AF527.quest_desc: [
+		"Проверяет запас жилы."
+		"Рецепт (mechanical_crafting): #c:plates/brass, create:brass_casing, create:electron_tube, create:mechanical_drill, create:precision_mechanism, create:sturdy_sheet"
+	]
+	quest.08685E93332AF527.title: "Пробный бур"
+	quest.0879B17E70059681.quest_desc: [
+		"Рецепт усложнён: в центре обсидиан, по краям свинец и стекло."
+		""
+	]
+	quest.0879B17E70059681.title: "Усиленное стекло"
+	quest.08812F0208E8E7E7.quest_desc: ["Крафт: create:fluid_pipe"]
+	quest.08812F0208E8E7E7.title: "Трубки котла"
+	quest.088858AD6B9B755D.quest_desc: ["Крафт: #c:plates/gold, #c:storage_blocks/copper, create:andesite_alloy"]
+	quest.088858AD6B9B755D.title: "Паровой двигатель"
+	quest.088C6195F232881F.quest_desc: ["Крафт: create:brass_casing, create:transmitter, redstone_torch"]
+	quest.088C6195F232881F.title: "Канал данных"
+	quest.089DF8297CC87867.title: "Тектонический осколок"
+	quest.089E1F9533A92303.quest_desc: ["Рецепт (bio_forging): biomancy:bone_fragments, biomancy:flesh_bits, biomancy:living_flesh, biomancy:mineral_fragment, biomancy:tough_fibers"]
+	quest.089E1F9533A92303.title: "Нагрудник аколита"
+	quest.08A110C67CF64825.quest_desc: ["Крафт: create_radar:auto_yaw_controller"]
+	quest.08A110C67CF64825.title: "Автонаведение по тангажу"
+	quest.08A310FA3ED69435.quest_desc: [
+		"Плавка в тигле (Foundry): железо и уголь."
+		"Крафт: createbigcannons:cast_iron_nugget"
+	]
+	quest.08A310FA3ED69435.title: "Чугун"
+	quest.08BD8D299B49D1C3.quest_desc: ["Крафт: #c:ingots/iron, bricks, campfire"]
+	quest.08BD8D299B49D1C3.title: "Плита"
+	quest.08C19310304B5D1F.title: "Урановый осколок"
+	quest.08D0DD76C71B7AB3.quest_desc: ["Крафт: #c:ingots/iron, brick"]
+	quest.08D0DD76C71B7AB3.title: "Сковорода"
+	quest.08D99ADF46A3DE65.quest_desc: ["Путеводитель мода."]
+	quest.08D99ADF46A3DE65.title: "Изначальный индекс"
+	quest.08DF3076B2DCD391.quest_desc: [
+		"Антирадиационная броня: шлем."
+		"Крафт: #c:ingots/brass, #c:ingots/lead, createnuclear:reinforced_glass"
+	]
+	quest.08DF3076B2DCD391.title: "Защита от радиации"
+	quest.08EAEAEDF6C75829.quest_desc: ["Добываются в Бездне Alex's Caves."]
+	quest.08EAEAEDF6C75829.title: "Осколки морского стекла"
+	quest.08EB38093305AD3F.quest_desc: ["Крафт: beef, chicken, ender_pearl, mutton, porkchop, rotten_flesh, spider_eye"]
+	quest.08EB38093305AD3F.title: "Изначальное ядро"
+	quest.08F7EC91A08B6CD3.quest_desc: ["Ищите коралловые формы из терновника."]
+	quest.08F7EC91A08B6CD3.title: "Костяной погост"
+	quest.08F80BF2BA368575.quest_desc: ["Рецепт (item_application): #c:ingots/brass, #c:stripped_logs"]
+	quest.08F80BF2BA368575.title: "Латунный корпус"
+	quest.08F868D369EDB535.quest_desc: ["Крафт: obsidian, redstone_block, redstone_lamp"]
+	quest.08F868D369EDB535.title: "Ручной тормоз"
+	quest.090047D18CFE62A3.quest_desc: ["Рецепт (enriched): createnuclear:yellowcake"]
+	quest.090047D18CFE62A3.title: "Обогащённый жёлтый кек"
+	quest.090537BCBCA76B33.quest_desc: ["Крафт: #logs, dispenser, iron_block, smooth_stone"]
+	quest.090537BCBCA76B33.title: "Схематическая пушка"
+	quest.090BB25FA0F8EFFD.quest_desc: ["Крафт: create:andesite_casing, create:cogwheel, create:shaft, create_optical:optical_device, create_optical:polarizing_filter"]
+	quest.090BB25FA0F8EFFD.title: "Оптический источник"
+	quest.0912148A4DDABF15.title: "Костюм химзащиты"
+	quest.091E05CA5D5CC1FD.quest_desc: ["Крафт: create:andesite_casing, create_optical:optical_device, create_optical:rose_quartz_catalyst_coil"]
+	quest.091E05CA5D5CC1FD.title: "Конденсор луча"
+	quest.092609D5AB095B8D.quest_desc: ["Крафт: createbigcannons:nethersteel_block"]
+	quest.092609D5AB095B8D.title: "Нетерсталь"
+	quest.0936A8407D067589.title: "Нептуниевая удочка"
+	quest.094FDB18386EED07.quest_desc: ["Крафт: create:industrial_iron_block, create_submarine:iron_pressurizer, water_bucket"]
+	quest.094FDB18386EED07.title: "Барометр"
+	quest.09643F220FA2E19B.quest_desc: ["Крафт: create:industrial_iron_block, glass"]
+	quest.09643F220FA2E19B.title: "Железный компрессор"
+	quest.096FE7AE0CC3C251.quest_desc: ["Крафт: #planks, create:fluid_tank, create:mechanical_press"]
+	quest.096FE7AE0CC3C251.title: "Соковыжималка"
+	quest.0986DBB4698B63FF.quest_desc: ["Рецепт (smithing_transform): template:netherite_upgrade_smithing_template, base:createoreexcavation:diamond_drill, addition:netherite_ingot"]
+	quest.0986DBB4698B63FF.title: "Громриловый бур"
+	quest.0988F97BCD94E95F.quest_desc: ["Из энергизированного галенита и неодимовых узлов."]
+	quest.0988F97BCD94E95F.title: "Алый неодим"
+	quest.09890A8B26A01957.title: "Железный крючок"
+	quest.09896C8AAD625937.title: "Фонарная рыба"
+	quest.09A0E5E806477A35.quest_desc: ["Рецепт (mechanical_crafting): createnuclear:thorium_ingot"]
+	quest.09A0E5E806477A35.title: "Ториевый стержень"
+	quest.09B7A851D54BD79D.quest_desc: ["Рецепт (bio_forging): biomancy:bone_fragments, biomancy:flesh_bits, biomancy:living_flesh, biomancy:mineral_fragment, biomancy:tough_fibers"]
+	quest.09B7A851D54BD79D.title: "Шлем аколита"
+	quest.09C920472E24F295.quest_desc: ["Крафт: #c:gems/diamond, #c:storage_blocks/diamond, createoreexcavation:drill"]
+	quest.09C920472E24F295.title: "Алмазный бур"
+	quest.09DB782B8366D043.quest_desc: [
+		"Разгоняет нефть на дизель, бензин и другие фракции."
+		"Крафт: #c:plates/iron, create:andesite_alloy, create:fluid_pipe, clock"
+	]
+	quest.09DB782B8366D043.title: "Дистилляция"
+	quest.09E175840E08575D.quest_desc: ["Рецепт (decomposing): biomancy:primal_bloom"]
+	quest.09E175840E08575D.title: "Желчь"
+	quest.09E5761E29CCD37F.quest_desc: ["Крафт: create:electron_tube, create:railway_casing"]
+	quest.09E5761E29CCD37F.title: "Сигнал"
+	quest.0A09D89132E0EB77.quest_desc: ["Крафт: #c:ingots/copper, create:andesite_alloy"]
+	quest.0A09D89132E0EB77.title: "Водолазные поножи"
+	quest.0A23B1E335446D97.quest_desc: [
+		"Показывает нефть в чанке. Нефть есть в океанических биомах."
+		"Крафт: #c:ingots/iron, #c:plates/iron, create:andesite_alloy, clock"
+	]
+	quest.0A23B1E335446D97.title: "Сканер нефти"
+	quest.0A4FDE65FD97CFEF.quest_desc: ["Рецепт (cutting): #logs"]
+	quest.0A4FDE65FD97CFEF.title: "Форма для литья"
+	quest.0A55258A73410839.quest_desc: ["Рецепт (filling): fluid:alcohol_industry:beer, glass_bottle"]
+	quest.0A55258A73410839.title: "Пиво"
+	quest.0A799A1C27EDDB9B.quest_desc: ["Крафт: create:andesite_casing, create:iron_sheet, chain, tripwire_hook"]
+	quest.0A799A1C27EDDB9B.title: "Арретир"
+	quest.0A7AD67FD81F4B99.title: "Бригандина бездны"
+	quest.0A800F8B9DDAE5B3.quest_desc: ["С трилокариса."]
+	quest.0A800F8B9DDAE5B3.title: "Хвост трилокариса"
+	quest.0A823A26756D0701.quest_desc: ["Блок серы лежит на дне Серных глубин. Рядом гейзеры (геотермальные жерла) над кислотой."]
+	quest.0A823A26756D0701.title: "Серные глубины: сера"
+	quest.0A8549B98BDA0BBB.quest_desc: ["Крафт: create:andesite_alloy"]
+	quest.0A8549B98BDA0BBB.title: "Бассейн"
+	quest.0A99F1F4E2B0C2D3.quest_desc: ["Крафт: create:industrial_iron_block, tnt"]
+	quest.0A99F1F4E2B0C2D3.title: "Подводная мина"
+	quest.0AB826CD34B83ECB.quest_desc: ["Подводная бездна под глубокими океанами."]
+	quest.0AB826CD34B83ECB.title: "Бездна Alex's Caves"
+	quest.0ABCF56ED0C293A1.quest_desc: ["Крафт: #c:ingots/brass, #c:ingots/lead, createnuclear:graphite_rod"]
+	quest.0ABCF56ED0C293A1.title: "Нагрудник"
+	quest.0AF0BB758F93CE97.quest_desc: ["Крафт: create:copper_sheet, loconautics:industrial_iron_rod, loconautics:industrial_iron_sheet"]
+	quest.0AF0BB758F93CE97.title: "Паровой клапан"
+	quest.0AF4459D7439B0E9.quest_desc: ["Крафт: farmersdelight:canvas, bamboo"]
+	quest.0AF4459D7439B0E9.title: "Корзина"
+	quest.0B00AB7D0D01D45D.quest_desc: ["Рецепт (mechanical_crafting): #c:storage_blocks/copper, create:fluid_pipe, create:precision_mechanism, createdieselgenerators:kelp_handle, dried_kelp"]
+	quest.0B00AB7D0D01D45D.title: "Химический распылитель"
+	quest.0B17213460C5DD1F.quest_desc: ["Рецепт (decomposing): tube_coral_fan"]
+	quest.0B17213460C5DD1F.title: "Органическая масса"
+	quest.0B1F4F3B11716D07.title: "Акулий зуб"
+	quest.0B3113413DB60E39.quest_desc: ["Рецепт (pressing): #c:dusts/coal"]
+	quest.0B3113413DB60E39.title: "Графен"
+	quest.0B3748B0D2D27EBB.quest_desc: ["Крафт: #c:barrels/wooden, #c:plates/copper"]
+	quest.0B3748B0D2D27EBB.title: "Бак для жидкости"
+	quest.0B3901524F4F8D31.quest_desc: ["Рецепт (decomposing): mutton"]
+	quest.0B3901524F4F8D31.title: "Эластичные волокна"
+	quest.0B3D2D45777A396B.quest_desc: ["Крафт: crabbersdelight:pearl_block"]
+	quest.0B3D2D45777A396B.title: "Жемчужина"
+	quest.0B3FC7D3CAD0EFFF.quest_desc: ["Рецепт (mechanical_crafting): #c:ingots/iron, #createbigcannons:high_explosive_materials, #wooden_slabs"]
+	quest.0B3FC7D3CAD0EFFF.title: "Фугасный снаряд"
+	quest.0B595B6F0472B7CD.title: "Удочка 2"
+	quest.0B65E35AD00D1517.quest_desc: ["Крафт: let_it_walk:jet_nozzle, let_it_walk:leg_foot"]
+	quest.0B65E35AD00D1517.title: "Реактивная стопа"
+	quest.0B718826F041B377.quest_desc: ["Крафт: #c:rods/wooden, #logs, createnuclear:enriched_soul_soil"]
+	quest.0B718826F041B377.title: "Обогащающий костёр"
+	quest.0B9DFB775A56DB3D.quest_desc: ["Рецепт (mechanical_crafting): #c:ingots/steel, createnuclear:reactor_casing, createnuclear:reinforced_glass, blue_ice"]
+	quest.0B9DFB775A56DB3D.title: "Охладитель"
+	quest.0B9F96FF96A4AA57.quest_desc: ["Крафт: create:andesite_alloy"]
+	quest.0B9F96FF96A4AA57.title: "Вал"
+	quest.0BBEC0426B10C2B9.quest_desc: ["Рецепт (bio_forging): biomancy:bio_lumens, biomancy:elastic_fibers, biomancy:flesh_bits"]
+	quest.0BBEC0426B10C2B9.title: "Биофонарь"
+	quest.0BC44DDFF6C021E7.quest_desc: ["Крафт: #c:plates/klaxium, create:shaft, let_it_walk:articulation_unit"]
+	quest.0BC44DDFF6C021E7.title: "Поворотный узел"
+	quest.0BE6A87A3B1DD163.quest_desc: ["Рецепт (deploying): create:shaft, createnuclear:reactor_casing"]
+	quest.0BE6A87A3B1DD163.title: "Выход реактора"
+	quest.0BEA6FD3E398841F.title: "Ужасный нагрудник"
+	quest.0BF11C9BF6ED4E9D.quest_desc: [
+		"Собирается на сборочной линии (Sequenced Assembly)."
+		"Рецепт (sequenced_assembly): #c:plates/gold"
+	]
+	quest.0BF11C9BF6ED4E9D.title: "Прецизионный механизм"
+	quest.0BF35234A359C2C9.quest_desc: ["Крафт: create:electron_tube, create:goggles, red_stained_glass_pane"]
+	quest.0BF35234A359C2C9.title: "Очки давления"
+	quest.0BFD61241FD7F4F7.quest_desc: ["Рецепт (sequenced_assembly): create:piston_extension_pole"]
+	quest.0BFD61241FD7F4F7.title: "Щупальце"
+	quest.0C221986602A27EB.quest_desc: [
+		"Извлекает эссенцию мобов."
+		"Рецепт (bio_forging): biomancy:bone_fragments, biomancy:elastic_fibers, biomancy:exotic_dust, biomancy:flesh_bits, biomancy:mineral_fragment"
+	]
+	quest.0C221986602A27EB.title: "Экстрактор"
+	quest.0C3848385C00BD29.quest_desc: ["Крафт: #c:plates/iron, create:electron_tube, create:mechanical_bearing"]
+	quest.0C3848385C00BD29.title: "Подшипник радара"
+	quest.0C5747CC6E5B4D51.quest_desc: ["Крафт: #planks, create:shaft, createbigcannons:pair_of_cannon_wheels"]
+	quest.0C5747CC6E5B4D51.title: "Лафет"
+	quest.0C6B6EA100EE136F.quest_desc: ["Крафт: #c:stones, #wooden_slabs, create:shaft"]
+	quest.0C6B6EA100EE136F.title: "Ветряная мельница"
+	quest.0C7EDA847B4C85DB.quest_desc: ["Ищите в структурах Aquamirae."]
+	quest.0C7EDA847B4C85DB.title: "Ледяной ключ"
+	quest.0C8805DB76709BCF.title: "Судовой журнал"
+	quest.0C991FECFD70AE6D.quest_desc: ["Рецепт (item_application): #c:plates/klaxium, #c:stripped_woods"]
+	quest.0C991FECFD70AE6D.title: "Корпус из клаксиума"
+	quest.0CA1D4A194D4EA19.quest_desc: ["Крафт: #planks, stick"]
+	quest.0CA1D4A194D4EA19.title: "Вёсла"
+	quest.0CA52EE826EA8CDD.quest_desc: ["Рецепт (cutting): quartz_slab"]
+	quest.0CA52EE826EA8CDD.title: "Пластина радара"
+	quest.0CB2F7328FA45157.title: "Поплавок"
+	quest.0CBA382B078818A1.quest_desc: ["Крафт: #c:ingots/brass, create:andesite_alloy, create:empty_blaze_burner, create:shaft, flint_and_steel"]
+	quest.0CBA382B078818A1.title: "Горелка"
+	quest.0CC7F9BE6398A93B.quest_desc: ["Крафт: red_wool, white_wool"]
+	quest.0CC7F9BE6398A93B.title: "Буй"
+	quest.0CCFCAB6211D02BB.quest_desc: ["Крафт: #c:storage_blocks/iron, create:andesite_casing, create:shaft"]
+	quest.0CCFCAB6211D02BB.title: "Механический пресс"
+	quest.0CD35DDC110E3CD9.title: "Острые кости"
+	quest.0CD59377228E9E9B.title: "Нептуний"
+	quest.0CED3068672942D9.quest_desc: ["Крафт: biomancy:smooth_primal_flesh"]
+	quest.0CED3068672942D9.title: "Волокнистая плоть"
+	quest.0CF22A373262AF69.quest_desc: [
+		"Разбирает предметы на биокомпоненты."
+		"Крафт: #biomancy:raw_meats, #c:fangs, biomancy:living_flesh, biomancy:mob_gland"
+	]
+	quest.0CF22A373262AF69.title: "Декомпозитор"
+	quest.0D07E22E7FB16E91.quest_desc: ["Крафт: clay_ball, dirt, sand"]
+	quest.0D07E22E7FB16E91.title: "Литейный песок"
+	quest.0D163971E72D6253.title: "Шипорыб"
+	quest.0D2183E52E36D165.quest_desc: ["Рецепт (mechanical_crafting): #c:ingots/steel, create:precision_mechanism, createnuclear:reactor_casing, createnuclear:uranium_bucket"]
+	quest.0D2183E52E36D165.title: "Ядро реактора"
+	quest.0D280352F34AE0D7.quest_desc: ["Редкая находка в Кристальной полости."]
+	quest.0D280352F34AE0D7.title: "Солнечная капля"
+	quest.0D2EF0816E28089B.quest_desc: ["Крафт: biomancy:malignant_flesh_slab"]
+	quest.0D2EF0816E28089B.title: "Злокачественная плоть"
+	quest.0D30ABA087FBAED3.quest_desc: ["Крафт: create:industrial_iron_block, create:propeller, create:shaft"]
+	quest.0D30ABA087FBAED3.title: "Гребной винт"
+	quest.0D48514773D21EF5.quest_desc: ["Подземный биом элерия, цветного стекла и жемчуга."]
+	quest.0D48514773D21EF5.title: "Кристальная полость"
+	quest.0D55729DB42AC92F.title: "Ужасный тесак"
+	quest.0D56F739DE3D2DE9.quest_desc: ["Крафт: #createbigcannons:glass, #wool, leather"]
+	quest.0D56F739DE3D2DE9.title: "Противогаз"
+	quest.0D669A893A27F87F.quest_desc: [
+		"Смешайте медь и цинк в миксере с подогревом."
+		"Крафт: #c:nuggets/brass"
+	]
+	quest.0D669A893A27F87F.title: "Латунь"
+	quest.0D7422EF28F25063.quest_desc: ["Рецепт (sequenced_assembly): netherite_scrap"]
+	quest.0D7422EF28F25063.title: "Гравитационная плита"
+	quest.0D764E9EF4B2191B.quest_desc: ["Крафт: create:mechanical_pump, create:transmitter, copper_block"]
+	quest.0D764E9EF4B2191B.title: "Контроллер насосов"
+	quest.0D79F11BB5858F6D.quest_desc: ["Рецепт (cutting): iron_bars"]
+	quest.0D79F11BB5858F6D.title: "Антенна радара"
+	quest.0D8CD97D62C64C49.title: "Рыбьи кости"
+	quest.0D97BDCE2FEB3FC3.quest_desc: ["Крафт: create:brass_casing, create:electron_tube, create:precision_mechanism"]
+	quest.0D97BDCE2FEB3FC3.title: "Монитор"
+	quest.0D9AE1DEA653A215.title: "Железная удочка"
+	quest.0DA49F965BEF7E51.quest_desc: [
+		"Вытягивает руду из жилы по трубам."
+		"Рецепт (mechanical_crafting): #c:plates/brass, #c:storage_blocks/brass, create:brass_casing, create:electron_tube, create:hose_pulley, create:mechanical_drill, create:mechanical_pump"
+	]
+	quest.0DA49F965BEF7E51.title: "Экстрактор"
+	quest.0DC9C963301D0D7B.quest_desc: ["Крафт: create:brass_sheet, create:copper_sheet, create:precision_mechanism, create:transmitter, amethyst_shard"]
+	quest.0DC9C963301D0D7B.title: "Сонар"
+	quest.0DD3AA0BE13B380F.quest_desc: ["Крафт: #planks, create:fluid_tank"]
+	quest.0DD3AA0BE13B380F.title: "Бродильная бочка"
+	quest.0DEB024A338B92A3.quest_desc: ["Рецепт (compacting): #createbigcannons:gunpowder"]
+	quest.0DEB024A338B92A3.title: "Прессованный порох"
+	quest.0DF80C3AF7E17265.quest_desc: ["Рецепт (bio_forging): biomancy:bone_fragments, biomancy:elastic_fibers, biomancy:flesh_bits, biomancy:living_flesh, biomancy:volatile_gland"]
+	quest.0DF80C3AF7E17265.title: "Копьё-шип"
+	quest.0DF87CD4148FC171.quest_desc: ["Крафт: loconautics:industrial_iron_sheet"]
+	quest.0DF87CD4148FC171.title: "Железный стержень"
+	quest.0E03F04BBB3C1F61.title: "Кинжал алчности"
+	quest.0E0F0C3893178FC3.title: "Лазурный неодим"
+	quest.0E22BCA7E3F466E3.title: "Жареное филе"
+	quest.0E2A46AE02879A6B.quest_desc: ["Крафт: create:andesite_casing, create:brass_hand, create:electron_tube"]
+	quest.0E2A46AE02879A6B.title: "Деплоер"
+	quest.0E2A54C39298B99B.quest_desc: ["Крафт: #c:ingots/iron, #c:nuggets/iron, #wooden_slabs"]
+	quest.0E2A54C39298B99B.title: "Сплошное ядро"
+	quest.0E404FF6EC9B9D73.title: "Сырое филе"
+	quest.0E4CC57DCC604EAB.quest_desc: ["Над кислотой выдаёт радон."]
+	quest.0E4CC57DCC604EAB.title: "Геотермальное жерло"
+	quest.0E5D95758D5F6379.quest_desc: ["Рецепт (pressing): kelp"]
+	quest.0E5D95758D5F6379.title: "Фикологическая мембрана"
+	quest.0E61DC4C34DB668B.quest_desc: ["Рецепт (mechanical_crafting): #c:ingots/steel, createnuclear:graphene"]
+	quest.0E61DC4C34DB668B.title: "Графитовый стержень"
+	quest.0E64660C72782D29.quest_desc: [
+		"Вращается от текущей воды."
+		"Крафт: #planks, create:shaft"
+	]
+	quest.0E64660C72782D29.title: "Водяное колесо"
+	quest.0E69B2051DCC3061.quest_desc: ["Крафт: #c:ingots/iron, #c:storage_blocks/iron"]
+	quest.0E69B2051DCC3061.title: "Бур"
+	quest.0E6E65C6B1C9B289.quest_desc: ["Крафт: create:copycat_panel, create_high_seas:white_sail"]
+	quest.0E6E65C6B1C9B289.title: "Руль"
+	quest.0E776A2B87BE79F7.quest_desc: ["Крафт: biomancy:bloomberry, biomancy:malignant_flesh_veins"]
+	quest.0E776A2B87BE79F7.title: "Свет-цветок"
+	quest.0E7D0E0B029C9709.title: "Лазурный неодимовый слиток"
+	quest.0E7DFEB571003FAD.quest_desc: ["Крафт: #c:storage_blocks/brass, create:fluid_tank, createdieselgenerators:engine_piston, flint_and_steel, polished_blackstone_slab"]
+	quest.0E7DFEB571003FAD.title: "Дизельный двигатель"
+	quest.0E99BD2B990E33ED.quest_desc: [
+		"Измельчение сырого урана (дробильные колёса)."
+		"Рецепт (crushing): granite"
+	]
+	quest.0E99BD2B990E33ED.title: "Урановый порошок"
+	quest.0EAC0E21017AF4E5.quest_desc: ["Крафт: create:fluid_pipe, create:iron_sheet, dried_kelp"]
+	quest.0EAC0E21017AF4E5.title: "Шланг"
+	quest.0EC448D0FC918EFB.quest_desc: ["Крафт: arrow, copper_ingot"]
+	quest.0EC448D0FC918EFB.title: "Флюгер"
+	quest.0ED1FFF01E1A4619.quest_desc: ["Крафт: #c:barrels/wooden, #c:plates/iron, create:andesite_alloy"]
+	quest.0ED1FFF01E1A4619.title: "Канистра"
+	quest.0EDA1DA5F88FC0B7.title: "Рог-раковина"
+	quest.0EE1798B223DC13D.quest_desc: ["Полосы галенита, неодимовые узлы и парящие острова."]
+	quest.0EE1798B223DC13D.title: "Магнитные пучины"
+	quest.0EE19B274FC0D109.quest_desc: ["Крафт: biomancy:primal_permeable_membrane_pane"]
+	quest.0EE19B274FC0D109.title: "Первичная мембрана"
+	quest.0EE62D93C1403AFF.quest_desc: ["Крафт: #c:plates/brass, #c:plates/iron, #create:valve_handles, create:blaze_burner"]
+	quest.0EE62D93C1403AFF.title: "Сварщик орудий"
+	quest.0EED281199673655.quest_desc: ["Мелкий океан с кораллами, ламинарией и витыми зарослями. Рядом лужи магмы."]
+	quest.0EED281199673655.title: "Янтарный риф"
+	quest.0EEECEB1AB5B9E85.quest_desc: ["Крафт: create:andesite_casing, create:cogwheel, create:whisk"]
+	quest.0EEECEB1AB5B9E85.title: "Механический миксер"
+	quest.0F0846B8CC55C22B.quest_desc: ["Рецепт (bio_forging): biomancy:acid_extract, biomancy:gelling_agent, biomancy:grenade_casing"]
+	quest.0F0846B8CC55C22B.title: "Кислотная граната"
+	quest.0F0BD71A8A99E511.quest_desc: ["Крафт: #wooden_slabs, farmersdelight:safety_net, stick"]
+	quest.0F0BD71A8A99E511.title: "Крабовая ловушка"
+	quest.0F0C3B734073E4AB.quest_desc: [
+		"Смешайте андезит с железным самородком (или цинком) в верстаке."
+		"Крафт: create:andesite_alloy_block"
+	]
+	quest.0F0C3B734073E4AB.title: "Андезитовый сплав"
+	quest.0F192F6E3D4F1803.quest_desc: ["Крафт: create:copper_casing, dried_kelp"]
+	quest.0F192F6E3D4F1803.title: "Дозатор"
+	quest.0F1CC0B5F050427F.quest_desc: ["Крафт: create:copper_nugget, copper_block"]
+	quest.0F1CC0B5F050427F.title: "Балластный клапан"
+	quest.0F2A25799CF78B1B.quest_desc: ["Рецепт (mixing): create:cinder_flour, fluid:lava, glowstone_dust"]
+	quest.0F2A25799CF78B1B.title: "Церизен (топливо)"
+	quest.0F39BD0F756A26A3.quest_desc: [
+		"Разлагает воду на кислород и водород."
+		"Крафт: create:electron_tube, copper_block, glass, simulated:spring"
+	]
+	quest.0F39BD0F756A26A3.title: "Электролизёр"
+	quest.0F401BA5F6ADFB93.quest_desc: [
+		"Показывает жилы в чанке. Жилы редки (сетка десятки чанков), ищите упорнее."
+		"Крафт: #c:gems/amethyst, #c:ores/redstone, #c:rods/wooden, ender_eye"
+	]
+	quest.0F401BA5F6ADFB93.title: "Искатель жил"
+	quest.0F41E66B1CBD23CD.quest_desc: ["Крафт: createbigcannons:steel_scrap"]
+	quest.0F41E66B1CBD23CD.title: "Сталь"
+	quest.0F54072A516DEFB3.quest_desc: ["Крафт: #c:ingots/brass, #c:ingots/lead"]
+	quest.0F54072A516DEFB3.title: "Поножи"
+	quest.0F847D25E36F951B.quest_desc: ["Подземный биом светящихся грибов."]
+	quest.0F847D25E36F951B.title: "Люминесцентный грот"
+	quest.0F85AFA0C52D6807.title: "Шаблон бездны"
+	quest.0F91D4371F8F40D7.quest_desc: ["Рецепт (mechanical_crafting): #c:ingots/steel, createnuclear:reactor_casing, createnuclear:reinforced_glass, bucket"]
+	quest.0F91D4371F8F40D7.title: "Каркас реактора"
+	quest.0F9676E5630AFEF9.quest_desc: ["Крафт: create:andesite_alloy, create:fluid_tank, create:iron_sheet"]
+	quest.0F9676E5630AFEF9.title: "Балластная цистерна"
+	quest.0F96B041F1C369C3.quest_desc: ["Крафт: #c:nuggets/klaxium"]
+	quest.0F96B041F1C369C3.title: "Клаксиум"
+	quest.0F96C47090D88CBD.quest_desc: ["Крафт: create_radar:auto_pitch_controller"]
+	quest.0F96C47090D88CBD.title: "Автонаведение по курсу"
+	quest.0F973489655936FD.quest_desc: ["Крафт: biomancy:nutrient_paste"]
+	quest.0F973489655936FD.title: "Питательный батончик"
+	quest.0FC58C02F4AC9729.quest_desc: ["Рецепт (filling): fluid:alcohol_industry:vodka, glass_bottle"]
+	quest.0FC58C02F4AC9729.title: "Водка"
+	quest.0FD6DEB455688509.quest_desc: ["Крафт: createbigcannons:empty_powder_charge, createbigcannons:packed_gunpowder"]
+	quest.0FD6DEB455688509.title: "Пороховой заряд"
+}

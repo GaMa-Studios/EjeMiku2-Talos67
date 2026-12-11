@@ -1,0 +1,669 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sub"
+	group: ""
+	icon: {
+		id: "create_submarine:command_sub"
+	}
+	id: "0128F6238F6E57CF"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "05320F147E23FE19"
+			rewards: [{
+				id: "07C007FFD3A50ABD"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "0686321BF8F894ED"
+				item: { count: 1, id: "create_submarine:oxygene_diffuser" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["05320F147E23FE19"]
+			id: "0F39BD0F756A26A3"
+			rewards: [{
+				id: "0D7EE4ABCC9FBF17"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "085077CDB0588CDF"
+				item: { count: 1, id: "create_submarine:electrolyzer" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F39BD0F756A26A3"]
+			id: "05049BC24E02560F"
+			rewards: [{
+				id: "0D47A9EDAEFFEB93"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "0107DAFF53E7A535"
+				item: { count: 1, id: "create_submarine:diving_chestplate" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["05049BC24E02560F"]
+			id: "0A09D89132E0EB77"
+			rewards: [{
+				id: "0F10EB54EC176435"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0CFE5258A47425C7"
+				item: { count: 1, id: "create_submarine:diving_leggings" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["05049BC24E02560F"]
+			id: "0BF35234A359C2C9"
+			rewards: [
+				{
+					id: "001C81119C2BDC25"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 2
+					id: "0145CBF3C10DB3F5"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0D349529DB8B3319"
+				item: { count: 1, id: "create_submarine:pressure_goggles" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0F39BD0F756A26A3"]
+			id: "07367D1C3A2B11C1"
+			rewards: [{
+				id: "0343489EE5694EC3"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "0BA242ED8D4D3E4D"
+				item: { count: 1, id: "create_submarine:copper_pressurizer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["07367D1C3A2B11C1"]
+			id: "09643F220FA2E19B"
+			rewards: [{
+				id: "0E08F9C04624A44F"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0D258B6DDC4E94A7"
+				item: { count: 1, id: "create_submarine:iron_pressurizer" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0A09D89132E0EB77"
+				"09643F220FA2E19B"
+			]
+			id: "063A76E10961B101"
+			rewards: [
+				{
+					id: "06AFC96D85EEE473"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 2
+					id: "0676DF96E249AF81"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "090068BDB1F61155"
+				item: { count: 1, id: "create_submarine:decompression_chamber" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["09643F220FA2E19B"]
+			id: "0F9676E5630AFEF9"
+			rewards: [{
+				id: "0736C6CF47F948A1"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				count: 2L
+				id: "0B902BB064EC4F2B"
+				item: { count: 1, id: "create_submarine:ballast_tank" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0F9676E5630AFEF9"]
+			id: "0F1CC0B5F050427F"
+			rewards: [{
+				id: "056DCE7629E09259"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "0B78BFCEE2910A03"
+				item: { count: 1, id: "create_submarine:ballast_vent" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0F9676E5630AFEF9"]
+			id: "01D36357A9F98B97"
+			rewards: [
+				{
+					id: "0F5407CF6B33EDB9"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 2
+					id: "0E7347CFE9B8A88F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0DB79D15CD510B1D"
+				item: { count: 1, id: "create_submarine:floater" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0F1CC0B5F050427F"]
+			id: "0D30ABA087FBAED3"
+			rewards: [{
+				id: "0E6B11562422FA65"
+				type: "xp"
+				xp: 80
+			}]
+			tasks: [{
+				id: "046967C6AC1DF105"
+				item: { count: 1, id: "create_submarine:submarine_propeller" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0F1CC0B5F050427F"]
+			id: "001BFD736552FBD5"
+			rewards: [{
+				id: "03459C9F2A9E75ED"
+				type: "xp"
+				xp: 80
+			}]
+			tasks: [{
+				count: 2L
+				id: "007F0D3D598C2731"
+				item: { count: 1, id: "create_submarine:water_thruster" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"0D30ABA087FBAED3"
+				"001BFD736552FBD5"
+			]
+			id: "04C3ABB37D13FAC7"
+			rewards: [{
+				id: "08014899714927E7"
+				type: "xp"
+				xp: 90
+			}]
+			tasks: [{
+				id: "0C9EEA5DDB9CB0B3"
+				item: { count: 1, id: "create_submarine:command_sub" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["04C3ABB37D13FAC7"]
+			id: "0DC9C963301D0D7B"
+			rewards: [
+				{
+					id: "0AA3A3E7B2E51E17"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "0E61B4BAB1D04C35"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "01BCFE65D80E5B55"
+				item: { count: 1, id: "create_submarine:sonar" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["04C3ABB37D13FAC7"]
+			id: "094FDB18386EED07"
+			rewards: [
+				{
+					id: "0F6D16A2A5186651"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "0754E0B80C0D1EF3"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0D2BDF376EF1EB15"
+				item: { count: 1, id: "create_submarine:barometer" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["04C3ABB37D13FAC7"]
+			id: "0D764E9EF4B2191B"
+			rewards: [
+				{
+					id: "08306505A8E131CD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "01F999473A5184E3"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0FA24A6357E9AFBB"
+				item: { count: 1, id: "create_submarine:pump_controller" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["04C3ABB37D13FAC7"]
+			id: "0828B3FE9F48D0A1"
+			rewards: [
+				{
+					id: "0F54D70A066E4CF7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "0F276AEFBE4EEF9B"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0CF0A728B114DEAB"
+				item: { count: 1, id: "create_submarine:industrial_alarm" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["04C3ABB37D13FAC7"]
+			id: "0A99F1F4E2B0C2D3"
+			rewards: [
+				{
+					id: "0E6DD58FE7D4AD1D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "00F94CCD8B469F9F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0B5273F068094DBF"
+				item: { count: 1, id: "create_submarine:underwater_mine" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 9.75d
+		}
+		{
+			dependencies: ["04C3ABB37D13FAC7"]
+			id: "0A799A1C27EDDB9B"
+			rewards: [
+				{
+					id: "004B3D6B4FE9977F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "0822380864EFE973"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "02B1098B016EDB53"
+				item: { count: 1, id: "create_submarine:arresting_hook" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["0F39BD0F756A26A3"]
+			id: "0E5D95758D5F6379"
+			rewards: [
+				{
+					id: "048D7B61CF9BF33F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 2
+					id: "03C2CD12A38C7751"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0442E83B533FEC4D"
+				item: { count: 1, id: "create_submarine:phycological_membrane" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["04C3ABB37D13FAC7"]
+			id: "03D51FEC19B7969D"
+			rewards: [{
+				id: "0AF825AB20697D5F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0771016136A1423D"
+				item: { count: 1, id: "create_high_seas:anchor" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 12.75d
+		}
+		{
+			dependencies: ["03D51FEC19B7969D"]
+			id: "0CC7F9BE6398A93B"
+			rewards: [
+				{
+					id: "0518755646CE81C1"
+					type: "xp"
+					xp: 110
+				}
+				{
+					count: 2
+					id: "0628E13DC189EDC1"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0403E9E56106E03B"
+				item: { count: 1, id: "create_high_seas:buoy" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 12.75d
+		}
+		{
+			dependencies: ["03D51FEC19B7969D"]
+			id: "0E6E65C6B1C9B289"
+			rewards: [{
+				id: "0811B6E101B7180B"
+				type: "xp"
+				xp: 110
+			}]
+			tasks: [{
+				id: "0DF48279D0526E79"
+				item: { count: 1, id: "create_high_seas:rudder" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 14.25d
+		}
+		{
+			dependencies: ["0E6E65C6B1C9B289"]
+			id: "04B3692143617039"
+			rewards: [{
+				id: "0B179726F248D033"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [{
+				id: "09D9B3BC3A394941"
+				item: { count: 1, id: "create_high_seas:boat_engine" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 14.25d
+		}
+		{
+			dependencies: ["04B3692143617039"]
+			id: "046F6CCF7C683497"
+			rewards: [
+				{
+					id: "0FA1D97218E92111"
+					type: "xp"
+					xp: 130
+				}
+				{
+					count: 2
+					id: "01C49EF6EDB2EC45"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0A6E04C51F117899"
+				item: { count: 1, id: "create_high_seas:seaglide" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 14.25d
+		}
+		{
+			dependencies: ["0E6E65C6B1C9B289"]
+			id: "02E5942701FED7E1"
+			rewards: [{
+				id: "0DE3F198B098CAEB"
+				type: "xp"
+				xp: 120
+			}]
+			tasks: [{
+				count: 2L
+				id: "0D4F956FA7F3E485"
+				item: { count: 1, id: "create_high_seas:white_sail" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 15.75d
+		}
+		{
+			dependencies: ["0E6E65C6B1C9B289"]
+			id: "0CA1D4A194D4EA19"
+			rewards: [
+				{
+					id: "0952548BE40DC2DD"
+					type: "xp"
+					xp: 120
+				}
+				{
+					count: 2
+					id: "0FEE9BF0F25A1F85"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0A082907E2F4DE27"
+				item: { count: 1, id: "create_high_seas:oar_of_boat" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 17.25d
+		}
+		{
+			dependencies: ["02E5942701FED7E1"]
+			id: "0EC448D0FC918EFB"
+			rewards: [
+				{
+					id: "0EE73CDB0B7856F9"
+					type: "xp"
+					xp: 130
+				}
+				{
+					count: 2
+					id: "0B78E3DA0973B98B"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0EC1B6A5F88F1DCB"
+				item: { count: 1, id: "create_high_seas:wind_vane" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 15.75d
+		}
+		{
+			dependencies: ["04C3ABB37D13FAC7"]
+			id: "03FB1AA727AEDB5B"
+			rewards: [
+				{
+					id: "0FB969E06DF81649"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "0B71544653B7500D"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "0C798891FAC4D77B"
+				item: { count: 1, id: "alexscaves:depth_glass" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 14.25d
+		}
+	]
+}
