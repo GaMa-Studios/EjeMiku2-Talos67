@@ -540,49 +540,6 @@
 			y: 13.5d
 		}
 		{
-			dependencies: ["0A800F8B9DDAE5B3"]
-			id: "03C67142FC29098F"
-			rewards: [{
-				id: "0AE71EAA23DD3107"
-				type: "xp"
-				xp: 30
-			}]
-			tasks: [{
-				id: "09CC977C037FE40D"
-				item: { count: 1, id: "alexscaves:heavy_bone" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 15.0d
-		}
-		{
-			dependencies: ["03C67142FC29098F"]
-			id: "089DF8297CC87867"
-			rewards: [
-				{
-					id: "01745AFE10A47393"
-					type: "xp"
-					xp: 40
-				}
-				{
-					count: 2
-					id: "08774C2F6242EB8D"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "04496B4D788D34DF"
-				item: { count: 1, id: "alexscaves:tectonic_shard" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 15.0d
-		}
-		{
 			id: "02451AB7AAD2CC2B"
 			rewards: [{
 				id: "02F042440865EFD5"

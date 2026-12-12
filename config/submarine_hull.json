@@ -6677,6 +6677,94 @@
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
+  "createaddition:alternator": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createaddition:barbed_wire": {
+    "maxWaterDepth": 58,
+    "implosionChance": 0.23905621
+  },
+  "createaddition:bioethanol": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createaddition:biomass_pellet_block": {
+    "maxWaterDepth": 33,
+    "implosionChance": 0.4497237
+  },
+  "createaddition:chocolate_cake": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "createaddition:connector": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createaddition:creative_energy": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createaddition:digital_adapter": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createaddition:electric_motor": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createaddition:electric_pump": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createaddition:electrum_block": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createaddition:honey_cake": {
+    "maxWaterDepth": 23,
+    "implosionChance": 0.5344535
+  },
+  "createaddition:large_connector": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createaddition:liquid_blaze_burner": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createaddition:modular_accumulator": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createaddition:portable_energy_interface": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createaddition:redstone_relay": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createaddition:rolling_mill": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createaddition:seed_oil": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "createaddition:servo_motor": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "createaddition:small_light_connector": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "createaddition:tesla_coil": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
   "createbb:acetic_anhydride": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
@@ -17112,126 +17200,6 @@
   "simulated:yellow_symmetric_sail": {
     "maxWaterDepth": 40,
     "implosionChance": 0.39013878
-  },
-  "solarpower:advanced_dynamo": {
-    "maxWaterDepth": 82,
-    "implosionChance": 0.27459225
-  },
-  "solarpower:advanced_motor": {
-    "maxWaterDepth": 82,
-    "implosionChance": 0.27459225
-  },
-  "solarpower:advanced_solar_panel": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:battery": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:biogas_generator": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:combustion_generator": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:dynamo": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:electric_motor": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:energy_cable": {
-    "maxWaterDepth": 49,
-    "implosionChance": 0.4806853
-  },
-  "solarpower:energy_connector": {
-    "maxWaterDepth": 57,
-    "implosionChance": 0.43337092
-  },
-  "solarpower:energy_pole": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "solarpower:energy_sensor": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.3497237
-  },
-  "solarpower:energy_switch": {
-    "maxWaterDepth": 49,
-    "implosionChance": 0.4806853
-  },
-  "solarpower:geothermal_generator": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:large_battery": {
-    "maxWaterDepth": 82,
-    "implosionChance": 0.27459225
-  },
-  "solarpower:large_solar_panel": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:lightning_collector": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:redstone_generator": {
-    "maxWaterDepth": 82,
-    "implosionChance": 0.27459225
-  },
-  "solarpower:solar_panel": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.3497237
-  },
-  "solarpower:thermo_generator": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:tidal_generator": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:treadmill": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.3497237
-  },
-  "solarpower:vertical_wind_rotor": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.3497237
-  },
-  "solarpower:water_turbine": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:wind_tower": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.3497237
-  },
-  "solarpower:wind_tower_base": {
-    "maxWaterDepth": 76,
-    "implosionChance": 0.31137055
-  },
-  "solarpower:wind_turbine": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.3497237
-  },
-  "solarpower:wind_turbine_huge": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.3497237
-  },
-  "solarpower:wind_turbine_large": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.3497237
-  },
-  "solarpower:wind_turbine_medium": {
-    "maxWaterDepth": 70,
-    "implosionChance": 0.3497237
   },
   "tentaworks:copper_tentacle_rig": {
     "maxWaterDepth": 85,
