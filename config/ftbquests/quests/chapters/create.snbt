@@ -13,11 +13,22 @@
 	quests: [
 		{
 			id: "0F0C3B734073E4AB"
-			rewards: [{
-				id: "05636AF583A3CCD7"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "05636AF583A3CCD7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 5
+					id: "5A6B475F02B2E34A"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0EE61E1E7A2AB12D"
@@ -30,53 +41,86 @@
 		{
 			dependencies: ["0F0C3B734073E4AB"]
 			id: "0B9F96FF96A4AA57"
-			rewards: [{
-				id: "0B1D1597885CD465"
-				type: "xp"
-				xp: 30
-			}]
+			rewards: [
+				{
+					id: "0B1D1597885CD465"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 4
+					id: "3B37BCA093E9B3EC"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "017D363BCBE3A33D"
 				item: { count: 1, id: "create:shaft" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["0B9F96FF96A4AA57"]
 			id: "074886907CC8F07F"
-			rewards: [{
-				id: "00021ECF0E73015F"
-				type: "xp"
-				xp: 40
-			}]
+			rewards: [
+				{
+					id: "00021ECF0E73015F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 5
+					id: "2033AEBC9EDBED7D"
+					item: {
+						count: 1
+						id: "minecraft:slime_ball"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0C0591850746E2CF"
 				item: { count: 1, id: "create:cogwheel" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["074886907CC8F07F"]
 			id: "062A658BEE1E9D9D"
-			rewards: [{
-				id: "0ECD470F4EF7EFA5"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "0ECD470F4EF7EFA5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 10
+					id: "4C4688AA23F396A1"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "03709C1C71FFC2B7"
 				item: { count: 1, id: "create:large_cogwheel" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 0.0d
+			x: 5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["074886907CC8F07F"]
@@ -88,11 +132,10 @@
 					xp: 50
 				}
 				{
-					count: 2
-					id: "0F68A6303A9F34F3"
+					id: "6B325D454FB59E69"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "minecraft:bucket"
 					}
 					type: "item"
 				}
@@ -102,8 +145,8 @@
 				item: { count: 1, id: "create:water_wheel" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 1.5d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["074886907CC8F07F"]
@@ -115,11 +158,11 @@
 					xp: 50
 				}
 				{
-					count: 2
-					id: "07B6493EE825909B"
+					count: 5
+					id: "2108CE678D2C245F"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create:sail_frame"
 					}
 					type: "item"
 				}
@@ -129,24 +172,34 @@
 				item: { count: 1, id: "create:windmill_bearing" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 3.0d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["074886907CC8F07F"]
 			id: "0CCFCAB6211D02BB"
-			rewards: [{
-				id: "0C5BDCF14F8F30C7"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "0C5BDCF14F8F30C7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7DDEFBBB91236D52"
+					item: {
+						count: 1
+						id: "minecraft:iron_block"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0AD0947C791A4A97"
 				item: { count: 1, id: "create:mechanical_press" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 4.5d
+			x: 7.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["074886907CC8F07F"]
@@ -158,11 +211,11 @@
 					xp: 50
 				}
 				{
-					count: 2
-					id: "02CC0CAC0B48D185"
+					count: 5
+					id: "0320D01155A944AD"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "minecraft:wheat_seeds"
 					}
 					type: "item"
 				}
@@ -172,36 +225,25 @@
 				item: { count: 1, id: "create:millstone" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 6.0d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["062A658BEE1E9D9D"]
 			id: "0706616903C85E91"
-			rewards: [
-				{
-					id: "0F3D1A662A4E7C5D"
-					type: "xp"
-					xp: 60
-				}
-				{
-					count: 2
-					id: "0DCFCA2878D66CEB"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "0F3D1A662A4E7C5D"
+				type: "xp"
+				xp: 60
+			}]
 			tasks: [{
 				count: 2L
 				id: "0538DF94D3FD5DC3"
 				item: { count: 1, id: "create:crushing_wheel" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["074886907CC8F07F"]
@@ -213,11 +255,10 @@
 					xp: 50
 				}
 				{
-					count: 2
-					id: "0AE7270B49D2B1DF"
+					id: "53A237366D24079D"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create:encased_fan"
 					}
 					type: "item"
 				}
@@ -227,35 +268,24 @@
 				item: { count: 1, id: "create:encased_fan" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 7.5d
+			x: 2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0CCFCAB6211D02BB"]
 			id: "06210DDB63F5B0ED"
-			rewards: [
-				{
-					id: "0621652FF9B7B0F1"
-					type: "xp"
-					xp: 60
-				}
-				{
-					count: 2
-					id: "0E3ED13FC2B43537"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "0621652FF9B7B0F1"
+				type: "xp"
+				xp: 60
+			}]
 			tasks: [{
 				id: "094B5694A7C0348F"
 				item: { count: 1, id: "create:depot" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 4.5d
+			x: 5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0CCFCAB6211D02BB"]
@@ -270,8 +300,8 @@
 				item: { count: 1, id: "create:basin" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: 10.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0A8549B98BDA0BBB"]
@@ -286,25 +316,36 @@
 				item: { count: 1, id: "create:mechanical_mixer" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 6.0d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0EEECEB1AB5B9E85"]
 			id: "0D669A893A27F87F"
-			rewards: [{
-				id: "0E55E0F604570B5F"
-				type: "xp"
-				xp: 80
-			}]
+			rewards: [
+				{
+					id: "0E55E0F604570B5F"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "1BB7705F4B2EDF02"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "069BF27813622275"
 				item: { count: 1, id: "create:brass_ingot" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 6.0d
+			x: 10.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["0D669A893A27F87F"]
@@ -320,8 +361,8 @@
 				item: { count: 1, id: "create:brass_casing" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: 6.0d
+			x: 10.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["08F80BF2BA368575"]
@@ -337,8 +378,8 @@
 				item: { count: 1, id: "create:precision_mechanism" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.0d
+			x: 7.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0BF11C9BF6ED4E9D"]
@@ -353,63 +394,41 @@
 				item: { count: 1, id: "create:deployer" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 6.0d
+			x: 5.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["0BF11C9BF6ED4E9D"]
 			id: "0162DA3D800F1223"
-			rewards: [
-				{
-					id: "0B82AA5F648DE2BD"
-					type: "xp"
-					xp: 110
-				}
-				{
-					count: 2
-					id: "046351AD5922143B"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "0B82AA5F648DE2BD"
+				type: "xp"
+				xp: 110
+			}]
 			tasks: [{
 				count: 2L
 				id: "047F92D3F301C941"
 				item: { count: 1, id: "create:mechanical_crafter" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 7.5d
+			x: 7.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["074886907CC8F07F"]
 			id: "06B2BAC50896DDF7"
-			rewards: [
-				{
-					id: "062D927763E62613"
-					type: "xp"
-					xp: 50
-				}
-				{
-					count: 2
-					id: "0F6BA2DE51EE53F1"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "062D927763E62613"
+				type: "xp"
+				xp: 50
+			}]
 			tasks: [{
 				id: "04B39E98FFB2DDED"
 				item: { count: 1, id: "create:mechanical_drill" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 9.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["074886907CC8F07F"]
@@ -421,11 +440,11 @@
 					xp: 50
 				}
 				{
-					count: 2
-					id: "0932785D30499E9B"
+					count: 5
+					id: "306CB52F89AF6A03"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "minecraft:oak_log"
 					}
 					type: "item"
 				}
@@ -435,8 +454,8 @@
 				item: { count: 1, id: "create:mechanical_saw" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 10.5d
+			x: 7.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["0A8549B98BDA0BBB"]
@@ -452,62 +471,40 @@
 				item: { count: 1, id: "create:fluid_pipe" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 7.5d
+			x: 12.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["0744C924D76B378D"]
 			id: "071264876AEB0D27"
-			rewards: [
-				{
-					id: "0AF20565F81A705F"
-					type: "xp"
-					xp: 80
-				}
-				{
-					count: 2
-					id: "0CB815E948A88B1F"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "0AF20565F81A705F"
+				type: "xp"
+				xp: 80
+			}]
 			tasks: [{
 				id: "086B9503DFBAE86D"
 				item: { count: 1, id: "create:mechanical_pump" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 7.5d
+			x: 15.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0744C924D76B378D"]
 			id: "0F192F6E3D4F1803"
-			rewards: [
-				{
-					id: "0E5D51AF9688E125"
-					type: "xp"
-					xp: 80
-				}
-				{
-					count: 2
-					id: "0DBBB4879F027D83"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "0E5D51AF9688E125"
+				type: "xp"
+				xp: 80
+			}]
 			tasks: [{
 				id: "0389E7305A6885C1"
 				item: { count: 1, id: "create:spout" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 9.0d
+			x: 12.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0744C924D76B378D"]
@@ -522,8 +519,8 @@
 				item: { count: 1, id: "create:fluid_tank" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 10.5d
+			x: 12.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -531,29 +528,18 @@
 				"08F80BF2BA368575"
 			]
 			id: "088858AD6B9B755D"
-			rewards: [
-				{
-					id: "038412C69ADF0843"
-					type: "xp"
-					xp: 100
-				}
-				{
-					count: 2
-					id: "08324FB66FB98587"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "038412C69ADF0843"
+				type: "xp"
+				xp: 100
+			}]
 			tasks: [{
 				id: "0E61BA2C11800E67"
 				item: { count: 1, id: "create:steam_engine" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 8.25d
+			x: 12.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0BF11C9BF6ED4E9D"]
@@ -569,8 +555,8 @@
 				item: { count: 1, id: "create:track" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 9.0d
+			x: 10.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["0238E10734F71CD3"]
@@ -585,62 +571,40 @@
 				item: { count: 1, id: "create:track_station" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 9.0d
+			x: 12.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["02CFF3E492565FF5"]
 			id: "09E5761E29CCD37F"
-			rewards: [
-				{
-					id: "03440061569CCF83"
-					type: "xp"
-					xp: 130
-				}
-				{
-					count: 2
-					id: "0F925CD7A3196529"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "03440061569CCF83"
+				type: "xp"
+				xp: 130
+			}]
 			tasks: [{
 				id: "002A6B5A4F73ECCD"
 				item: { count: 1, id: "create:track_signal" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 9.0d
+			x: 15.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["0BF11C9BF6ED4E9D"]
 			id: "090537BCBCA76B33"
-			rewards: [
-				{
-					id: "043E9FCE7B55380B"
-					type: "xp"
-					xp: 110
-				}
-				{
-					count: 2
-					id: "0B00017E45C7CA5F"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "043E9FCE7B55380B"
+				type: "xp"
+				xp: 110
+			}]
 			tasks: [{
 				id: "077B0C8A3DF28AB3"
 				item: { count: 1, id: "create:schematicannon" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 10.5d
+			x: 5.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0E2A46AE02879A6B"]
@@ -652,11 +616,11 @@
 					xp: 120
 				}
 				{
-					count: 2
-					id: "01FEC59DBD3D48B3"
+					count: 5
+					id: "0CB1B328285AC87B"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "minecraft:potato"
 					}
 					type: "item"
 				}
@@ -666,8 +630,25 @@
 				item: { count: 1, id: "create:potato_cannon" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 6.0d
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			id: "7584AC958A1137B1"
+			rewards: [{
+				id: "5D2BB912287D8434"
+				item: {
+					count: 1
+					id: "minecraft:stick"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "063DA748502AC533"
+				type: "checkmark"
+			}]
+			x: 118.5d
+			y: 77.0d
 		}
 	]
 }

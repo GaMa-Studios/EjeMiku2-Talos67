@@ -16,11 +16,30 @@
 				id: "minecraft:heart_of_the_sea"
 			}
 			id: "0181ECF827744099"
-			rewards: [{
-				id: "0EC3F203F786C887"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "0EC3F203F786C887"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "12ADB7CF5C40240F"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "6CEEFA751460388D"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0152BEBF0028D90F"
 				type: "checkmark"
@@ -42,7 +61,7 @@
 				item: { count: 1, id: "minecraft:prismarine_shard" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -70,7 +89,7 @@
 				item: { count: 1, id: "minecraft:prismarine_crystals" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -87,7 +106,7 @@
 					id: "0CE01DFB2094FDCF"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "minecraft:prismarine"
 					}
 					type: "item"
 				}
@@ -97,8 +116,8 @@
 				item: { count: 1, id: "minecraft:nautilus_shell" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 1.5d
+			x: 5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0181ECF827744099"]
@@ -113,11 +132,10 @@
 					xp: 30
 				}
 				{
-					count: 4
-					id: "006E1FEA9AF84E43"
+					id: "232E1EDA0EADC283"
 					item: {
 						count: 1
-						id: "minecraft:prismarine_crystals"
+						id: "alexscaves:amber_curiosity"
 					}
 					type: "item"
 				}
@@ -127,8 +145,8 @@
 				id: "01D90600BE06B899"
 				type: "biome"
 			}]
-			x: 1.5d
-			y: 1.5d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0EED281199673655"]
@@ -157,8 +175,8 @@
 				id: "06D86EEEF1FDD1DB"
 				type: "biome"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0EED281199673655"]
@@ -177,7 +195,7 @@
 					id: "0F834C65D20B470F"
 					item: {
 						count: 1
-						id: "minecraft:prismarine_crystals"
+						id: "minecraft:blaze_powder"
 					}
 					type: "item"
 				}
@@ -187,8 +205,8 @@
 				id: "0E763B32E7610F35"
 				type: "biome"
 			}]
-			x: 3.0d
-			y: 4.5d
+			x: -2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["01E2DBC1BD5C48C7"]
@@ -203,11 +221,15 @@
 					xp: 50
 				}
 				{
-					count: 4
 					id: "0893851B8760FBB7"
 					item: {
+						components: {
+							"minecraft:potion_contents": {
+								potion: "alexscaves:magnetizing"
+							}
+						}
 						count: 1
-						id: "minecraft:prismarine_crystals"
+						id: "minecraft:potion"
 					}
 					type: "item"
 				}
@@ -217,8 +239,8 @@
 				id: "0A74AA5A46672F2F"
 				type: "biome"
 			}]
-			x: 4.5d
-			y: 3.0d
+			x: 5.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["05C7143BB41A76E3"]
@@ -233,11 +255,11 @@
 					xp: 50
 				}
 				{
-					count: 2
+					count: 12
 					id: "0621E94AACE7351B"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -247,8 +269,8 @@
 				id: "084ECFD1ADF063C7"
 				type: "biome"
 			}]
-			x: 4.5d
-			y: 4.5d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0EED281199673655"]
@@ -267,7 +289,7 @@
 					id: "084942F552D07C0B"
 					item: {
 						count: 1
-						id: "minecraft:prismarine_crystals"
+						id: "minecraft:shroomlight"
 					}
 					type: "item"
 				}
@@ -277,8 +299,8 @@
 				id: "032E8CBE79EFC167"
 				type: "biome"
 			}]
-			x: 3.0d
-			y: 6.0d
+			x: -2.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["0F847D25E36F951B"]
@@ -297,7 +319,7 @@
 					id: "01F78C76C1813E89"
 					item: {
 						count: 1
-						id: "minecraft:prismarine_crystals"
+						id: "minecraft:amethyst_block"
 					}
 					type: "item"
 				}
@@ -307,8 +329,8 @@
 				id: "0340D8C1E9E287B1"
 				type: "biome"
 			}]
-			x: 4.5d
-			y: 6.0d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["0F847D25E36F951B"]
@@ -337,8 +359,8 @@
 				id: "0643A6F9450227D3"
 				type: "biome"
 			}]
-			x: 4.5d
-			y: 7.5d
+			x: -5.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["0F847D25E36F951B"]
@@ -357,7 +379,7 @@
 					id: "098FC316C1806D6B"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "minecraft:bubble_coral"
 					}
 					type: "item"
 				}
@@ -367,8 +389,8 @@
 				id: "024F5726E58EC1AF"
 				type: "biome"
 			}]
-			x: 4.5d
-			y: 9.0d
+			x: -5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -390,7 +412,7 @@
 					id: "034250E905AD2401"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:flesh_bits"
 					}
 					type: "item"
 				}
@@ -400,8 +422,8 @@
 				id: "040A37F879EC549D"
 				type: "biome"
 			}]
-			x: 6.0d
-			y: 6.75d
+			x: -2.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["0EE1798B223DC13D"]
@@ -420,7 +442,7 @@
 					id: "0DEE371742242C43"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:sea_glass_shards"
 					}
 					type: "item"
 				}
@@ -430,8 +452,8 @@
 				id: "042AC766C83546FD"
 				type: "biome"
 			}]
-			x: 6.0d
-			y: 3.0d
+			x: 2.5d
+			y: 5.0d
 		}
 	]
 }

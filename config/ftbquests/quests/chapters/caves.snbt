@@ -25,7 +25,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0A823A26756D0701"]
@@ -52,8 +52,8 @@
 				item: { count: 1, id: "alexscaves:sulfur_dust" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 0.0d
+			x: 5.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0A823A26756D0701"]
@@ -79,8 +79,8 @@
 				item: { count: 1, id: "alexscaves:geothermal_vent" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 1.5d
+			x: 2.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0A823A26756D0701"]
@@ -96,8 +96,8 @@
 				item: { count: 1, id: "alexscaves:radrock" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 3.0d
+			x: 0.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["033487DA1FD208F3"]
@@ -113,8 +113,8 @@
 				item: { count: 1, id: "alexscaves:uranium" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 2.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["034D6DEC1F7BC557"]
@@ -130,8 +130,8 @@
 				item: { count: 1, id: "alexscaves:uranium_shard" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 3.0d
+			x: 5.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["08C19310304B5D1F"]
@@ -146,8 +146,8 @@
 				item: { count: 1, id: "alexscaves:hazmat_mask" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 3.0d
+			x: 5.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["07F1C97E6917F4AD"]
@@ -173,8 +173,8 @@
 				item: { count: 1, id: "alexscaves:hazmat_chestplate" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 3.0d
+			x: 5.0d
+			y: 5.5d
 		}
 		{
 			id: "06836CAECEFA3B4B"
@@ -190,7 +190,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 1.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["06836CAECEFA3B4B"]
@@ -217,8 +217,8 @@
 				item: { count: 1, id: "alexscaves:metal_swarf" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 4.5d
+			x: 0.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["06836CAECEFA3B4B"]
@@ -245,8 +245,8 @@
 				item: { count: 1, id: "alexscaves:scrap_metal" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 6.0d
+			x: 2.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["06836CAECEFA3B4B"]
@@ -262,8 +262,8 @@
 				item: { count: 1, id: "alexscaves:raw_scarlet_neodymium" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 7.5d
+			x: -2.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["06836CAECEFA3B4B"]
@@ -279,8 +279,8 @@
 				item: { count: 1, id: "alexscaves:raw_azure_neodymium" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 9.0d
+			x: 2.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["0988F97BCD94E95F"]
@@ -307,8 +307,8 @@
 				item: { count: 1, id: "alexscaves:scarlet_neodymium_ingot" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 7.5d
+			x: -2.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["0E0F0C3893178FC3"]
@@ -335,8 +335,8 @@
 				item: { count: 1, id: "alexscaves:azure_neodymium_ingot" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.0d
+			x: 5.0d
+			y: 8.0d
 		}
 		{
 			id: "0431A8A676ADB5C9"
@@ -356,13 +356,21 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "0921D39FE78FE211"
-				item: { count: 1, id: "alexscaves:amber_curiosity" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 3.0d
+			tasks: [
+				{
+					id: "0921D39FE78FE211"
+					item: { count: 1, id: "alexscaves:amber_curiosity" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "2A5B04CA658CF91C"
+					item: { count: 1, id: "alexscaves:ambersol" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -1.0d
 		}
 		{
 			id: "08EAEAEDF6C75829"
@@ -377,8 +385,8 @@
 				item: { count: 1, id: "alexscaves:sea_glass_shards" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 4.5d
+			x: 2.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["08EAEAEDF6C75829"]
@@ -393,8 +401,8 @@
 				item: { count: 1, id: "alexscaves:sundrop" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 10.5d
+			x: 2.5d
+			y: 13.0d
 		}
 		{
 			dependencies: ["0D280352F34AE0D7"]
@@ -409,8 +417,8 @@
 				item: { count: 1, id: "alexscaves:block_of_pearl" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 10.5d
+			x: 0.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["02038FEBD0AC0B03"]
@@ -436,7 +444,7 @@
 				item: { count: 1, id: "alexscaves:gazing_pearl" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 0.0d
 			y: 10.5d
 		}
 		{
@@ -452,8 +460,8 @@
 				item: { count: 1, id: "alexscaves:trilocaris_tail" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 6.0d
+			x: 2.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["033487DA1FD208F3"]
@@ -480,8 +488,8 @@
 				item: { count: 1, id: "alexscaves:radgill" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 4.5d
+			x: -2.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["08EAEAEDF6C75829"]
@@ -508,8 +516,8 @@
 				item: { count: 1, id: "alexscaves:tripodfish" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 12.0d
+			x: 5.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["08EAEAEDF6C75829"]
@@ -536,23 +544,35 @@
 				item: { count: 1, id: "alexscaves:lanternfish" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 13.5d
+			x: 5.0d
+			y: 13.0d
 		}
 		{
 			id: "02451AB7AAD2CC2B"
-			rewards: [{
-				id: "02F042440865EFD5"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "02F042440865EFD5"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 32
+					id: "78F21C780A45C45F"
+					item: {
+						count: 1
+						id: "alexsmobs:large_catfish_bucket"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
+				count: 5L
 				id: "023BE47EFE3C435B"
 				item: { count: 1, id: "alexsmobs:medium_catfish_bucket" }
 				type: "item"
 			}]
 			x: 0.0d
-			y: 7.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["02451AB7AAD2CC2B"]
@@ -568,8 +588,8 @@
 				item: { count: 1, id: "alexsmobs:fish_bones" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 16.5d
+			x: -2.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["0D8CD97D62C64C49"]
@@ -585,8 +605,8 @@
 				item: { count: 1, id: "alexsmobs:shark_tooth" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 16.5d
+			x: -2.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["0B1F4F3B11716D07"]
@@ -612,8 +632,8 @@
 				item: { count: 1, id: "alexsmobs:crystalized_banana_slug_mucus" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 16.5d
+			x: -2.5d
+			y: 13.0d
 		}
 	]
 }

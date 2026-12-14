@@ -24,34 +24,23 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0F401BA5F6ADFB93"]
 			id: "04880545FC69AE47"
-			rewards: [
-				{
-					id: "0CA35B68A6543269"
-					type: "xp"
-					xp: 30
-				}
-				{
-					count: 2
-					id: "06804FD2B3D0B211"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "0CA35B68A6543269"
+				type: "xp"
+				xp: 30
+			}]
 			tasks: [{
 				id: "02BAFBEAE0115B45"
 				item: { count: 1, id: "createoreexcavation:vein_atlas" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 0.0d
+			x: -2.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0F401BA5F6ADFB93"]
@@ -66,7 +55,7 @@
 				item: { count: 1, id: "createoreexcavation:sample_drill" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 2.5d
 			y: 1.5d
 		}
 		{
@@ -82,7 +71,7 @@
 				item: { count: 1, id: "createoreexcavation:drill" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 5.5d
 			y: 1.5d
 		}
 		{
@@ -98,8 +87,8 @@
 				item: { count: 1, id: "createoreexcavation:drilling_machine" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 1.5d
+			x: 2.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["043BADD0DB4CBE01"]
@@ -125,51 +114,48 @@
 				item: { count: 1, id: "createoreexcavation:extractor" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 1.5d
+			x: 5.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0E69B2051DCC3061"]
 			id: "09C920472E24F295"
 			rewards: [{
-				id: "07AE4E5B2DBE53A7"
-				type: "xp"
-				xp: 50
+				count: 3
+				id: "4C8D86A04E29CCE4"
+				item: {
+					count: 1
+					id: "minecraft:netherite_scrap"
+				}
+				type: "item"
 			}]
 			tasks: [{
 				id: "0C9C6DA3C9C75295"
 				item: { count: 1, id: "createoreexcavation:diamond_drill" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 3.0d
+			x: 5.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["09C920472E24F295"]
 			id: "0986DBB4698B63FF"
-			rewards: [
-				{
-					id: "0A200B846DD20BEF"
-					type: "xp"
-					xp: 60
+			rewards: [{
+				count: 2
+				id: "08F9681C18B515B9"
+				item: {
+					count: 1
+					id: "minecraft:netherite_ingot"
 				}
-				{
-					count: 2
-					id: "08F9681C18B515B9"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "06A673CB8DAD51DB"
 				item: { count: 1, id: "createoreexcavation:netherite_drill" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 3.0d
+			x: 5.5d
+			y: 6.5d
 		}
 		{
 			id: "0A23B1E335446D97"
@@ -183,7 +169,7 @@
 				item: { count: 1, id: "createdieselgenerators:oil_scanner" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -2.5d
 			y: 1.5d
 		}
 		{
@@ -199,8 +185,8 @@
 				item: { count: 1, id: "createdieselgenerators:pumpjack_hole" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 3.0d
+			x: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["041396FBDBD38743"]
@@ -215,8 +201,8 @@
 				item: { count: 1, id: "createdieselgenerators:pumpjack_head" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["05F706A0EB737A7F"]
@@ -231,8 +217,8 @@
 				item: { count: 1, id: "createdieselgenerators:pumpjack_crank" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 4.5d
+			x: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["05F706A0EB737A7F"]
@@ -247,8 +233,8 @@
 				item: { count: 1, id: "createdieselgenerators:pumpjack_bearing" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 6.0d
+			x: -2.5d
+			y: 6.5d
 		}
 		{
 			dependencies: [
@@ -266,8 +252,8 @@
 				item: { count: 1, id: "createdieselgenerators:distillation_controller" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 5.25d
+			x: 0.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["09DB782B8366D043"]
@@ -284,8 +270,8 @@
 				id: "0FA3D3497A6C9033"
 				type: "checkmark"
 			}]
-			x: 7.5d
-			y: 5.25d
+			x: 2.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["09DB782B8366D043"]
@@ -300,8 +286,8 @@
 				item: { count: 1, id: "createdieselgenerators:canister" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 6.75d
+			x: 0.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["05C1226E0CE2564D"]
@@ -316,8 +302,8 @@
 				item: { count: 1, id: "createdieselgenerators:diesel_engine" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 5.25d
+			x: 5.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0E7DFEB571003FAD"]
@@ -332,8 +318,8 @@
 				item: { count: 1, id: "createdieselgenerators:large_diesel_engine" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: 5.25d
+			x: 5.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["065E9B077F077ABD"]
@@ -359,35 +345,24 @@
 				item: { count: 1, id: "createdieselgenerators:huge_diesel_engine" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 5.25d
+			x: 2.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["0A23B1E335446D97"]
 			id: "01DF393B78247285"
-			rewards: [
-				{
-					id: "0D992E0451145E23"
-					type: "xp"
-					xp: 30
-				}
-				{
-					count: 2
-					id: "093D1F732F7AA4B1"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "0D992E0451145E23"
+				type: "xp"
+				xp: 30
+			}]
 			tasks: [{
 				id: "0F6D63AD29635E27"
 				item: { count: 1, id: "createdieselgenerators:bulk_fermenter" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 4.5d
+			x: -2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["0ED1FFF01E1A4619"]
@@ -413,8 +388,8 @@
 				item: { count: 1, id: "createdieselgenerators:burner" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 6.75d
+			x: 2.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["09DB782B8366D043"]
@@ -441,8 +416,8 @@
 				item: { count: 1, id: "createdieselgenerators:asphalt_block" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 8.25d
+			x: -2.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0ED1FFF01E1A4619"]
@@ -457,8 +432,8 @@
 				item: { count: 1, id: "createdieselgenerators:chemical_sprayer" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 8.25d
+			x: -2.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["0B00AB7D0D01D45D"]
@@ -484,8 +459,8 @@
 				item: { count: 1, id: "createdieselgenerators:chemical_turret" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: 8.25d
+			x: 0.0d
+			y: 11.5d
 		}
 	]
 }
