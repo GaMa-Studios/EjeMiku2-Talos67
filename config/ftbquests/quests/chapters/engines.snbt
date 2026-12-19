@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "engines"
-	group: ""
+	group: "5E7A1C0000000002"
 	icon: {
 		id: "loconautics:boiler_tubes"
 	}
 	id: "0BA916B2363F9C71"
 	images: [ ]
-	order_index: 6
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -16,7 +16,7 @@
 			rewards: [{
 				id: "0AC2B7DA064D6FA1"
 				type: "xp"
-				xp: 20
+				xp: 45
 			}]
 			tasks: [{
 				count: 8L
@@ -34,14 +34,13 @@
 				{
 					id: "0F444527FE713A0F"
 					type: "xp"
-					xp: 30
+					xp: 50
 				}
 				{
-					count: 2
 					id: "0F6D2D15FA941E83"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:industrial_iron_sheet"
 					}
 					type: "item"
 				}
@@ -61,7 +60,7 @@
 			rewards: [{
 				id: "02DD75D2AECCDE3F"
 				type: "xp"
-				xp: 30
+				xp: 50
 			}]
 			tasks: [{
 				count: 4L
@@ -78,7 +77,7 @@
 			rewards: [{
 				id: "088810EF4268A2B5"
 				type: "xp"
-				xp: 40
+				xp: 55
 			}]
 			tasks: [{
 				count: 4L
@@ -95,7 +94,7 @@
 			rewards: [{
 				id: "09AA912A1367A003"
 				type: "xp"
-				xp: 50
+				xp: 60
 			}]
 			tasks: [{
 				id: "0C6FE2A369DB1149"
@@ -111,7 +110,7 @@
 			rewards: [{
 				id: "09B8C11118EFC345"
 				type: "xp"
-				xp: 60
+				xp: 65
 			}]
 			tasks: [{
 				count: 4L
@@ -129,14 +128,13 @@
 				{
 					id: "0EF1ACD47A53C96D"
 					type: "xp"
-					xp: 60
+					xp: 65
 				}
 				{
-					count: 2
 					id: "0D4A81F6A9AF252D"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:industrial_iron_rod"
 					}
 					type: "item"
 				}
@@ -159,11 +157,10 @@
 					xp: 70
 				}
 				{
-					count: 2
 					id: "04E467489AEE2E7D"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:industrial_pipe"
 					}
 					type: "item"
 				}
@@ -198,7 +195,7 @@
 			rewards: [{
 				id: "06D6981BEF6F5075"
 				type: "xp"
-				xp: 80
+				xp: 75
 			}]
 			tasks: [{
 				id: "0F9D118CBA94DAD3"
@@ -214,7 +211,7 @@
 			rewards: [{
 				id: "07C138FCCB3E8EA7"
 				type: "xp"
-				xp: 60
+				xp: 65
 			}]
 			tasks: [{
 				count: 4L
@@ -235,11 +232,10 @@
 					xp: 70
 				}
 				{
-					count: 2
 					id: "02234BB35A1ABE05"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:boiler_tubes"
 					}
 					type: "item"
 				}
@@ -258,7 +254,7 @@
 			rewards: [{
 				id: "07429A24371A8669"
 				type: "xp"
-				xp: 40
+				xp: 55
 			}]
 			tasks: [{
 				id: "041C4D54FA3E3F59"
@@ -274,7 +270,7 @@
 			rewards: [{
 				id: "0AD2CE4353F8705F"
 				type: "xp"
-				xp: 50
+				xp: 60
 			}]
 			tasks: [{
 				id: "0BAD110B27FDC1DB"
@@ -291,14 +287,13 @@
 				{
 					id: "05F67D06A43E9D3B"
 					type: "xp"
-					xp: 60
+					xp: 65
 				}
 				{
-					count: 2
 					id: "0ECCDDC345D33DAB"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:andesite_plated_firebox"
 					}
 					type: "item"
 				}
@@ -319,14 +314,13 @@
 				{
 					id: "0224AD5165127989"
 					type: "xp"
-					xp: 90
+					xp: 80
 				}
 				{
-					count: 2
 					id: "0AAB2978EB90D407"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:andesite_plated_boiler_body"
 					}
 					type: "item"
 				}
@@ -344,7 +338,7 @@
 			rewards: [{
 				id: "09762F900B237433"
 				type: "xp"
-				xp: 20
+				xp: 45
 			}]
 			tasks: [{
 				count: 4L
@@ -361,7 +355,7 @@
 			rewards: [{
 				id: "0DFC8251DC679F33"
 				type: "xp"
-				xp: 30
+				xp: 50
 			}]
 			tasks: [{
 				count: 4L
@@ -378,7 +372,7 @@
 			rewards: [{
 				id: "09A3B5EE908A4C5F"
 				type: "xp"
-				xp: 40
+				xp: 55
 			}]
 			tasks: [{
 				count: 4L
@@ -395,7 +389,7 @@
 			rewards: [{
 				id: "0F529CF236E2B857"
 				type: "xp"
-				xp: 50
+				xp: 60
 			}]
 			tasks: [{
 				count: 2L
@@ -412,7 +406,7 @@
 			rewards: [{
 				id: "065AD7AD07C814A3"
 				type: "xp"
-				xp: 60
+				xp: 65
 			}]
 			tasks: [{
 				count: 2L
@@ -429,7 +423,7 @@
 			rewards: [{
 				id: "01D7D5A4184ECF95"
 				type: "xp"
-				xp: 60
+				xp: 65
 			}]
 			tasks: [{
 				count: 2L
@@ -466,14 +460,13 @@
 				{
 					id: "0F726AB8089E3B61"
 					type: "xp"
-					xp: 80
+					xp: 75
 				}
 				{
-					count: 2
 					id: "03B732350E99398D"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:brass_plated_firebox"
 					}
 					type: "item"
 				}
@@ -496,11 +489,10 @@
 					xp: 70
 				}
 				{
-					count: 2
 					id: "0CE29107F5B02AED"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:boiler_bogey"
 					}
 					type: "item"
 				}
@@ -521,14 +513,13 @@
 				{
 					id: "04F9F0EDAD7E0D41"
 					type: "xp"
-					xp: 80
+					xp: 75
 				}
 				{
-					count: 2
 					id: "0671A694585C83EF"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:locomotive_valve"
 					}
 					type: "item"
 				}
@@ -546,7 +537,7 @@
 			rewards: [{
 				id: "091670A25A3C81F7"
 				type: "xp"
-				xp: 20
+				xp: 45
 			}]
 			tasks: [{
 				id: "07E970D1D3DEA8DF"
@@ -562,7 +553,7 @@
 			rewards: [{
 				id: "04E06EF9AE52FC29"
 				type: "xp"
-				xp: 30
+				xp: 50
 			}]
 			tasks: [{
 				id: "0835DEFB88A47A2B"
@@ -578,7 +569,7 @@
 			rewards: [{
 				id: "0DBFA7C807BD6D8B"
 				type: "xp"
-				xp: 40
+				xp: 55
 			}]
 			tasks: [{
 				id: "0D376DF462331F39"
@@ -595,14 +586,13 @@
 				{
 					id: "04E1F2BF2B4501BB"
 					type: "xp"
-					xp: 50
+					xp: 60
 				}
 				{
-					count: 2
 					id: "03C8B66184ED351F"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:locomotive_gauge"
 					}
 					type: "item"
 				}
@@ -620,7 +610,7 @@
 			rewards: [{
 				id: "0E717813A67D2C9F"
 				type: "xp"
-				xp: 20
+				xp: 45
 			}]
 			tasks: [{
 				id: "0B6AC0AA46363255"
@@ -637,14 +627,13 @@
 				{
 					id: "02CDAE8A295FC4C3"
 					type: "xp"
-					xp: 30
+					xp: 50
 				}
 				{
-					count: 2
 					id: "0E17403BEDDF477B"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "loconautics:raw_cerisene"
 					}
 					type: "item"
 				}

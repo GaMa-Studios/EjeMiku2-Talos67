@@ -2,21 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "caves"
-	group: ""
+	group: "5E7A1C0000000003"
 	icon: {
 		id: "alexscaves:sulfur"
 	}
 	id: "0F668ADF4E0100F5"
 	images: [ ]
-	order_index: 8
-	quest_links: [ ]
+	order_index: 2
+	quest_links: [{
+		id: "7A11000000000004"
+		linked_quest: "02E5ED36FB288773"
+		x: 7.5d
+		y: 1.0d
+	}]
 	quests: [
 		{
 			id: "0A823A26756D0701"
 			rewards: [{
 				id: "0D99CE4DD25F5833"
 				type: "xp"
-				xp: 20
+				xp: 55
 			}]
 			tasks: [{
 				count: 8L
@@ -34,14 +39,13 @@
 				{
 					id: "0EF925B6D1B13019"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 				{
-					count: 2
 					id: "0EB2A1571DC8A5CB"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:sulfur"
 					}
 					type: "item"
 				}
@@ -62,14 +66,13 @@
 				{
 					id: "0EC585BA71AAEF4D"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 				{
-					count: 2
 					id: "0C1E587C3AA560C7"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:sulfur_dust"
 					}
 					type: "item"
 				}
@@ -88,7 +91,7 @@
 			rewards: [{
 				id: "08B37498734B62BD"
 				type: "xp"
-				xp: 30
+				xp: 60
 			}]
 			tasks: [{
 				count: 8L
@@ -105,7 +108,7 @@
 			rewards: [{
 				id: "02F4D1B810A0B4E9"
 				type: "xp"
-				xp: 40
+				xp: 65
 			}]
 			tasks: [{
 				count: 4L
@@ -122,7 +125,7 @@
 			rewards: [{
 				id: "0DAE6CDA4ECC3D19"
 				type: "xp"
-				xp: 50
+				xp: 70
 			}]
 			tasks: [{
 				count: 4L
@@ -139,7 +142,7 @@
 			rewards: [{
 				id: "011DC79CE4A9F521"
 				type: "xp"
-				xp: 60
+				xp: 75
 			}]
 			tasks: [{
 				id: "0165383F06146CA7"
@@ -156,14 +159,13 @@
 				{
 					id: "05F8A226375AC14D"
 					type: "xp"
-					xp: 70
+					xp: 80
 				}
 				{
-					count: 2
 					id: "0F77EA022AEF98D5"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:geothermal_vent"
 					}
 					type: "item"
 				}
@@ -181,7 +183,7 @@
 			rewards: [{
 				id: "04FA944DECC008C7"
 				type: "xp"
-				xp: 20
+				xp: 55
 			}]
 			tasks: [{
 				count: 8L
@@ -199,14 +201,13 @@
 				{
 					id: "0555A6456E7F7D6B"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 				{
-					count: 2
 					id: "08986F0D93ED209F"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:radrock"
 					}
 					type: "item"
 				}
@@ -227,14 +228,13 @@
 				{
 					id: "09A4820D687CD817"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 				{
-					count: 2
 					id: "0A5E8E90CF08A2EF"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:uranium"
 					}
 					type: "item"
 				}
@@ -254,7 +254,7 @@
 			rewards: [{
 				id: "02A7665F9827DAA3"
 				type: "xp"
-				xp: 30
+				xp: 60
 			}]
 			tasks: [{
 				count: 4L
@@ -271,7 +271,7 @@
 			rewards: [{
 				id: "021BC8DFF780CFE5"
 				type: "xp"
-				xp: 30
+				xp: 60
 			}]
 			tasks: [{
 				count: 4L
@@ -289,14 +289,13 @@
 				{
 					id: "0809922F1F137A01"
 					type: "xp"
-					xp: 40
+					xp: 65
 				}
 				{
-					count: 2
 					id: "02DC9A6BB0169A61"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:uranium_shard"
 					}
 					type: "item"
 				}
@@ -317,14 +316,13 @@
 				{
 					id: "01CD1FF25F116813"
 					type: "xp"
-					xp: 40
+					xp: 65
 				}
 				{
-					count: 2
 					id: "0798A7980427DE8D"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:hazmat_mask"
 					}
 					type: "item"
 				}
@@ -344,14 +342,13 @@
 				{
 					id: "08612C96E7EE8A3B"
 					type: "xp"
-					xp: 20
+					xp: 55
 				}
 				{
-					count: 2
 					id: "004DFF7D1F6DA80D"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:hazmat_chestplate"
 					}
 					type: "item"
 				}
@@ -377,7 +374,7 @@
 			rewards: [{
 				id: "0693A323EEC016E1"
 				type: "xp"
-				xp: 20
+				xp: 55
 			}]
 			tasks: [{
 				count: 8L
@@ -394,7 +391,7 @@
 			rewards: [{
 				id: "04205D1946D1A02B"
 				type: "xp"
-				xp: 30
+				xp: 60
 			}]
 			tasks: [{
 				id: "0D64F49B70EF5569"
@@ -410,7 +407,7 @@
 			rewards: [{
 				id: "0D78BAFE69B2DF3F"
 				type: "xp"
-				xp: 40
+				xp: 65
 			}]
 			tasks: [{
 				id: "00E92BFD39E0A03F"
@@ -427,14 +424,13 @@
 				{
 					id: "0F1A1E353BB3A2D3"
 					type: "xp"
-					xp: 50
+					xp: 70
 				}
 				{
-					count: 2
 					id: "00BE9C06D73676FF"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:galena"
 					}
 					type: "item"
 				}
@@ -452,7 +448,7 @@
 			rewards: [{
 				id: "012E2AF69F6D7E01"
 				type: "xp"
-				xp: 20
+				xp: 55
 			}]
 			tasks: [{
 				count: 2L
@@ -470,14 +466,13 @@
 				{
 					id: "06AB3732769AE6D5"
 					type: "xp"
-					xp: 40
+					xp: 65
 				}
 				{
-					count: 2
 					id: "0AFEB5102F81B04B"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:metal_swarf"
 					}
 					type: "item"
 				}
@@ -498,14 +493,13 @@
 				{
 					id: "0B12F125F2CC74C3"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 				{
-					count: 2
 					id: "091580D20AC2BD11"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:scrap_metal"
 					}
 					type: "item"
 				}
@@ -526,14 +520,13 @@
 				{
 					id: "0302B63DD1FF5963"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 				{
-					count: 2
 					id: "0987BF3FB398BBC7"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:raw_scarlet_neodymium"
 					}
 					type: "item"
 				}
@@ -553,10 +546,10 @@
 				{
 					id: "02F042440865EFD5"
 					type: "xp"
-					xp: 20
+					xp: 55
 				}
 				{
-					count: 32
+					count: 10
 					id: "78F21C780A45C45F"
 					item: {
 						count: 1
@@ -580,7 +573,7 @@
 			rewards: [{
 				id: "01783FA74FAB0C6B"
 				type: "xp"
-				xp: 30
+				xp: 60
 			}]
 			tasks: [{
 				count: 4L
@@ -597,7 +590,7 @@
 			rewards: [{
 				id: "06D2F932084C3D67"
 				type: "xp"
-				xp: 40
+				xp: 65
 			}]
 			tasks: [{
 				count: 2L
@@ -615,14 +608,13 @@
 				{
 					id: "00C67DEC2E2CDBE9"
 					type: "xp"
-					xp: 50
+					xp: 70
 				}
 				{
-					count: 2
 					id: "0788EF218D315F7D"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "alexscaves:raw_azure_neodymium"
 					}
 					type: "item"
 				}

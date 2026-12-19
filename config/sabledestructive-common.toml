@@ -2,7 +2,7 @@
 [general]
 	enabled = true
 	effects = true
-	fancyVanishEffect = true
+	fancyVanishEffect = false
 	allowDetach = true
 	handleExplosions = true
 	affectOnlySubLevelBlocks = false
@@ -32,7 +32,7 @@
 	penetrationMaxBlocks = 2
 	# Default: 96
 	# Range: 8 ~ 512
-	breaksPerTick = 96
+	breaksPerTick = 32
 
 [detach]
 	#Off means one damaged block becomes one detached body.
@@ -49,7 +49,7 @@
 
 [shockwave]
 	enabled = true
-	fallingDust = true
+	fallingDust = false
 	# Default: 14.0
 	# Range: 2.0 ~ 80.0
 	minimumImpactSpeed = 14.0
@@ -62,7 +62,7 @@
 	# Default: 1.1
 	# Range: 0.2 ~ 3.0
 	knockbackScale = 1.1
-	epicImpactFx = true
+	epicImpactFx = false
 	cameraShake = true
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0

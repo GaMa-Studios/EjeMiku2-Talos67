@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "sub"
-	group: ""
+	group: "5E7A1C0000000002"
 	icon: {
 		id: "create_submarine:command_sub"
 	}
 	id: "0128F6238F6E57CF"
 	images: [ ]
-	order_index: 4
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -16,7 +16,7 @@
 			rewards: [{
 				id: "07C007FFD3A50ABD"
 				type: "xp"
-				xp: 20
+				xp: 35
 			}]
 			tasks: [{
 				id: "0686321BF8F894ED"
@@ -32,7 +32,7 @@
 			rewards: [{
 				id: "0D7EE4ABCC9FBF17"
 				type: "xp"
-				xp: 30
+				xp: 40
 			}]
 			tasks: [{
 				id: "085077CDB0588CDF"
@@ -48,7 +48,7 @@
 			rewards: [{
 				id: "0D47A9EDAEFFEB93"
 				type: "xp"
-				xp: 40
+				xp: 45
 			}]
 			tasks: [{
 				id: "0107DAFF53E7A535"
@@ -107,7 +107,7 @@
 			rewards: [{
 				id: "0343489EE5694EC3"
 				type: "xp"
-				xp: 40
+				xp: 45
 			}]
 			tasks: [{
 				id: "0BA242ED8D4D3E4D"
@@ -143,14 +143,13 @@
 				{
 					id: "06AFC96D85EEE473"
 					type: "xp"
-					xp: 60
+					xp: 55
 				}
 				{
-					count: 2
 					id: "0676DF96E249AF81"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create_submarine:oxygene_diffuser"
 					}
 					type: "item"
 				}
@@ -169,7 +168,7 @@
 			rewards: [{
 				id: "0736C6CF47F948A1"
 				type: "xp"
-				xp: 60
+				xp: 55
 			}]
 			tasks: [{
 				count: 2L
@@ -186,7 +185,7 @@
 			rewards: [{
 				id: "056DCE7629E09259"
 				type: "xp"
-				xp: 70
+				xp: 60
 			}]
 			tasks: [{
 				id: "0B78BFCEE2910A03"
@@ -203,14 +202,14 @@
 				{
 					id: "0F5407CF6B33EDB9"
 					type: "xp"
-					xp: 70
+					xp: 60
 				}
 				{
-					count: 5
+					count: 4
 					id: "0F193EC8AD620C2A"
 					item: {
 						count: 1
-						id: "create_submarine:floater"
+						id: "minecraft:iron_ingot"
 					}
 					type: "item"
 				}
@@ -229,7 +228,7 @@
 			rewards: [{
 				id: "0E6B11562422FA65"
 				type: "xp"
-				xp: 80
+				xp: 65
 			}]
 			tasks: [{
 				id: "046967C6AC1DF105"
@@ -246,7 +245,7 @@
 				{
 					id: "03459C9F2A9E75ED"
 					type: "xp"
-					xp: 80
+					xp: 65
 				}
 				{
 					count: 16
@@ -276,7 +275,7 @@
 			rewards: [{
 				id: "08014899714927E7"
 				type: "xp"
-				xp: 90
+				xp: 70
 			}]
 			tasks: [{
 				id: "0C9EEA5DDB9CB0B3"
@@ -293,14 +292,13 @@
 				{
 					id: "0AA3A3E7B2E51E17"
 					type: "xp"
-					xp: 100
+					xp: 75
 				}
 				{
-					count: 2
 					id: "0E61B4BAB1D04C35"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create_submarine:electrolyzer"
 					}
 					type: "item"
 				}
@@ -320,14 +318,13 @@
 				{
 					id: "0F6D16A2A5186651"
 					type: "xp"
-					xp: 100
+					xp: 75
 				}
 				{
-					count: 2
 					id: "0754E0B80C0D1EF3"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create_submarine:diving_chestplate"
 					}
 					type: "item"
 				}
@@ -347,14 +344,13 @@
 				{
 					id: "08306505A8E131CD"
 					type: "xp"
-					xp: 100
+					xp: 75
 				}
 				{
-					count: 2
 					id: "01F999473A5184E3"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create_submarine:diving_leggings"
 					}
 					type: "item"
 				}
@@ -373,7 +369,7 @@
 			rewards: [{
 				id: "0F54D70A066E4CF7"
 				type: "xp"
-				xp: 100
+				xp: 75
 			}]
 			tasks: [{
 				id: "0CF0A728B114DEAB"
@@ -390,14 +386,13 @@
 				{
 					id: "0E6DD58FE7D4AD1D"
 					type: "xp"
-					xp: 100
+					xp: 75
 				}
 				{
-					count: 2
 					id: "00F94CCD8B469F9F"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create_submarine:pressure_goggles"
 					}
 					type: "item"
 				}
@@ -417,14 +412,13 @@
 				{
 					id: "004B3D6B4FE9977F"
 					type: "xp"
-					xp: 100
+					xp: 75
 				}
 				{
-					count: 2
 					id: "0822380864EFE973"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create_submarine:copper_pressurizer"
 					}
 					type: "item"
 				}
@@ -444,14 +438,13 @@
 				{
 					id: "048D7B61CF9BF33F"
 					type: "xp"
-					xp: 40
+					xp: 45
 				}
 				{
-					count: 2
 					id: "03C2CD12A38C7751"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create_submarine:iron_pressurizer"
 					}
 					type: "item"
 				}
@@ -470,7 +463,7 @@
 			rewards: [{
 				id: "0AF825AB20697D5F"
 				type: "xp"
-				xp: 100
+				xp: 75
 			}]
 			tasks: [{
 				id: "0771016136A1423D"
@@ -486,7 +479,7 @@
 			rewards: [{
 				id: "0518755646CE81C1"
 				type: "xp"
-				xp: 110
+				xp: 80
 			}]
 			tasks: [{
 				id: "0403E9E56106E03B"
@@ -502,7 +495,7 @@
 			rewards: [{
 				id: "0811B6E101B7180B"
 				type: "xp"
-				xp: 110
+				xp: 80
 			}]
 			tasks: [{
 				id: "0DF48279D0526E79"
@@ -519,7 +512,7 @@
 				{
 					id: "0B179726F248D033"
 					type: "xp"
-					xp: 120
+					xp: 85
 				}
 				{
 					count: 16
@@ -546,7 +539,7 @@
 				{
 					id: "0FA1D97218E92111"
 					type: "xp"
-					xp: 130
+					xp: 90
 				}
 				{
 					id: "749FD8CBABAE7ABA"
@@ -572,7 +565,7 @@
 				{
 					id: "0DE3F198B098CAEB"
 					type: "xp"
-					xp: 120
+					xp: 85
 				}
 				{
 					count: 5
@@ -600,13 +593,14 @@
 				{
 					id: "0952548BE40DC2DD"
 					type: "xp"
-					xp: 120
+					xp: 85
 				}
 				{
+					count: 8
 					id: "75496DAE4E35F9F3"
 					item: {
 						count: 1
-						id: "create_high_seas:oar_of_boat"
+						id: "minecraft:oak_planks"
 					}
 					type: "item"
 				}
@@ -626,14 +620,13 @@
 				{
 					id: "0EE73CDB0B7856F9"
 					type: "xp"
-					xp: 130
+					xp: 90
 				}
 				{
-					count: 2
 					id: "0B78E3DA0973B98B"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create_submarine:decompression_chamber"
 					}
 					type: "item"
 				}
@@ -653,14 +646,13 @@
 				{
 					id: "0FB969E06DF81649"
 					type: "xp"
-					xp: 100
+					xp: 75
 				}
 				{
-					count: 2
 					id: "0B71544653B7500D"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "create_submarine:ballast_tank"
 					}
 					type: "item"
 				}

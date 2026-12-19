@@ -1,5 +1,10 @@
 [
   {"version":1},
+  {"ingredient":{"id":"minecraft:dried_kelp"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:paper"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:slime_ball"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:magma_cream"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:magma_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create_submarine:underwater_mine"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create_high_seas:white_sail"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"createbb:white_phosphorus"},"type":"item_stack","bookmarkType":"INGREDIENT"},

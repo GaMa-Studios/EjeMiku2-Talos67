@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "aquamirae"
-	group: ""
+	group: "5E7A1C0000000003"
 	icon: {
 		id: "aquamirae:abyssal_heaume"
 	}
 	id: "09C93A52E40992F1"
 	images: [ ]
-	order_index: 9
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -16,7 +16,7 @@
 			rewards: [{
 				id: "0BF596E987101897"
 				type: "xp"
-				xp: 20
+				xp: 60
 			}]
 			tasks: [{
 				count: 4L
@@ -33,7 +33,7 @@
 			rewards: [{
 				id: "03CC00A089818593"
 				type: "xp"
-				xp: 30
+				xp: 65
 			}]
 			tasks: [{
 				count: 4L
@@ -51,14 +51,13 @@
 				{
 					id: "08C17E489FA51E0F"
 					type: "xp"
-					xp: 40
+					xp: 70
 				}
 				{
-					count: 2
 					id: "09D3AA64758DBA27"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "aquamirae:sharp_bones"
 					}
 					type: "item"
 				}
@@ -78,7 +77,7 @@
 			rewards: [{
 				id: "0954550C309F9991"
 				type: "xp"
-				xp: 40
+				xp: 70
 			}]
 			tasks: [{
 				count: 2L
@@ -95,7 +94,7 @@
 			rewards: [{
 				id: "0EA9E44F9E1B848F"
 				type: "xp"
-				xp: 50
+				xp: 75
 			}]
 			tasks: [{
 				count: 2L
@@ -112,14 +111,13 @@
 				{
 					id: "0697FCD66A3C831B"
 					type: "xp"
-					xp: 50
+					xp: 60
 				}
 				{
-					count: 2
 					id: "049EC578CB69EA0F"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "aquamirae:fin"
 					}
 					type: "item"
 				}
@@ -138,7 +136,7 @@
 			rewards: [{
 				id: "0693670B7DEA5997"
 				type: "xp"
-				xp: 40
+				xp: 70
 			}]
 			tasks: [{
 				id: "04661670D1B8BE7B"
@@ -154,7 +152,7 @@
 			rewards: [{
 				id: "0117BBFC02BC3FF9"
 				type: "xp"
-				xp: 50
+				xp: 75
 			}]
 			tasks: [{
 				id: "0288F34ACFB3BE33"
@@ -170,7 +168,7 @@
 			rewards: [{
 				id: "039269FC59834A21"
 				type: "xp"
-				xp: 60
+				xp: 80
 			}]
 			tasks: [{
 				id: "03127540BDF82281"
@@ -186,7 +184,7 @@
 			rewards: [{
 				id: "0FACF8F9B3284A27"
 				type: "xp"
-				xp: 70
+				xp: 85
 			}]
 			tasks: [{
 				count: 2L
@@ -203,7 +201,7 @@
 			rewards: [{
 				id: "046E40B1FD50566D"
 				type: "xp"
-				xp: 80
+				xp: 90
 			}]
 			tasks: [{
 				id: "00E128DF7CD9B29D"
@@ -219,7 +217,7 @@
 			rewards: [{
 				id: "0F4A095513E60787"
 				type: "xp"
-				xp: 90
+				xp: 95
 			}]
 			tasks: [{
 				id: "060C285AE72032B9"
@@ -252,14 +250,13 @@
 				{
 					id: "0DB4B475807B18FF"
 					type: "xp"
-					xp: 110
+					xp: 105
 				}
 				{
-					count: 2
 					id: "0AAA32BA373DE41F"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "aquamirae:angler_fang"
 					}
 					type: "item"
 				}
@@ -278,7 +275,7 @@
 			rewards: [{
 				id: "0F3D890449790EE7"
 				type: "xp"
-				xp: 80
+				xp: 90
 			}]
 			tasks: [{
 				id: "001E8119684B225B"
@@ -295,14 +292,13 @@
 				{
 					id: "040197E861FE5DD9"
 					type: "xp"
-					xp: 90
+					xp: 95
 				}
 				{
-					count: 2
 					id: "0B4553D59D283F27"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "aquamirae:spinefish"
 					}
 					type: "item"
 				}
@@ -321,7 +317,7 @@
 			rewards: [{
 				id: "09BCAE4B92397289"
 				type: "xp"
-				xp: 90
+				xp: 95
 			}]
 			tasks: [{
 				id: "0B5F681E405229C7"
@@ -341,11 +337,10 @@
 					xp: 100
 				}
 				{
-					count: 2
 					id: "0AA51A8996030CCD"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "aquamirae:cooked_spinefish"
 					}
 					type: "item"
 				}
@@ -364,7 +359,7 @@
 			rewards: [{
 				id: "0A4988588B1D1C2F"
 				type: "xp"
-				xp: 90
+				xp: 95
 			}]
 			tasks: [{
 				id: "05A7720480F89E9F"
@@ -384,11 +379,10 @@
 					xp: 100
 				}
 				{
-					count: 2
 					id: "06B980345FB053BB"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "aquamirae:oxyhelium"
 					}
 					type: "item"
 				}
@@ -411,11 +405,10 @@
 					xp: 100
 				}
 				{
-					count: 2
 					id: "088753E1D454A131"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "aquamirae:logbook"
 					}
 					type: "item"
 				}
@@ -435,14 +428,13 @@
 				{
 					id: "079BEF2DF549A251"
 					type: "xp"
-					xp: 60
+					xp: 80
 				}
 				{
-					count: 2
 					id: "095CE893E52A72FB"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "aquamirae:echo_compass"
 					}
 					type: "item"
 				}
@@ -462,14 +454,13 @@
 				{
 					id: "08D88BCD99F50AD9"
 					type: "xp"
-					xp: 50
+					xp: 60
 				}
 				{
-					count: 2
 					id: "0D5180D164B0B4BB"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "aquamirae:frozen_key"
 					}
 					type: "item"
 				}

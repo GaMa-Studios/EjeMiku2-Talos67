@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ore_oil"
-	group: ""
+	group: "5E7A1C0000000001"
 	icon: {
 		id: "createoreexcavation:vein_finder"
 	}
@@ -16,7 +16,7 @@
 			rewards: [{
 				id: "07DCDD046751C233"
 				type: "xp"
-				xp: 20
+				xp: 25
 			}]
 			tasks: [{
 				id: "072E2054F3834A69"
@@ -64,7 +64,7 @@
 			rewards: [{
 				id: "04D9A604C5172B43"
 				type: "xp"
-				xp: 40
+				xp: 35
 			}]
 			tasks: [{
 				id: "087DA01CF0697EF5"
@@ -80,7 +80,7 @@
 			rewards: [{
 				id: "0C7C490A41F0F05F"
 				type: "xp"
-				xp: 50
+				xp: 40
 			}]
 			tasks: [{
 				id: "0736B05CB76AEE35"
@@ -97,14 +97,13 @@
 				{
 					id: "0A41323BE305074D"
 					type: "xp"
-					xp: 60
+					xp: 45
 				}
 				{
-					count: 2
 					id: "049C21450E9D32BD"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "createoreexcavation:vein_finder"
 					}
 					type: "item"
 				}
@@ -120,15 +119,22 @@
 		{
 			dependencies: ["0E69B2051DCC3061"]
 			id: "09C920472E24F295"
-			rewards: [{
-				count: 3
-				id: "4C8D86A04E29CCE4"
-				item: {
-					count: 1
-					id: "minecraft:netherite_scrap"
+			rewards: [
+				{
+					id: "448B88DA7C314056"
+					type: "xp"
+					xp: 40
 				}
-				type: "item"
-			}]
+				{
+					count: 3
+					id: "4C8D86A04E29CCE4"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0C9C6DA3C9C75295"
 				item: { count: 1, id: "createoreexcavation:diamond_drill" }
@@ -140,15 +146,22 @@
 		{
 			dependencies: ["09C920472E24F295"]
 			id: "0986DBB4698B63FF"
-			rewards: [{
-				count: 2
-				id: "08F9681C18B515B9"
-				item: {
-					count: 1
-					id: "minecraft:netherite_ingot"
+			rewards: [
+				{
+					id: "0BB30281553BEB9D"
+					type: "xp"
+					xp: 45
 				}
-				type: "item"
-			}]
+				{
+					count: 2
+					id: "08F9681C18B515B9"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "06A673CB8DAD51DB"
 				item: { count: 1, id: "createoreexcavation:netherite_drill" }
@@ -162,7 +175,7 @@
 			rewards: [{
 				id: "0D2DD57688862709"
 				type: "xp"
-				xp: 20
+				xp: 25
 			}]
 			tasks: [{
 				id: "06ED716F0742B357"
@@ -194,7 +207,7 @@
 			rewards: [{
 				id: "0F44EA93CF94B869"
 				type: "xp"
-				xp: 40
+				xp: 35
 			}]
 			tasks: [{
 				id: "0BC027F165271207"
@@ -210,7 +223,7 @@
 			rewards: [{
 				id: "0E4836DB24764895"
 				type: "xp"
-				xp: 50
+				xp: 40
 			}]
 			tasks: [{
 				id: "00947A19A86F9C61"
@@ -226,7 +239,7 @@
 			rewards: [{
 				id: "08182B7CC2949D01"
 				type: "xp"
-				xp: 50
+				xp: 40
 			}]
 			tasks: [{
 				id: "04DB9B76B28D76D7"
@@ -245,7 +258,7 @@
 			rewards: [{
 				id: "049EBBE07BEF63FB"
 				type: "xp"
-				xp: 60
+				xp: 45
 			}]
 			tasks: [{
 				id: "00EEAA59CED71E71"
@@ -264,7 +277,7 @@
 			rewards: [{
 				id: "068E464A1C91F103"
 				type: "xp"
-				xp: 70
+				xp: 50
 			}]
 			tasks: [{
 				id: "0FA3D3497A6C9033"
@@ -279,7 +292,7 @@
 			rewards: [{
 				id: "0B26F5B35674BE23"
 				type: "xp"
-				xp: 70
+				xp: 50
 			}]
 			tasks: [{
 				id: "0FD2D073EABB301F"
@@ -295,7 +308,7 @@
 			rewards: [{
 				id: "08890FEC4BFB89C7"
 				type: "xp"
-				xp: 80
+				xp: 55
 			}]
 			tasks: [{
 				id: "06BD2FDFC33B01E5"
@@ -311,7 +324,7 @@
 			rewards: [{
 				id: "0F05F20FA8B41D09"
 				type: "xp"
-				xp: 90
+				xp: 60
 			}]
 			tasks: [{
 				id: "0C2F7475104E6FA1"
@@ -328,14 +341,13 @@
 				{
 					id: "0C6054C4495519D1"
 					type: "xp"
-					xp: 100
+					xp: 65
 				}
 				{
-					count: 2
 					id: "05BF532A28E59675"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "createoreexcavation:vein_atlas"
 					}
 					type: "item"
 				}
@@ -371,14 +383,13 @@
 				{
 					id: "0D96E59BEF7D79A9"
 					type: "xp"
-					xp: 80
+					xp: 55
 				}
 				{
-					count: 2
 					id: "04D1F7615BBEF233"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "createoreexcavation:sample_drill"
 					}
 					type: "item"
 				}
@@ -398,14 +409,13 @@
 				{
 					id: "0D7B9539BC6E3867"
 					type: "xp"
-					xp: 70
+					xp: 50
 				}
 				{
-					count: 2
 					id: "08DAC75477521429"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "createoreexcavation:drill"
 					}
 					type: "item"
 				}
@@ -425,7 +435,7 @@
 			rewards: [{
 				id: "0002CA1AA988CB37"
 				type: "xp"
-				xp: 80
+				xp: 55
 			}]
 			tasks: [{
 				id: "0816E2FAF9D90751"
@@ -442,14 +452,13 @@
 				{
 					id: "0EEA92782F4611F5"
 					type: "xp"
-					xp: 90
+					xp: 60
 				}
 				{
-					count: 2
 					id: "0B8FC5C73C9938A7"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "createoreexcavation:drilling_machine"
 					}
 					type: "item"
 				}

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ocean"
-	group: ""
+	group: "5E7A1C0000000001"
 	icon: {
 		id: "minecraft:heart_of_the_sea"
 	}
@@ -20,7 +20,7 @@
 				{
 					id: "0EC3F203F786C887"
 					type: "xp"
-					xp: 20
+					xp: 15
 				}
 				{
 					count: 4
@@ -53,7 +53,7 @@
 			rewards: [{
 				id: "022FBE53AB4A9413"
 				type: "xp"
-				xp: 30
+				xp: 20
 			}]
 			tasks: [{
 				count: 4L
@@ -71,14 +71,13 @@
 				{
 					id: "074FB658EC2CFA4B"
 					type: "xp"
-					xp: 40
+					xp: 25
 				}
 				{
-					count: 2
 					id: "0A7C7D1ADBF05A67"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "minecraft:prismarine_shard"
 					}
 					type: "item"
 				}
@@ -99,7 +98,7 @@
 				{
 					id: "0BA492111FE9C9A3"
 					type: "xp"
-					xp: 40
+					xp: 25
 				}
 				{
 					count: 2
@@ -129,7 +128,7 @@
 				{
 					id: "00F4B326C69A6AA3"
 					type: "xp"
-					xp: 30
+					xp: 20
 				}
 				{
 					id: "232E1EDA0EADC283"
@@ -158,7 +157,7 @@
 				{
 					id: "0A59D06177B1151B"
 					type: "xp"
-					xp: 40
+					xp: 25
 				}
 				{
 					count: 4
@@ -188,7 +187,7 @@
 				{
 					id: "06C74B311EBC5705"
 					type: "xp"
-					xp: 40
+					xp: 25
 				}
 				{
 					count: 4
@@ -218,7 +217,7 @@
 				{
 					id: "0080232334374CCD"
 					type: "xp"
-					xp: 50
+					xp: 30
 				}
 				{
 					id: "0893851B8760FBB7"
@@ -252,7 +251,7 @@
 				{
 					id: "07F8C0E21AF44415"
 					type: "xp"
-					xp: 50
+					xp: 30
 				}
 				{
 					count: 12
@@ -282,7 +281,7 @@
 				{
 					id: "0821F7C7A341F7EF"
 					type: "xp"
-					xp: 40
+					xp: 25
 				}
 				{
 					count: 4
@@ -312,7 +311,7 @@
 				{
 					id: "0DA192C944D494AB"
 					type: "xp"
-					xp: 50
+					xp: 30
 				}
 				{
 					count: 4
@@ -342,7 +341,7 @@
 				{
 					id: "0A3A4DD38B3C71B1"
 					type: "xp"
-					xp: 50
+					xp: 30
 				}
 				{
 					count: 4
@@ -372,7 +371,7 @@
 				{
 					id: "082DBA5B001702AD"
 					type: "xp"
-					xp: 50
+					xp: 30
 				}
 				{
 					count: 2
@@ -405,7 +404,7 @@
 				{
 					id: "0994CEBC43996E7B"
 					type: "xp"
-					xp: 60
+					xp: 35
 				}
 				{
 					count: 2
@@ -435,7 +434,7 @@
 				{
 					id: "0F83338CDC2ACED3"
 					type: "xp"
-					xp: 60
+					xp: 35
 				}
 				{
 					count: 2

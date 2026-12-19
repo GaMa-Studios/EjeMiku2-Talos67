@@ -29,7 +29,7 @@
 	#Lower it on weak graphics cards.
 	# Default: 256
 	# Range: 16 ~ 8192
-	maxLights = 256
+	maxLights = 96
 	#Light fades in steps of one texture pixel, like Minecraft's own textures.
 	#Turn off for a smooth gradient.
 	pixelLighting = true
@@ -37,7 +37,7 @@
 	#HALF and QUARTER cost four and sixteen times less on the graphics card; the edges of
 	#blocks stay sharp and the pixel steps up close keep their size.
 	#Allowed Values: FULL, HALF, QUARTER
-	lightResolution = "FULL"
+	lightResolution = "HALF"
 	#Each frame shifts the light slightly and blends it with the previous frames, smoothing its
 	#grain and its edges, most of all at half or quarter resolution.
 	temporalAccumulation = false
@@ -100,7 +100,7 @@
 	#ALL_RAYS: the same, and the brightest lights near you throw beams through the water,
 	#cut by anything standing in front of them. Works with every light style.
 	#Allowed Values: NONE, SUN_RAYS, ALL_RAYS
-	waterStyle = "ALL_RAYS"
+	waterStyle = "SUN_RAYS"
 	#How mist from /vortex mist is drawn.
 	#PUFFS: large smoke puffs that hug the ground (the first version).
 	#VOXEL: a volume of small cubes of fog, lit by every coloured light around.

@@ -2,21 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "biomancy"
-	group: ""
+	group: "5E7A1C0000000003"
 	icon: {
 		id: "biomancy:primal_flesh"
 	}
 	id: "00CD84D11DB17E41"
 	images: [ ]
-	order_index: 7
-	quest_links: [ ]
+	order_index: 1
+	quest_links: [{
+		id: "7A11000000000003"
+		linked_quest: "073B4B2AC16413EF"
+		x: 20.0d
+		y: 1.875d
+	}]
 	quests: [
 		{
 			id: "08D99ADF46A3DE65"
 			rewards: [{
 				id: "00B0C0ECB98C09D1"
 				type: "xp"
-				xp: 20
+				xp: 50
 			}]
 			tasks: [{
 				id: "07862BD523DED321"
@@ -32,7 +37,7 @@
 			rewards: [{
 				id: "0E8094AA1EBBC875"
 				type: "xp"
-				xp: 30
+				xp: 55
 			}]
 			tasks: [{
 				count: 8L
@@ -49,7 +54,7 @@
 			rewards: [{
 				id: "03075BCB2488F85B"
 				type: "xp"
-				xp: 40
+				xp: 60
 			}]
 			tasks: [{
 				count: 8L
@@ -66,7 +71,7 @@
 			rewards: [{
 				id: "01EA915F2A29175B"
 				type: "xp"
-				xp: 40
+				xp: 60
 			}]
 			tasks: [{
 				count: 4L
@@ -83,7 +88,7 @@
 			rewards: [{
 				id: "0A175125306CDE5F"
 				type: "xp"
-				xp: 40
+				xp: 60
 			}]
 			tasks: [{
 				count: 8L
@@ -100,7 +105,7 @@
 			rewards: [{
 				id: "0A4DAC07ECECB2BF"
 				type: "xp"
-				xp: 50
+				xp: 65
 			}]
 			tasks: [{
 				id: "0D9B38C7D3F7C8C1"
@@ -116,7 +121,7 @@
 			rewards: [{
 				id: "0663E3286413263D"
 				type: "xp"
-				xp: 60
+				xp: 70
 			}]
 			tasks: [{
 				id: "0023BEDD0D3A5EF9"
@@ -132,7 +137,7 @@
 			rewards: [{
 				id: "0CD1E5DFEEB61A5D"
 				type: "xp"
-				xp: 70
+				xp: 75
 			}]
 			tasks: [{
 				id: "0649E73B19F52199"
@@ -164,7 +169,7 @@
 			rewards: [{
 				id: "0C6818DB157F5459"
 				type: "xp"
-				xp: 90
+				xp: 85
 			}]
 			tasks: [{
 				id: "0AE7EBA21324A419"
@@ -180,7 +185,7 @@
 			rewards: [{
 				id: "044CCB2C94B20C51"
 				type: "xp"
-				xp: 100
+				xp: 90
 			}]
 			tasks: [{
 				id: "0E6FB279BFCDB66F"
@@ -196,7 +201,7 @@
 			rewards: [{
 				id: "0FEA0E10C038FE55"
 				type: "xp"
-				xp: 110
+				xp: 95
 			}]
 			tasks: [{
 				id: "0F887A92634E3031"
@@ -212,7 +217,7 @@
 			rewards: [{
 				id: "0001134E5CA5B74F"
 				type: "xp"
-				xp: 90
+				xp: 85
 			}]
 			tasks: [{
 				count: 8L
@@ -230,14 +235,13 @@
 				{
 					id: "03AD92BA85403843"
 					type: "xp"
-					xp: 90
+					xp: 85
 				}
 				{
-					count: 2
 					id: "08BD5C3124D5CF81"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:guide_book"
 					}
 					type: "item"
 				}
@@ -257,7 +261,7 @@
 			rewards: [{
 				id: "06EAB97E001ECC17"
 				type: "xp"
-				xp: 90
+				xp: 85
 			}]
 			tasks: [{
 				count: 8L
@@ -274,7 +278,7 @@
 			rewards: [{
 				id: "0703A2D48CF6DE3F"
 				type: "xp"
-				xp: 100
+				xp: 90
 			}]
 			tasks: [{
 				count: 4L
@@ -295,11 +299,10 @@
 					xp: 80
 				}
 				{
-					count: 2
 					id: "0E670E4C71F2B7C7"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:flesh_bits"
 					}
 					type: "item"
 				}
@@ -337,14 +340,13 @@
 				{
 					id: "010892B3AE5A29AB"
 					type: "xp"
-					xp: 90
+					xp: 85
 				}
 				{
-					count: 2
 					id: "0513BBCAC35095F1"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:nutrients"
 					}
 					type: "item"
 				}
@@ -365,14 +367,13 @@
 				{
 					id: "00F64021F317FCA7"
 					type: "xp"
-					xp: 90
+					xp: 85
 				}
 				{
-					count: 2
 					id: "0BEAAA0B8D4E1C27"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:bile"
 					}
 					type: "item"
 				}
@@ -393,14 +394,13 @@
 				{
 					id: "0761AF568CE3552B"
 					type: "xp"
-					xp: 90
+					xp: 85
 				}
 				{
-					count: 2
 					id: "0C0B4A47BDFD78BD"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:organic_matter"
 					}
 					type: "item"
 				}
@@ -438,14 +438,13 @@
 				{
 					id: "011B73C189B9ED15"
 					type: "xp"
-					xp: 90
+					xp: 85
 				}
 				{
-					count: 2
 					id: "0A4F6BBE6FD524E1"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:primordial_cradle"
 					}
 					type: "item"
 				}
@@ -469,11 +468,10 @@
 					xp: 80
 				}
 				{
-					count: 2
 					id: "047042DCA4BB4AF3"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:primordial_core"
 					}
 					type: "item"
 				}
@@ -495,7 +493,7 @@
 			rewards: [{
 				id: "03ED7C930A62715B"
 				type: "xp"
-				xp: 110
+				xp: 95
 			}]
 			tasks: [{
 				id: "03CC3C44012ADCB3"
@@ -511,7 +509,7 @@
 			rewards: [{
 				id: "0D5893FF544E9BC3"
 				type: "xp"
-				xp: 120
+				xp: 100
 			}]
 			tasks: [{
 				id: "07E89444AF42912D"
@@ -527,7 +525,7 @@
 			rewards: [{
 				id: "002249C738AA10AF"
 				type: "xp"
-				xp: 130
+				xp: 105
 			}]
 			tasks: [{
 				id: "06221511F43B0FA3"
@@ -544,14 +542,13 @@
 				{
 					id: "0C1CC7C67F8FDA51"
 					type: "xp"
-					xp: 140
+					xp: 110
 				}
 				{
-					count: 2
 					id: "03A7A41262374519"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:bio_forge"
 					}
 					type: "item"
 				}
@@ -577,11 +574,10 @@
 					xp: 80
 				}
 				{
-					count: 2
 					id: "0B1E71DA36F679A3"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:decomposer"
 					}
 					type: "item"
 				}
@@ -605,14 +601,13 @@
 				{
 					id: "034BE6D85B5E0FA9"
 					type: "xp"
-					xp: 100
+					xp: 90
 				}
 				{
-					count: 2
 					id: "01B6365DB96DA805"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:digester"
 					}
 					type: "item"
 				}
@@ -631,7 +626,7 @@
 			rewards: [{
 				id: "03E74693BFFDE843"
 				type: "xp"
-				xp: 110
+				xp: 95
 			}]
 			tasks: [{
 				id: "08ABB2A27712F5E7"
@@ -648,14 +643,13 @@
 				{
 					id: "05F08265272362C5"
 					type: "xp"
-					xp: 120
+					xp: 100
 				}
 				{
-					count: 2
 					id: "03D499F9F09DC56D"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:bio_lab"
 					}
 					type: "item"
 				}
@@ -678,14 +672,13 @@
 				{
 					id: "00F50A82DC996CBF"
 					type: "xp"
-					xp: 120
+					xp: 100
 				}
 				{
-					count: 2
 					id: "0B3F753FAE97A5B5"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:extractor"
 					}
 					type: "item"
 				}
@@ -707,7 +700,7 @@
 			rewards: [{
 				id: "04C27D52FE0B31C1"
 				type: "xp"
-				xp: 100
+				xp: 90
 			}]
 			tasks: [{
 				count: 4L
@@ -725,14 +718,13 @@
 				{
 					id: "0B346FEB67A1CA47"
 					type: "xp"
-					xp: 110
+					xp: 95
 				}
 				{
-					count: 2
 					id: "0FEBD80148903C3F"
 					item: {
 						count: 1
-						id: "minecraft:diamond"
+						id: "biomancy:tough_fibers"
 					}
 					type: "item"
 				}
