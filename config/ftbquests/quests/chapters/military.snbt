@@ -1,10 +1,14 @@
 {
+	autofocus_id: "090BB25FA0F8EFFD"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "military"
 	group: "5E7A1C0000000003"
 	icon: {
-		id: "createbigcannons:cannon_mount"
+		components: {
+			"ftbquests:icon": "createbigcannons:item/machine_gun_round"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "07B099B7ED0FF75F"
 	images: [ ]
@@ -13,11 +17,21 @@
 	quests: [
 		{
 			id: "08A310FA3ED69435"
-			rewards: [{
-				id: "0A3259EE669C0597"
-				type: "xp"
-				xp: 40
-			}]
+			rewards: [
+				{
+					id: "0A3259EE669C0597"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "33AD9BDCE2192444"
+					item: {
+						count: 1
+						id: "createbigcannons:bronze_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "05107FCC131F67C9"
@@ -30,11 +44,21 @@
 		{
 			dependencies: ["08A310FA3ED69435"]
 			id: "0D07E22E7FB16E91"
-			rewards: [{
-				id: "072370007EB8C817"
-				type: "xp"
-				xp: 45
-			}]
+			rewards: [
+				{
+					id: "072370007EB8C817"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "774143762E8CD8F4"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "00CBD798CD59111D"
@@ -47,11 +71,21 @@
 		{
 			dependencies: ["0D07E22E7FB16E91"]
 			id: "0A4FDE65FD97CFEF"
-			rewards: [{
-				id: "09C4ADC3AC1942FB"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "09C4ADC3AC1942FB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "599AFC8A8B0B745E"
+					item: {
+						count: 1
+						id: "createbigcannons:casting_sand"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "05BE4AD9F493F3D5"
@@ -64,11 +98,21 @@
 		{
 			dependencies: ["08A310FA3ED69435"]
 			id: "0782A37F30CC666D"
-			rewards: [{
-				id: "01EC7B523B18B24B"
-				type: "xp"
-				xp: 45
-			}]
+			rewards: [
+				{
+					id: "01EC7B523B18B24B"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "784C0BF6722F1AC7"
+					item: {
+						count: 1
+						id: "createbigcannons:steel_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0303E66C68F51183"
@@ -81,11 +125,21 @@
 		{
 			dependencies: ["0782A37F30CC666D"]
 			id: "0F41E66B1CBD23CD"
-			rewards: [{
-				id: "0D7B85241B3C2A6F"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "0D7B85241B3C2A6F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "79EB1A9E6D800139"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "050485355E949F09"
@@ -125,11 +179,21 @@
 		{
 			dependencies: ["08A310FA3ED69435"]
 			id: "06B75323E13DF0C5"
-			rewards: [{
-				id: "00B20D5362528E69"
-				type: "xp"
-				xp: 45
-			}]
+			rewards: [
+				{
+					id: "00B20D5362528E69"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5BEB0C2A5869FC82"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_builder"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "05D947E4B08A0B41"
 				item: { count: 1, id: "createbigcannons:cannon_mount" }
@@ -170,11 +234,21 @@
 				"0A4FDE65FD97CFEF"
 			]
 			id: "04BBAD7DCCF533BD"
-			rewards: [{
-				id: "003CE5058CEC2ACF"
-				type: "xp"
-				xp: 55
-			}]
+			rewards: [
+				{
+					id: "003CE5058CEC2ACF"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "1A8A5168069C4E0F"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_mount"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0BB2D94FF35A5D47"
 				item: { count: 1, id: "createbigcannons:cannon_builder" }
@@ -186,11 +260,21 @@
 		{
 			dependencies: ["04BBAD7DCCF533BD"]
 			id: "0EE62D93C1403AFF"
-			rewards: [{
-				id: "0A8D04ED61261163"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "0A8D04ED61261163"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3009B26366C6D59C"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_drill"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "012CB4A999C82DD9"
 				item: { count: 1, id: "createbigcannons:cannon_welder" }
@@ -228,11 +312,21 @@
 		{
 			dependencies: ["0EE62D93C1403AFF"]
 			id: "010000482FE0D731"
-			rewards: [{
-				id: "01CE05E7D8ED9D89"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "01CE05E7D8ED9D89"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "55867D6D5159ECFB"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_welder"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0311142738879CCB"
 				item: { count: 1, id: "createbigcannons:cannon_loader" }
@@ -244,11 +338,21 @@
 		{
 			dependencies: ["010000482FE0D731"]
 			id: "0DEB024A338B92A3"
-			rewards: [{
-				id: "071706F05CB698D5"
-				type: "xp"
-				xp: 70
-			}]
+			rewards: [
+				{
+					id: "071706F05CB698D5"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "3C353E0F00A9228C"
+					item: {
+						count: 1
+						id: "createbigcannons:bronze_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "0E847DEF7225A8BF"
@@ -261,11 +365,21 @@
 		{
 			dependencies: ["0DEB024A338B92A3"]
 			id: "0FD6DEB455688509"
-			rewards: [{
-				id: "04708AA401D59D2B"
-				type: "xp"
-				xp: 75
-			}]
+			rewards: [
+				{
+					id: "04708AA401D59D2B"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "16902B16DFF76057"
+					item: {
+						count: 1
+						id: "createbigcannons:steel_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "02D0350924650E03"
@@ -278,11 +392,21 @@
 		{
 			dependencies: ["0FD6DEB455688509"]
 			id: "0E2A54C39298B99B"
-			rewards: [{
-				id: "0DC06589EF317BF7"
-				type: "xp"
-				xp: 80
-			}]
+			rewards: [
+				{
+					id: "0DC06589EF317BF7"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "2431F1A4AEDD6012"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0AF17099DDF2EF11"
@@ -295,11 +419,21 @@
 		{
 			dependencies: ["0E2A54C39298B99B"]
 			id: "0B3FC7D3CAD0EFFF"
-			rewards: [{
-				id: "07292A217A75F385"
-				type: "xp"
-				xp: 85
-			}]
+			rewards: [
+				{
+					id: "07292A217A75F385"
+					type: "xp"
+					xp: 85
+				}
+				{
+					id: "446712EBD0C43E2B"
+					item: {
+						count: 1
+						id: "createbigcannons:nethersteel_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "08774B43AECC39C5"
@@ -365,11 +499,21 @@
 		{
 			dependencies: ["04BBAD7DCCF533BD"]
 			id: "0D79F11BB5858F6D"
-			rewards: [{
-				id: "009EC45004F33EED"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "009EC45004F33EED"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "301EA0373865F713"
+					item: {
+						count: 1
+						id: "createbigcannons:steel_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0E1C457D0C2AE9FB"
 				item: { count: 1, id: "create_radar:radar_dish_block" }
@@ -408,11 +552,21 @@
 		{
 			dependencies: ["0D79F11BB5858F6D"]
 			id: "0C3848385C00BD29"
-			rewards: [{
-				id: "0B5B6C08D68E1829"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "0B5B6C08D68E1829"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "60A9AA07402B5B5B"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_mount"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "04113E43AFEF3F3B"
 				item: { count: 1, id: "create_radar:radar_bearing" }
@@ -424,11 +578,21 @@
 		{
 			dependencies: ["0C3848385C00BD29"]
 			id: "039A5A19B14BB1AB"
-			rewards: [{
-				id: "0402E24AB21601BB"
-				type: "xp"
-				xp: 70
-			}]
+			rewards: [
+				{
+					id: "0402E24AB21601BB"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "0E62FFF4434C49B4"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_builder"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0F11797166F014BD"
 				item: { count: 1, id: "create_radar:radar_receiver_block" }
@@ -440,11 +604,21 @@
 		{
 			dependencies: ["039A5A19B14BB1AB"]
 			id: "0D97BDCE2FEB3FC3"
-			rewards: [{
-				id: "0D468A9C1760EA89"
-				type: "xp"
-				xp: 75
-			}]
+			rewards: [
+				{
+					id: "0D468A9C1760EA89"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "6BDAEB2D93C962C6"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_carriage"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0F556CFAB07E3C31"
 				item: { count: 1, id: "create_radar:monitor" }
@@ -456,11 +630,21 @@
 		{
 			dependencies: ["0D97BDCE2FEB3FC3"]
 			id: "088C6195F232881F"
-			rewards: [{
-				id: "0D75C7F27C676BE5"
-				type: "xp"
-				xp: 80
-			}]
+			rewards: [
+				{
+					id: "0D75C7F27C676BE5"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "41C7D99A777568E4"
+					item: {
+						count: 1
+						id: "createbigcannons:medium_cast_mould"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0192C54A3548CAB1"
 				item: { count: 1, id: "create_radar:data_link" }
@@ -498,11 +682,21 @@
 		{
 			dependencies: ["088C6195F232881F"]
 			id: "00AB2416EEE29CFF"
-			rewards: [{
-				id: "00B84884CE390C43"
-				type: "xp"
-				xp: 85
-			}]
+			rewards: [
+				{
+					id: "00B84884CE390C43"
+					type: "xp"
+					xp: 85
+				}
+				{
+					id: "2C68FC50B652D2FC"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_welder"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0932B5686D386B73"
 				item: { count: 1, id: "create_radar:fire_controller" }
@@ -565,11 +759,21 @@
 		}
 		{
 			id: "090BB25FA0F8EFFD"
-			rewards: [{
-				id: "0EC2D2DD6502A825"
-				type: "xp"
-				xp: 40
-			}]
+			rewards: [
+				{
+					id: "0EC2D2DD6502A825"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "04CC181A56DB6546"
+					item: {
+						count: 1
+						id: "createbigcannons:cannon_drill"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0BA2EB79511FD511"
 				item: { count: 1, id: "create_optical:optical_source" }
@@ -581,11 +785,21 @@
 		{
 			dependencies: ["090BB25FA0F8EFFD"]
 			id: "03750E310EB0764B"
-			rewards: [{
-				id: "0CFE510D993E32A3"
-				type: "xp"
-				xp: 45
-			}]
+			rewards: [
+				{
+					id: "0CFE510D993E32A3"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "4A3F6316526ACF38"
+					item: {
+						count: 1
+						id: "createbigcannons:bronze_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "0F3D3E72336DFA43"
@@ -598,11 +812,21 @@
 		{
 			dependencies: ["03750E310EB0764B"]
 			id: "0558917307E88851"
-			rewards: [{
-				id: "07659527AF5E3E9F"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "07659527AF5E3E9F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "34487FCB5DA6169A"
+					item: {
+						count: 1
+						id: "createbigcannons:steel_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0004AA478EEA9987"
 				item: { count: 1, id: "create_optical:optical_receptor" }
@@ -614,11 +838,21 @@
 		{
 			dependencies: ["0558917307E88851"]
 			id: "043796084B9D8051"
-			rewards: [{
-				id: "03A4CE23879740BF"
-				type: "xp"
-				xp: 55
-			}]
+			rewards: [
+				{
+					id: "03A4CE23879740BF"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "2DE75CB3EC52D884"
+					item: {
+						count: 1
+						id: "createbigcannons:cast_iron_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0A164699D080FE19"
 				item: { count: 1, id: "create_optical:beam_focuser" }
@@ -630,11 +864,21 @@
 		{
 			dependencies: ["043796084B9D8051"]
 			id: "091E05CA5D5CC1FD"
-			rewards: [{
-				id: "084C53C5BABAFAEF"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "084C53C5BABAFAEF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6654B48E72E819DC"
+					item: {
+						count: 1
+						id: "createbigcannons:nethersteel_ingot"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0BA777585ABAC367"
 				item: { count: 1, id: "create_optical:beam_condenser" }

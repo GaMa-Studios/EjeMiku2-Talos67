@@ -1,10 +1,14 @@
 {
+	autofocus_id: "0CD35DDC110E3CD9"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "aquamirae"
 	group: "5E7A1C0000000003"
 	icon: {
-		id: "aquamirae:abyssal_heaume"
+		components: {
+			"ftbquests:icon": "aquamirae:item/rune_of_the_storm"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "09C93A52E40992F1"
 	images: [ ]
@@ -13,11 +17,22 @@
 	quests: [
 		{
 			id: "0CD35DDC110E3CD9"
-			rewards: [{
-				id: "0BF596E987101897"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "0BF596E987101897"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 3
+					id: "11C74A2F889CFF7E"
+					item: {
+						count: 1
+						id: "aquamirae:sharp_bones"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0AE5CAF821EEA5A9"
@@ -30,11 +45,22 @@
 		{
 			dependencies: ["0CD35DDC110E3CD9"]
 			id: "01CC4E1054B029F9"
-			rewards: [{
-				id: "03CC00A089818593"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "03CC00A089818593"
+					type: "xp"
+					xp: 65
+				}
+				{
+					count: 3
+					id: "57BF7DD3B9C20BAE"
+					item: {
+						count: 1
+						id: "aquamirae:fin"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0445F778394CE52D"
@@ -74,11 +100,22 @@
 		{
 			dependencies: ["01CC4E1054B029F9"]
 			id: "0D163971E72D6253"
-			rewards: [{
-				id: "0954550C309F9991"
-				type: "xp"
-				xp: 70
-			}]
+			rewards: [
+				{
+					id: "0954550C309F9991"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 2
+					id: "586F34315BC5BB8A"
+					item: {
+						count: 1
+						id: "aquamirae:spinefish"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "015BCF32A988C0CB"
@@ -91,11 +128,22 @@
 		{
 			dependencies: ["0D163971E72D6253"]
 			id: "0277FA696A1F49EF"
-			rewards: [{
-				id: "0EA9E44F9E1B848F"
-				type: "xp"
-				xp: 75
-			}]
+			rewards: [
+				{
+					id: "0EA9E44F9E1B848F"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 2
+					id: "1526ABE758D1459F"
+					item: {
+						count: 1
+						id: "aquamirae:cooked_spinefish"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "01B0BFF8D0B1C039"
@@ -133,11 +181,22 @@
 		{
 			dependencies: ["01CC4E1054B029F9"]
 			id: "0C8805DB76709BCF"
-			rewards: [{
-				id: "0693670B7DEA5997"
-				type: "xp"
-				xp: 70
-			}]
+			rewards: [
+				{
+					id: "0693670B7DEA5997"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 2
+					id: "7AD540F995878370"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "04661670D1B8BE7B"
 				item: { count: 1, id: "aquamirae:logbook" }
@@ -149,11 +208,22 @@
 		{
 			dependencies: ["0C8805DB76709BCF"]
 			id: "03FB3EB65E58C50F"
-			rewards: [{
-				id: "0117BBFC02BC3FF9"
-				type: "xp"
-				xp: 75
-			}]
+			rewards: [
+				{
+					id: "0117BBFC02BC3FF9"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 2
+					id: "158FFD52FAA96D9B"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0288F34ACFB3BE33"
 				item: { count: 1, id: "aquamirae:echo_compass" }
@@ -165,11 +235,22 @@
 		{
 			dependencies: ["03FB3EB65E58C50F"]
 			id: "0C7EDA847B4C85DB"
-			rewards: [{
-				id: "039269FC59834A21"
-				type: "xp"
-				xp: 80
-			}]
+			rewards: [
+				{
+					id: "039269FC59834A21"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 3
+					id: "453C97D3E3139298"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_crystals"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "03127540BDF82281"
 				item: { count: 1, id: "aquamirae:frozen_key" }
@@ -181,11 +262,22 @@
 		{
 			dependencies: ["0C7EDA847B4C85DB"]
 			id: "0005A013A2035475"
-			rewards: [{
-				id: "0FACF8F9B3284A27"
-				type: "xp"
-				xp: 85
-			}]
+			rewards: [
+				{
+					id: "0FACF8F9B3284A27"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 4
+					id: "55D72CB788A80ED1"
+					item: {
+						count: 1
+						id: "aquamirae:abyssal_amethyst"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "0F599502C5560FD1"
@@ -198,11 +290,22 @@
 		{
 			dependencies: ["0005A013A2035475"]
 			id: "06D260612A090CCB"
-			rewards: [{
-				id: "046E40B1FD50566D"
-				type: "xp"
-				xp: 90
-			}]
+			rewards: [
+				{
+					id: "046E40B1FD50566D"
+					type: "xp"
+					xp: 90
+				}
+				{
+					count: 3
+					id: "5422F945C4B3E1E7"
+					item: {
+						count: 1
+						id: "aquamirae:abyssal_amethyst"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "00E128DF7CD9B29D"
 				item: { count: 1, id: "aquamirae:abyssal_heaume" }
@@ -214,11 +317,22 @@
 		{
 			dependencies: ["06D260612A090CCB"]
 			id: "0A7AD67FD81F4B99"
-			rewards: [{
-				id: "0F4A095513E60787"
-				type: "xp"
-				xp: 95
-			}]
+			rewards: [
+				{
+					id: "0F4A095513E60787"
+					type: "xp"
+					xp: 95
+				}
+				{
+					count: 3
+					id: "296A97F3431C57B3"
+					item: {
+						count: 1
+						id: "aquamirae:abyssal_amethyst"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "060C285AE72032B9"
 				item: { count: 1, id: "aquamirae:abyssal_brigandine" }
@@ -230,11 +344,22 @@
 		{
 			dependencies: ["0A7AD67FD81F4B99"]
 			id: "03DA1E647F25F527"
-			rewards: [{
-				id: "076D7F22ACD06A1F"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "076D7F22ACD06A1F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 3
+					id: "28976F3C8C234A2B"
+					item: {
+						count: 1
+						id: "aquamirae:abyssal_amethyst"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "03BFB5F1B2634765"
 				item: { count: 1, id: "aquamirae:abyssal_leggings" }
@@ -272,11 +397,22 @@
 		{
 			dependencies: ["0005A013A2035475"]
 			id: "0F85AFA0C52D6807"
-			rewards: [{
-				id: "0F3D890449790EE7"
-				type: "xp"
-				xp: 90
-			}]
+			rewards: [
+				{
+					id: "0F3D890449790EE7"
+					type: "xp"
+					xp: 90
+				}
+				{
+					count: 5
+					id: "2D724C4E8748ED04"
+					item: {
+						count: 1
+						id: "aquamirae:abyssal_amethyst"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "001E8119684B225B"
 				item: { count: 1, id: "aquamirae:abyssal_upgrade_smithing_template" }
@@ -314,11 +450,22 @@
 		{
 			dependencies: ["0F85AFA0C52D6807"]
 			id: "064F13A4B2B7EDFF"
-			rewards: [{
-				id: "09BCAE4B92397289"
-				type: "xp"
-				xp: 95
-			}]
+			rewards: [
+				{
+					id: "09BCAE4B92397289"
+					type: "xp"
+					xp: 95
+				}
+				{
+					count: 4
+					id: "1B0773102B56DE73"
+					item: {
+						count: 1
+						id: "aquamirae:oxyhelium"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0B5F681E405229C7"
 				item: { count: 1, id: "aquamirae:tempest_trident" }
@@ -356,11 +503,22 @@
 		{
 			dependencies: ["0F85AFA0C52D6807"]
 			id: "00716265A04FDDC7"
-			rewards: [{
-				id: "0A4988588B1D1C2F"
-				type: "xp"
-				xp: 95
-			}]
+			rewards: [
+				{
+					id: "0A4988588B1D1C2F"
+					type: "xp"
+					xp: 95
+				}
+				{
+					count: 4
+					id: "30B1338C2A5D98AC"
+					item: {
+						count: 1
+						id: "aquamirae:oxyhelium"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "05A7720480F89E9F"
 				item: { count: 1, id: "aquamirae:terrible_upgrade_smithing_template" }

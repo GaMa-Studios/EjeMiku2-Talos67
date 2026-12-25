@@ -16813,6 +16813,18 @@
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
+  "reforgedfoundations:compressed_coal_block": {
+    "maxWaterDepth": 136,
+    "implosionChance": 0.05
+  },
+  "reforgedfoundations:organic_fluid_block": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "reforgedfoundations:organic_meal_mass": {
+    "maxWaterDepth": 32,
+    "implosionChance": 0.4594535
+  },
   "shaolib_munitions:hellfire_missile_model": {
     "maxWaterDepth": 267,
     "implosionChance": 0.05

@@ -1,10 +1,14 @@
 {
+	autofocus_id: "0BFD61241FD7F4F7"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "engines"
 	group: "5E7A1C0000000002"
 	icon: {
-		id: "loconautics:boiler_tubes"
+		components: {
+			"ftbquests:icon": "ftblibrary:icons/settings_red"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "0BA916B2363F9C71"
 	images: [ ]
@@ -13,11 +17,21 @@
 	quests: [
 		{
 			id: "030F6DB2B7536C19"
-			rewards: [{
-				id: "0AC2B7DA064D6FA1"
-				type: "xp"
-				xp: 45
-			}]
+			rewards: [
+				{
+					id: "0AC2B7DA064D6FA1"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "78DD656515D153E2"
+					item: {
+						count: 1
+						id: "loconautics:industrial_iron_rod"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "0695469C50F2C373"
@@ -57,11 +71,21 @@
 		{
 			dependencies: ["030F6DB2B7536C19"]
 			id: "0014A4E138987513"
-			rewards: [{
-				id: "02DD75D2AECCDE3F"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "02DD75D2AECCDE3F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2A1AA24B66EFC93F"
+					item: {
+						count: 1
+						id: "loconautics:industrial_iron_sheet"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "079A803195D0A373"
@@ -74,11 +98,21 @@
 		{
 			dependencies: ["0014A4E138987513"]
 			id: "08812F0208E8E7E7"
-			rewards: [{
-				id: "088810EF4268A2B5"
-				type: "xp"
-				xp: 55
-			}]
+			rewards: [
+				{
+					id: "088810EF4268A2B5"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "2A70110DF23319D3"
+					item: {
+						count: 1
+						id: "loconautics:industrial_pipe"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "01EF8D8DAF4BEFE1"
@@ -91,11 +125,21 @@
 		{
 			dependencies: ["08812F0208E8E7E7"]
 			id: "02A08FDCE8CB098D"
-			rewards: [{
-				id: "09AA912A1367A003"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "09AA912A1367A003"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "053BA2A2F777F715"
+					item: {
+						count: 1
+						id: "loconautics:boiler_tubes"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0C6FE2A369DB1149"
 				item: { count: 1, id: "loconautics:andesite_plated_firebox" }
@@ -107,11 +151,21 @@
 		{
 			dependencies: ["02A08FDCE8CB098D"]
 			id: "0164DF0988E06B6B"
-			rewards: [{
-				id: "09B8C11118EFC345"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "09B8C11118EFC345"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "1BC46078C8957743"
+					item: {
+						count: 1
+						id: "loconautics:andesite_plated_firebox"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0AF2381FB1912B13"
@@ -176,11 +230,21 @@
 		{
 			dependencies: ["0164DF0988E06B6B"]
 			id: "0AF0BB758F93CE97"
-			rewards: [{
-				id: "04093E463B1BD189"
-				type: "xp"
-				xp: 70
-			}]
+			rewards: [
+				{
+					id: "04093E463B1BD189"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "4485EF3EFF174960"
+					item: {
+						count: 1
+						id: "loconautics:andesite_plated_boiler_body"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0B7493D29123E331"
 				item: { count: 1, id: "loconautics:locomotive_valve" }
@@ -192,11 +256,21 @@
 		{
 			dependencies: ["0AF0BB758F93CE97"]
 			id: "02457CF7BBBE5C33"
-			rewards: [{
-				id: "06D6981BEF6F5075"
-				type: "xp"
-				xp: 75
-			}]
+			rewards: [
+				{
+					id: "06D6981BEF6F5075"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0F6FBF44D79ED8CA"
+					item: {
+						count: 1
+						id: "loconautics:locomotive_valve"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0F9D118CBA94DAD3"
 				item: { count: 1, id: "loconautics:locomotive_gauge" }
@@ -208,11 +282,21 @@
 		{
 			dependencies: ["02A08FDCE8CB098D"]
 			id: "0F2A25799CF78B1B"
-			rewards: [{
-				id: "07C138FCCB3E8EA7"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "07C138FCCB3E8EA7"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "2F7601A141105B6B"
+					item: {
+						count: 1
+						id: "loconautics:locomotive_gauge"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "01793D35636AC3F9"
@@ -251,11 +335,21 @@
 		{
 			dependencies: ["0014A4E138987513"]
 			id: "00DD6F56A5EF3E51"
-			rewards: [{
-				id: "07429A24371A8669"
-				type: "xp"
-				xp: 55
-			}]
+			rewards: [
+				{
+					id: "07429A24371A8669"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "051F8BC1DDBFDCD2"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "041C4D54FA3E3F59"
 				item: { count: 1, id: "loconautics:industrial_fluid_tank" }
@@ -267,11 +361,21 @@
 		{
 			dependencies: ["00DD6F56A5EF3E51"]
 			id: "06B110DEFF02B005"
-			rewards: [{
-				id: "0AD2CE4353F8705F"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "0AD2CE4353F8705F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "28B7ADA0A6B48AD6"
+					item: {
+						count: 1
+						id: "loconautics:industrial_fluid_tank"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0BAD110B27FDC1DB"
 				item: { count: 1, id: "loconautics:industrial_pump" }
@@ -335,11 +439,21 @@
 		}
 		{
 			id: "0F96B041F1C369C3"
-			rewards: [{
-				id: "09762F900B237433"
-				type: "xp"
-				xp: 45
-			}]
+			rewards: [
+				{
+					id: "09762F900B237433"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "1697CDCB261F818D"
+					item: {
+						count: 1
+						id: "loconautics:raw_cerisene"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "03A9B0541011BA69"
@@ -352,11 +466,21 @@
 		{
 			dependencies: ["0F96B041F1C369C3"]
 			id: "0573204FDB91D1E1"
-			rewards: [{
-				id: "0DFC8251DC679F33"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "0DFC8251DC679F33"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "473C70FDB73D3B11"
+					item: {
+						count: 1
+						id: "loconautics:industrial_iron_sheet"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0D9B2E913DF2D167"
@@ -369,11 +493,21 @@
 		{
 			dependencies: ["0573204FDB91D1E1"]
 			id: "0C991FECFD70AE6D"
-			rewards: [{
-				id: "09A3B5EE908A4C5F"
-				type: "xp"
-				xp: 55
-			}]
+			rewards: [
+				{
+					id: "09A3B5EE908A4C5F"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "4D997521107F37B5"
+					item: {
+						count: 1
+						id: "loconautics:industrial_pipe"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0BD5B6C22E5FE1A1"
@@ -386,11 +520,21 @@
 		{
 			dependencies: ["0C991FECFD70AE6D"]
 			id: "06E5C9A1BF599C8D"
-			rewards: [{
-				id: "0F529CF236E2B857"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "0F529CF236E2B857"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3ACE144175ED5ADB"
+					item: {
+						count: 1
+						id: "loconautics:boiler_bogey"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "0C5EF4D7A1A2E3FF"
@@ -403,11 +547,21 @@
 		{
 			dependencies: ["06E5C9A1BF599C8D"]
 			id: "04A0F67CB6A2B3D3"
-			rewards: [{
-				id: "065AD7AD07C814A3"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "065AD7AD07C814A3"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "7DB98F53EDFBF123"
+					item: {
+						count: 1
+						id: "loconautics:brass_plated_firebox"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "0318E99DC009A84D"
@@ -420,11 +574,21 @@
 		{
 			dependencies: ["06E5C9A1BF599C8D"]
 			id: "0BC44DDFF6C021E7"
-			rewards: [{
-				id: "01D7D5A4184ECF95"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "01D7D5A4184ECF95"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "4FAD9D0306FB4BA3"
+					item: {
+						count: 1
+						id: "loconautics:boiler_tubes"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "04E6B3D4540DACB9"
@@ -440,11 +604,21 @@
 				"0BC44DDFF6C021E7"
 			]
 			id: "05FC599E43402BC1"
-			rewards: [{
-				id: "04D8E875BDEDF03B"
-				type: "xp"
-				xp: 70
-			}]
+			rewards: [
+				{
+					id: "04D8E875BDEDF03B"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "755F74F12B065AFC"
+					item: {
+						count: 1
+						id: "loconautics:locomotive_gauge"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "019578B061D0174B"
 				item: { count: 1, id: "let_it_walk:walker_core" }
@@ -534,11 +708,21 @@
 		}
 		{
 			id: "0BFD61241FD7F4F7"
-			rewards: [{
-				id: "091670A25A3C81F7"
-				type: "xp"
-				xp: 45
-			}]
+			rewards: [
+				{
+					id: "091670A25A3C81F7"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "3C703C3E536E2FA0"
+					item: {
+						count: 1
+						id: "loconautics:industrial_iron_rod"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "07E970D1D3DEA8DF"
 				item: { count: 1, id: "tentaworks:tentacle" }
@@ -550,11 +734,21 @@
 		{
 			dependencies: ["0BFD61241FD7F4F7"]
 			id: "027F08E95347F8FB"
-			rewards: [{
-				id: "04E06EF9AE52FC29"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "04E06EF9AE52FC29"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2A6B242146A9A895"
+					item: {
+						count: 1
+						id: "loconautics:industrial_iron_sheet"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0835DEFB88A47A2B"
 				item: { count: 1, id: "tentaworks:actuator" }
@@ -607,11 +801,21 @@
 		}
 		{
 			id: "0D7422EF28F25063"
-			rewards: [{
-				id: "0E717813A67D2C9F"
-				type: "xp"
-				xp: 45
-			}]
+			rewards: [
+				{
+					id: "0E717813A67D2C9F"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "79CABCEC247DB3DA"
+					item: {
+						count: 1
+						id: "loconautics:raw_cerisene"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0B6AC0AA46363255"
 				item: { count: 1, id: "magneutica:gravity_plate" }

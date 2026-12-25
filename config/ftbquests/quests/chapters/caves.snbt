@@ -1,10 +1,14 @@
 {
+	autofocus_id: "0E0F0C3893178FC3"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "caves"
 	group: "5E7A1C0000000003"
 	icon: {
-		id: "alexscaves:sulfur"
+		components: {
+			"ftbquests:icon": "minecraft:item/raw_iron"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "0F668ADF4E0100F5"
 	images: [ ]
@@ -18,11 +22,21 @@
 	quests: [
 		{
 			id: "0A823A26756D0701"
-			rewards: [{
-				id: "0D99CE4DD25F5833"
-				type: "xp"
-				xp: 55
-			}]
+			rewards: [
+				{
+					id: "0D99CE4DD25F5833"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "4283084180E3FEFD"
+					item: {
+						count: 1
+						id: "alexscaves:sulfur_dust"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "00AE60770F8943C7"
@@ -88,11 +102,21 @@
 		{
 			dependencies: ["0A823A26756D0701"]
 			id: "033487DA1FD208F3"
-			rewards: [{
-				id: "08B37498734B62BD"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "08B37498734B62BD"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1AB4A3F57CB4E026"
+					item: {
+						count: 1
+						id: "alexscaves:scrap_metal"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "031F737E93D69465"
@@ -105,11 +129,21 @@
 		{
 			dependencies: ["033487DA1FD208F3"]
 			id: "034D6DEC1F7BC557"
-			rewards: [{
-				id: "02F4D1B810A0B4E9"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "02F4D1B810A0B4E9"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "37226B24B32ECDCC"
+					item: {
+						count: 1
+						id: "alexscaves:uranium_shard"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0676B75885A14907"
@@ -122,11 +156,21 @@
 		{
 			dependencies: ["034D6DEC1F7BC557"]
 			id: "08C19310304B5D1F"
-			rewards: [{
-				id: "0DAE6CDA4ECC3D19"
-				type: "xp"
-				xp: 70
-			}]
+			rewards: [
+				{
+					id: "0DAE6CDA4ECC3D19"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "0356CC5AFE705CF7"
+					item: {
+						count: 1
+						id: "alexscaves:radrock"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "04E4A9091DF506A1"
@@ -139,11 +183,21 @@
 		{
 			dependencies: ["08C19310304B5D1F"]
 			id: "07F1C97E6917F4AD"
-			rewards: [{
-				id: "011DC79CE4A9F521"
-				type: "xp"
-				xp: 75
-			}]
+			rewards: [
+				{
+					id: "011DC79CE4A9F521"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "041761203E494C56"
+					item: {
+						count: 1
+						id: "alexscaves:hazmat_chestplate"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0165383F06146CA7"
 				item: { count: 1, id: "alexscaves:hazmat_mask" }
@@ -180,11 +234,21 @@
 		}
 		{
 			id: "06836CAECEFA3B4B"
-			rewards: [{
-				id: "04FA944DECC008C7"
-				type: "xp"
-				xp: 55
-			}]
+			rewards: [
+				{
+					id: "04FA944DECC008C7"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "0E1096AC32898231"
+					item: {
+						count: 1
+						id: "alexscaves:raw_azure_neodymium"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "039E607423A3B213"
@@ -251,11 +315,21 @@
 		{
 			dependencies: ["06836CAECEFA3B4B"]
 			id: "0988F97BCD94E95F"
-			rewards: [{
-				id: "02A7665F9827DAA3"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "02A7665F9827DAA3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "55F03BC7A0E51E47"
+					item: {
+						count: 1
+						id: "alexscaves:raw_azure_neodymium"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0C0A2C9447B21D73"
@@ -268,11 +342,21 @@
 		{
 			dependencies: ["06836CAECEFA3B4B"]
 			id: "0E0F0C3893178FC3"
-			rewards: [{
-				id: "021BC8DFF780CFE5"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "021BC8DFF780CFE5"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3E60A4415840AF37"
+					item: {
+						count: 1
+						id: "alexscaves:raw_scarlet_neodymium"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "07A6F31AD24AAC89"
@@ -371,11 +455,21 @@
 		}
 		{
 			id: "08EAEAEDF6C75829"
-			rewards: [{
-				id: "0693A323EEC016E1"
-				type: "xp"
-				xp: 55
-			}]
+			rewards: [
+				{
+					id: "0693A323EEC016E1"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "24D8E5385CC92C9D"
+					item: {
+						count: 1
+						id: "alexscaves:sundrop"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "0B0AC39D52FC35F3"
@@ -388,11 +482,21 @@
 		{
 			dependencies: ["08EAEAEDF6C75829"]
 			id: "0D280352F34AE0D7"
-			rewards: [{
-				id: "04205D1946D1A02B"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "04205D1946D1A02B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "307349A393BD558C"
+					item: {
+						count: 1
+						id: "alexscaves:sea_glass_shards"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0D64F49B70EF5569"
 				item: { count: 1, id: "alexscaves:sundrop" }
@@ -404,11 +508,21 @@
 		{
 			dependencies: ["0D280352F34AE0D7"]
 			id: "02038FEBD0AC0B03"
-			rewards: [{
-				id: "0D78BAFE69B2DF3F"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "0D78BAFE69B2DF3F"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "430CB8EA2C10C824"
+					item: {
+						count: 1
+						id: "alexscaves:sulfur"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "00E92BFD39E0A03F"
 				item: { count: 1, id: "alexscaves:block_of_pearl" }
@@ -445,11 +559,21 @@
 		}
 		{
 			id: "0A800F8B9DDAE5B3"
-			rewards: [{
-				id: "012E2AF69F6D7E01"
-				type: "xp"
-				xp: 55
-			}]
+			rewards: [
+				{
+					id: "012E2AF69F6D7E01"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "56A31EFA36C35D7B"
+					item: {
+						count: 1
+						id: "alexscaves:block_of_pearl"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "05463E6E4AE8FEF9"
@@ -570,11 +694,21 @@
 		{
 			dependencies: ["02451AB7AAD2CC2B"]
 			id: "0D8CD97D62C64C49"
-			rewards: [{
-				id: "01783FA74FAB0C6B"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "01783FA74FAB0C6B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0ACCA89DBD7196AD"
+					item: {
+						count: 1
+						id: "alexsmobs:shark_tooth"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "004BEE891F0C3EA9"
@@ -587,11 +721,21 @@
 		{
 			dependencies: ["0D8CD97D62C64C49"]
 			id: "0B1F4F3B11716D07"
-			rewards: [{
-				id: "06D2F932084C3D67"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "06D2F932084C3D67"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "3D1C737688A9F55C"
+					item: {
+						count: 1
+						id: "alexsmobs:fish_bones"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "0C9C834E7255802F"

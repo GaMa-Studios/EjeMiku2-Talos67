@@ -1,10 +1,14 @@
 {
+	autofocus_id: "0181ECF827744099"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ocean"
 	group: "5E7A1C0000000001"
 	icon: {
-		id: "minecraft:heart_of_the_sea"
+		components: {
+			"ftbquests:icon": "ftboceanmobs:drowning_shadows"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "09728FD7DC5394DD"
 	images: [ ]
@@ -50,11 +54,22 @@
 		{
 			dependencies: ["0181ECF827744099"]
 			id: "0837E40D2EC23F0B"
-			rewards: [{
-				id: "022FBE53AB4A9413"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "022FBE53AB4A9413"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "6BA9E4AE0C1028AA"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_crystals"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0336752976A53879"

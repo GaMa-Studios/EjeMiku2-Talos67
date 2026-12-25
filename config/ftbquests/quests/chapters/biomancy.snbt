@@ -1,10 +1,14 @@
 {
+	autofocus_id: "08D99ADF46A3DE65"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "biomancy"
 	group: "5E7A1C0000000003"
 	icon: {
-		id: "biomancy:primal_flesh"
+		components: {
+			"ftbquests:icon": "biomancy:item/fertilizer"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "00CD84D11DB17E41"
 	images: [ ]
@@ -18,11 +22,21 @@
 	quests: [
 		{
 			id: "08D99ADF46A3DE65"
-			rewards: [{
-				id: "00B0C0ECB98C09D1"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "00B0C0ECB98C09D1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5F5C04B64ADE43C0"
+					item: {
+						count: 1
+						id: "biomancy:flesh_bits"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "07862BD523DED321"
 				item: { count: 1, id: "biomancy:guide_book" }
@@ -34,11 +48,21 @@
 		{
 			dependencies: ["08D99ADF46A3DE65"]
 			id: "014CB287015ACFE7"
-			rewards: [{
-				id: "0E8094AA1EBBC875"
-				type: "xp"
-				xp: 55
-			}]
+			rewards: [
+				{
+					id: "0E8094AA1EBBC875"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "4EAD52E5AB47C571"
+					item: {
+						count: 1
+						id: "biomancy:nutrients"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "01DA904E0AC7D9C9"
@@ -51,11 +75,21 @@
 		{
 			dependencies: ["014CB287015ACFE7"]
 			id: "0775DB632B7C6243"
-			rewards: [{
-				id: "03075BCB2488F85B"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "03075BCB2488F85B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "22AAA06ABA446D91"
+					item: {
+						count: 1
+						id: "biomancy:bile"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "0B075AB296FF1883"
@@ -68,11 +102,21 @@
 		{
 			dependencies: ["014CB287015ACFE7"]
 			id: "09E175840E08575D"
-			rewards: [{
-				id: "01EA915F2A29175B"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "01EA915F2A29175B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "50700319ADED48F9"
+					item: {
+						count: 1
+						id: "biomancy:organic_matter"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "09FD7877EF81421B"
@@ -85,11 +129,21 @@
 		{
 			dependencies: ["014CB287015ACFE7"]
 			id: "0B17213460C5DD1F"
-			rewards: [{
-				id: "0A175125306CDE5F"
-				type: "xp"
-				xp: 60
-			}]
+			rewards: [
+				{
+					id: "0A175125306CDE5F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "589F879CC21D5CDC"
+					item: {
+						count: 1
+						id: "biomancy:tough_fibers"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "0BBA8FA66DA99FF5"
@@ -102,11 +156,21 @@
 		{
 			dependencies: ["0B17213460C5DD1F"]
 			id: "073062D0B4FFD54B"
-			rewards: [{
-				id: "0A4DAC07ECECB2BF"
-				type: "xp"
-				xp: 65
-			}]
+			rewards: [
+				{
+					id: "0A4DAC07ECECB2BF"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "35CE8646392A69E0"
+					item: {
+						count: 1
+						id: "biomancy:primordial_core"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0D9B38C7D3F7C8C1"
 				item: { count: 1, id: "biomancy:primordial_cradle" }
@@ -118,11 +182,21 @@
 		{
 			dependencies: ["073062D0B4FFD54B"]
 			id: "08EB38093305AD3F"
-			rewards: [{
-				id: "0663E3286413263D"
-				type: "xp"
-				xp: 70
-			}]
+			rewards: [
+				{
+					id: "0663E3286413263D"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "13593F1FFDA11F99"
+					item: {
+						count: 1
+						id: "biomancy:bio_forge"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0023BEDD0D3A5EF9"
 				item: { count: 1, id: "biomancy:primordial_core" }
@@ -134,11 +208,21 @@
 		{
 			dependencies: ["08EB38093305AD3F"]
 			id: "018E381CD65198CB"
-			rewards: [{
-				id: "0CD1E5DFEEB61A5D"
-				type: "xp"
-				xp: 75
-			}]
+			rewards: [
+				{
+					id: "0CD1E5DFEEB61A5D"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "14A72BB747C00A00"
+					item: {
+						count: 1
+						id: "biomancy:decomposer"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0649E73B19F52199"
 				item: { count: 1, id: "biomancy:bio_forge" }
@@ -150,11 +234,21 @@
 		{
 			dependencies: ["018E381CD65198CB"]
 			id: "0CF22A373262AF69"
-			rewards: [{
-				id: "030524DB92CD5285"
-				type: "xp"
-				xp: 80
-			}]
+			rewards: [
+				{
+					id: "030524DB92CD5285"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3D7895C2C3305F23"
+					item: {
+						count: 1
+						id: "biomancy:digester"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "056C78850772B9AB"
 				item: { count: 1, id: "biomancy:decomposer" }
@@ -166,11 +260,21 @@
 		{
 			dependencies: ["0CF22A373262AF69"]
 			id: "08124601420D9D79"
-			rewards: [{
-				id: "0C6818DB157F5459"
-				type: "xp"
-				xp: 85
-			}]
+			rewards: [
+				{
+					id: "0C6818DB157F5459"
+					type: "xp"
+					xp: 85
+				}
+				{
+					id: "160AAD0FEBB14A4E"
+					item: {
+						count: 1
+						id: "biomancy:bio_lab"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0AE7EBA21324A419"
 				item: { count: 1, id: "biomancy:digester" }
@@ -182,11 +286,21 @@
 		{
 			dependencies: ["08124601420D9D79"]
 			id: "0670D37A2E8F135B"
-			rewards: [{
-				id: "044CCB2C94B20C51"
-				type: "xp"
-				xp: 90
-			}]
+			rewards: [
+				{
+					id: "044CCB2C94B20C51"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "4541527E120704C3"
+					item: {
+						count: 1
+						id: "biomancy:extractor"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0E6FB279BFCDB66F"
 				item: { count: 1, id: "biomancy:bio_lab" }
@@ -198,11 +312,21 @@
 		{
 			dependencies: ["0670D37A2E8F135B"]
 			id: "0C221986602A27EB"
-			rewards: [{
-				id: "0FEA0E10C038FE55"
-				type: "xp"
-				xp: 95
-			}]
+			rewards: [
+				{
+					id: "0FEA0E10C038FE55"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "16C35E00F438AA66"
+					item: {
+						count: 1
+						id: "biomancy:tough_fibers"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "0F887A92634E3031"
 				item: { count: 1, id: "biomancy:extractor" }
@@ -214,11 +338,21 @@
 		{
 			dependencies: ["0CF22A373262AF69"]
 			id: "0535FEE81C16FE95"
-			rewards: [{
-				id: "0001134E5CA5B74F"
-				type: "xp"
-				xp: 85
-			}]
+			rewards: [
+				{
+					id: "0001134E5CA5B74F"
+					type: "xp"
+					xp: 85
+				}
+				{
+					id: "1F5307AD48349485"
+					item: {
+						count: 1
+						id: "biomancy:mineral_fragment"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "0A04FD8CC6C25DAF"
@@ -258,11 +392,21 @@
 		{
 			dependencies: ["0CF22A373262AF69"]
 			id: "056A3AE42B8BCA15"
-			rewards: [{
-				id: "06EAB97E001ECC17"
-				type: "xp"
-				xp: 85
-			}]
+			rewards: [
+				{
+					id: "06EAB97E001ECC17"
+					type: "xp"
+					xp: 85
+				}
+				{
+					id: "703BB5F31B266851"
+					item: {
+						count: 1
+						id: "biomancy:gem_fragments"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "00F4174907E2E647"
@@ -275,11 +419,21 @@
 		{
 			dependencies: ["056A3AE42B8BCA15"]
 			id: "01A6E532DA245847"
-			rewards: [{
-				id: "0703A2D48CF6DE3F"
-				type: "xp"
-				xp: 90
-			}]
+			rewards: [
+				{
+					id: "0703A2D48CF6DE3F"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "3302BB4D6989F24E"
+					item: {
+						count: 1
+						id: "biomancy:primal_flesh"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "0AB0BD272268CC01"
@@ -319,11 +473,21 @@
 		{
 			dependencies: ["018E381CD65198CB"]
 			id: "05E625DAAF8F1991"
-			rewards: [{
-				id: "028092F60870221D"
-				type: "xp"
-				xp: 80
-			}]
+			rewards: [
+				{
+					id: "028092F60870221D"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3A1C2E3FAF3D722F"
+					item: {
+						count: 1
+						id: "biomancy:bio_lantern_blue"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 8L
 				id: "0DFADC677F65D405"
@@ -417,11 +581,21 @@
 		{
 			dependencies: ["018E381CD65198CB"]
 			id: "0BBEC0426B10C2B9"
-			rewards: [{
-				id: "0BA58D51684687A1"
-				type: "xp"
-				xp: 80
-			}]
+			rewards: [
+				{
+					id: "0BA58D51684687A1"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "2B67B81DBC627EF7"
+					item: {
+						count: 1
+						id: "biomancy:acolyte_armor_helmet"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 2L
 				id: "03BF105136C88133"
@@ -490,11 +664,21 @@
 				"01A6E532DA245847"
 			]
 			id: "09B7A851D54BD79D"
-			rewards: [{
-				id: "03ED7C930A62715B"
-				type: "xp"
-				xp: 95
-			}]
+			rewards: [
+				{
+					id: "03ED7C930A62715B"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "27E6C2B6ECAE0B8F"
+					item: {
+						count: 1
+						id: "biomancy:acolyte_armor_chestplate"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "03CC3C44012ADCB3"
 				item: { count: 1, id: "biomancy:acolyte_armor_helmet" }
@@ -506,11 +690,21 @@
 		{
 			dependencies: ["09B7A851D54BD79D"]
 			id: "089E1F9533A92303"
-			rewards: [{
-				id: "0D5893FF544E9BC3"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "0D5893FF544E9BC3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5F299E7CCCB25995"
+					item: {
+						count: 1
+						id: "biomancy:acolyte_armor_boots"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "07E89444AF42912D"
 				item: { count: 1, id: "biomancy:acolyte_armor_chestplate" }
@@ -522,11 +716,21 @@
 		{
 			dependencies: ["089E1F9533A92303"]
 			id: "06D68BC25A77ED41"
-			rewards: [{
-				id: "002249C738AA10AF"
-				type: "xp"
-				xp: 105
-			}]
+			rewards: [
+				{
+					id: "002249C738AA10AF"
+					type: "xp"
+					xp: 105
+				}
+				{
+					id: "24F1945A9607DB57"
+					item: {
+						count: 1
+						id: "biomancy:tough_fibers"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "06221511F43B0FA3"
 				item: { count: 1, id: "biomancy:acolyte_armor_leggings" }
@@ -623,11 +827,21 @@
 		{
 			dependencies: ["0670D37A2E8F135B"]
 			id: "005B77733AB7D45B"
-			rewards: [{
-				id: "03E74693BFFDE843"
-				type: "xp"
-				xp: 95
-			}]
+			rewards: [
+				{
+					id: "03E74693BFFDE843"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "4D022344A07F017E"
+					item: {
+						count: 1
+						id: "biomancy:cleansing_serum"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "08ABB2A27712F5E7"
 				item: { count: 1, id: "biomancy:cleansing_serum" }
@@ -697,11 +911,21 @@
 				"08124601420D9D79"
 			]
 			id: "070C490D4F649627"
-			rewards: [{
-				id: "04C27D52FE0B31C1"
-				type: "xp"
-				xp: 90
-			}]
+			rewards: [
+				{
+					id: "04C27D52FE0B31C1"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "4478B482C234BC60"
+					item: {
+						count: 1
+						id: "biomancy:nutrient_paste"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "00D552A8B6DED353"

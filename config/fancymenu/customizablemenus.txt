@@ -3,12 +3,3 @@ type = customizablemenus
 net.minecraft.client.gui.screens.TitleScreen {
 }
 
-net.minecraft.client.gui.screens.worldselection.SelectWorldScreen {
-}
-
-net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen {
-}
-
-dev.ftb.mods.ftblibrary.ui.ScreenWrapper {
-}
-
