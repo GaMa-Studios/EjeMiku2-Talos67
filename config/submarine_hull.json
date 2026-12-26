@@ -11313,6 +11313,10 @@
     "maxWaterDepth": 15,
     "implosionChance": 0.6
   },
+  "ldlib2:renderer_block": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.5
+  },
   "let_it_walk:climbing_foot": {
     "maxWaterDepth": 81,
     "implosionChance": 0.28040898
@@ -16825,6 +16829,34 @@
     "maxWaterDepth": 32,
     "implosionChance": 0.4594535
   },
+  "sable_schematic_api:blueprint_cannon": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "sable_schematic_api:blueprint_table": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
+  "sable_schematic_api:film_printer": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "sable_schematic_api:projector": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "sable_schematic_api:projector_base": {
+    "maxWaterDepth": 82,
+    "implosionChance": 0.27459225
+  },
+  "sable_schematic_api:projector_screen": {
+    "maxWaterDepth": 56,
+    "implosionChance": 0.40703806
+  },
+  "sable_schematic_api:projector_screen_locator": {
+    "maxWaterDepth": 56,
+    "implosionChance": 0.40703806
+  },
   "shaolib_munitions:hellfire_missile_model": {
     "maxWaterDepth": 267,
     "implosionChance": 0.05
@@ -17212,6 +17244,158 @@
   "simulated:yellow_symmetric_sail": {
     "maxWaterDepth": 40,
     "implosionChance": 0.39013878
+  },
+  "synaxis:anchor": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:camera": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_bool_constant": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_bus": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_compose_vec3": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_constant": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_flexible_boolean": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_flip_flop": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_function_dispatch": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_imu": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_input_port": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_logic_gate": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_low_pass": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_luacuit": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_mux2": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_output_port": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_pid_controller": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_plant_proxy": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_real_comparator": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_real_constant": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_shifter": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_split_vec3": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_vector_adapter": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:cimulink_weighted_sum": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:circuit": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:circuit_diagram": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:compact_flap": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:constraint_anchor": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:control_chair": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:dynamic_joint_motor": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:dynamic_revolute_motor": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:hydraulic_linear_actuator": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:jet": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:jet_rudder": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:kinetic_resistor": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:propeller": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:propeller_blade": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
+  },
+  "synaxis:tweakerminal": {
+    "maxWaterDepth": 104,
+    "implosionChance": 0.107561275
   },
   "tentaworks:copper_tentacle_rig": {
     "maxWaterDepth": 85,

@@ -1,0 +1,338 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2"
+	group: "662D5C48EA6EDE1D"
+	id: "1611370A3F24486E"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"01E8CBFF44DD8B7C"
+				"632CE179D1A14431"
+			]
+			id: "157ED035624736CB"
+			tasks: [{
+				entity: "alexsmobs:sea_bear"
+				id: "3C441CBE877D5553"
+				type: "kill"
+				value: 10L
+			}]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2B4DBD4BCEDAA43F"]
+			id: "3F798C629152B768"
+			tasks: [{
+				id: "53801BACF10EBF5E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 10L
+				to_observe: "aquamirae:eel"
+				type: "observation"
+			}]
+			x: -6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["176CD32C8127CFC6"]
+			id: "01E8CBFF44DD8B7C"
+			tasks: [{
+				id: "4C0DCE306311676F"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "hybrid_aquatic:giant_clam"
+				type: "observation"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["157ED035624736CB"]
+			id: "4C1328F25CCB0B3A"
+			tasks: [{
+				id: "19A8D4A714CC9CA1"
+				interaction_type: "block"
+				to_interact: "vista:viewfinder"
+				type: "interaction"
+			}]
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0EB8243E55C02FF1"]
+			id: "176CD32C8127CFC6"
+			tasks: [{
+				count: 8L
+				id: "4C5E255FB55540FB"
+				item: { count: 1, id: "hybrid_aquatic:depth_charge" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["02EDDF157DF06EE4"]
+			id: "6A0951FEC0F83C5A"
+			tasks: [{
+				entity: "alexscaves:hullbreaker"
+				id: "7ACAB4AA8408794A"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["54A6455540BF92E0"]
+			id: "632CE179D1A14431"
+			tasks: [{
+				id: "6E7CDE7CFA7703D2"
+				item: { count: 1, id: "tentaworks:netherite_tentacle_rig" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.5d
+		}
+		{
+			id: "3ED0003BA7FC8CB0"
+			tasks: [{
+				id: "6531C450A8FC4AF1"
+				type: "checkmark"
+			}]
+			x: -15.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["176CD32C8127CFC6"]
+			id: "143F112640917C2A"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "7D28E8187AA73359"
+				ignore_dimension: false
+				position: [I;
+					0
+					0
+					0
+				]
+				size: [I;
+					1
+					1
+					1
+				]
+				type: "location"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["61F83D1A8D51E975"]
+			id: "6AFAB5DA99CDA987"
+			tasks: [{
+				id: "5945A2B96DC2362D"
+				stat: "minecraft:mob_kills"
+				type: "stat"
+				value: 10
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6AFAB5DA99CDA987"]
+			id: "02EDDF157DF06EE4"
+			tasks: [{
+				advancement: "aquamirae:adventure/encounter_the_shipbreaker"
+				criterion: "ОСТОРОЖНО КЛАСС "
+				id: "24DC97B28069138D"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B62015800B2A520"]
+			id: "0EB8243E55C02FF1"
+			tasks: [{
+				id: "5DDE9101F179787F"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			id: "4D82E6968D4EC203"
+			tasks: [{
+				id: "7CCE01A8569F8512"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4D82E6968D4EC203"]
+			id: "0B62015800B2A520"
+			tasks: [{
+				id: "054DE182761941AA"
+				observation_type: "block"
+				observe_type: 0
+				timer: 10L
+				to_observe: "hybrid_aquatic:delesseria"
+				type: "observation"
+			}]
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"53AA49319E04B6F5"
+				"4C1328F25CCB0B3A"
+			]
+			id: "002DEA338C184E83"
+			tasks: [
+				{
+					entity: "hybrid_aquatic:shell_beast"
+					id: "0BBAAB9BBAC1B1CF"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "hybrid_aquatic:ominous_conch"
+					criterion: ""
+					id: "1D0237439BB8C0FA"
+					type: "advancement"
+				}
+			]
+			x: -10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["143F112640917C2A"]
+			id: "54A6455540BF92E0"
+			tasks: [{
+				id: "71C757EE9A3851D5"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "aquamirae:wisteria_niveis"
+				type: "observation"
+			}]
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4D82E6968D4EC203"]
+			id: "61F83D1A8D51E975"
+			tasks: [{
+				id: "4759FA8797D6F876"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 10L
+				to_observe: "minecraft:glow_squid"
+				type: "observation"
+			}]
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"53AA49319E04B6F5"
+				"4C1328F25CCB0B3A"
+			]
+			id: "5E17B51C3F83BDA5"
+			tasks: [
+				{
+					entity: "hybrid_aquatic:karcinogen"
+					id: "04FDBE4F1A45F992"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "2AB09A65226A1530"
+					item: { count: 1, id: "hybrid_aquatic:ominous_hook" }
+					type: "item"
+				}
+			]
+			x: -8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F798C629152B768"]
+			id: "4DB3CE65FB4C63AF"
+			tasks: [{
+				id: "4954AE830E2B4FCA"
+				stat: "minecraft:walk_under_water_one_cm"
+				type: "stat"
+				value: 1000
+			}]
+			x: -10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6A0951FEC0F83C5A"]
+			id: "58FA736335372D47"
+			tasks: [{
+				advancement: "hybrid_aquatic:nautilus_shell"
+				criterion: ""
+				id: "5D9A4786C117DF40"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A0951FEC0F83C5A"]
+			id: "2B4DBD4BCEDAA43F"
+			tasks: [
+				{
+					id: "7877848C171EEF89"
+					item: { count: 1, id: "create:netherite_diving_helmet" }
+					type: "item"
+				}
+				{
+					id: "0069CDDFCF6D10AE"
+					item: { count: 1, id: "create:netherite_diving_boots" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"4DB3CE65FB4C63AF"
+				"58FA736335372D47"
+			]
+			id: "53AA49319E04B6F5"
+			tasks: [{
+				id: "009370779873DBF5"
+				stat: "minecraft:mob_kills"
+				type: "stat"
+				value: 100
+			}]
+			x: -8.5d
+			y: 3.5d
+		}
+		{
+			id: "01412FD839DF7138"
+			tasks: [{
+				id: "334E50CC56485998"
+				type: "checkmark"
+			}]
+			x: -13.0d
+			y: 3.0d
+		}
+		{
+			id: "60C45C3FA519568D"
+			tasks: [{
+				id: "4DEBDF69C7C2F492"
+				type: "checkmark"
+			}]
+			x: -13.0d
+			y: -1.0d
+		}
+	]
+}

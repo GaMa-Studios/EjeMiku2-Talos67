@@ -5,7 +5,7 @@
 	#For photosensitive or epileptic players: the Industrial Alarm
 	#no longer throws its coloured flashing light, only normal Minecraft light.
 	#Other coloured lights are not affected.
-	photosensitiveMode = false
+	photosensitiveMode = true
 	#Tunnel vision and a racing heartbeat while the hull is under too much pressure,
 	#growing until the implosion.
-	pressureEffects = false
+	pressureEffects = true

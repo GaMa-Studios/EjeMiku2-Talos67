@@ -1,0 +1,467 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1"
+	group: "662D5C48EA6EDE1D"
+	id: "2E2507F572408C40"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"!ftbquests:icon": { }
+					"ftbquests:entity_face": "aquaculture:atlantic_herring"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "514830CF17307092"
+			tasks: [{
+				id: "243B9E237CC3635A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["514830CF17307092"]
+			dependency_requirement: "all_started"
+			icon: {
+				id: "alexsmobs:echolocator"
+			}
+			id: "05E3ADF55BE3521E"
+			size: 1.0d
+			tasks: [{
+				id: "70EB58E8FFDD637D"
+				structure: "minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["514830CF17307092"]
+			icon: {
+				id: "alexsmobs:echolocator"
+			}
+			id: "734F3CD2BEE2888F"
+			size: 1.0d
+			tasks: [{
+				id: "3B29789A2EA078C2"
+				structure: "minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["514830CF17307092"]
+			icon: {
+				id: "alexsmobs:echolocator"
+			}
+			id: "384230FD7DA41C5F"
+			tasks: [{
+				id: "0E3C181AB9FFE6DB"
+				structure: "minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["514830CF17307092"]
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/misc/underwater.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "59FFF69F7FF7D8A2"
+			tasks: [{
+				id: "5BF6EBE881E36BD3"
+				stat: "minecraft:swim_one_cm"
+				type: "stat"
+				value: 1000
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["666BA5D8F5814213"]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "0682D819977AB985"
+			tasks: [
+				{
+					id: "147A22D2F0BA0516"
+					type: "checkmark"
+				}
+				{
+					id: "64C1EE12F506DC71"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1000000
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"59FFF69F7FF7D8A2"
+				"384230FD7DA41C5F"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "627F6B064A826CA4"
+			tasks: [{
+				id: "6C5A17B545809168"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["734F3CD2BEE2888F"]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "6A556A4A47CD5F01"
+			tasks: [{
+				id: "73DD5E69B231BEB8"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"1472F5EF668FA2F5"
+				"1F1F4BA8FFB14B4F"
+			]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "04002B99A67F49AD"
+			tasks: [{
+				id: "75417049BAD85FDE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4376E66BF771AC2B"]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "7E1315A5AAF9E15B"
+			tasks: [{
+				id: "552582E62793B288"
+				stat: "minecraft:mob_kills"
+				type: "stat"
+				value: 100
+			}]
+			x: -5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3D884E19FDEF051B"]
+			icon: {
+				id: "alexsmobs:echolocator"
+			}
+			id: "4C5F8ECD297C931F"
+			tasks: [{
+				id: "26D069413C7796D9"
+				structure: "minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4376E66BF771AC2B"]
+			icon: {
+				components: {
+					"!ftbquests:icon": { }
+					"ftbquests:entity_face": "minecraft:guardian"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7D832C3E98BBA3FC"
+			tasks: [{
+				id: "72CADAD928B4457D"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 10L
+				to_observe: "minecraft:guardian"
+				type: "observation"
+			}]
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["172F0F0CA7BFF866"]
+			icon: {
+				id: "alexsmobs:echolocator"
+			}
+			id: "101EB06D758628AE"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "709B2F0D7D0E04F5"
+				ignore_dimension: false
+				position: [I;
+					0
+					0
+					0
+				]
+				size: [I;
+					1
+					1
+					1
+				]
+				type: "location"
+			}]
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["172F0F0CA7BFF866"]
+			icon: {
+				id: "alexsmobs:echolocator"
+			}
+			id: "1601219A15E375F3"
+			tasks: [{
+				id: "3AF7A7853FA6841C"
+				structure: "minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: -1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["05E3ADF55BE3521E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:block/glow_item_frame"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5CC792EE7F444457"
+			tasks: [{
+				id: "538CBC60B4158CEA"
+				points: false
+				type: "xp"
+				value: 20L
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["666BA5D8F5814213"]
+			icon: {
+				id: "alexsmobs:echolocator"
+			}
+			id: "29DCC552FEDC2555"
+			tasks: [{
+				id: "140D979E235C8FB0"
+				structure: "minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4376E66BF771AC2B"]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "1FB7205419384D7B"
+			tasks: [{
+				id: "326F1DA84C4774F1"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["42C6705EB708E12E"]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "3D884E19FDEF051B"
+			tasks: [{
+				id: "4334653C9F138AF2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["666BA5D8F5814213"]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "116819BFEABE9935"
+			tasks: [{
+				id: "2460FBB6DC70CCA1"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"101EB06D758628AE"
+				"1601219A15E375F3"
+			]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "2AC809CFF03F6EF4"
+			tasks: [{
+				id: "3667079CEC75C304"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["04002B99A67F49AD"]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "42C6705EB708E12E"
+			tasks: [{
+				id: "2D53AB3B0A7C859D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6A556A4A47CD5F01"]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "666BA5D8F5814213"
+			tasks: [{
+				id: "4B3BFDCFED1AE5FC"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"390EAC44A337898D"
+				"4C5F8ECD297C931F"
+			]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "0A8EFD5E376F84F0"
+			tasks: [{
+				id: "6C353D28104BCE08"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["627F6B064A826CA4"]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "172F0F0CA7BFF866"
+			tasks: [{
+				id: "30B6C587D73BBD81"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["514830CF17307092"]
+			icon: {
+				id: "minecraft:netherite_ingot"
+			}
+			id: "1472F5EF668FA2F5"
+			tasks: [{
+				id: "398810EF56BD0F82"
+				observation_type: "block"
+				observe_type: 0
+				timer: 10L
+				to_observe: "minecraft:ancient_debris"
+				type: "observation"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["514830CF17307092"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "1F1F4BA8FFB14B4F"
+			tasks: [{
+				id: "5BC04CE7DEC040CD"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "minecraft:amethyst_cluster"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			id: "1B7AE4D05D947B00"
+			tasks: [{
+				id: "42F5AAB49490006A"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5CC792EE7F444457"]
+			icon: {
+				id: "ftbquests:task_screen_configurator"
+			}
+			id: "4376E66BF771AC2B"
+			tasks: [{
+				id: "437D91938FF4FAAD"
+				type: "checkmark"
+			}]
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3D884E19FDEF051B"]
+			icon: {
+				id: "create:clipboard"
+			}
+			id: "390EAC44A337898D"
+			tasks: [
+				{
+					id: "06E2710FCE6D4E6D"
+					interaction_type: "block"
+					to_interact: "simulated:physics_assembler"
+					type: "interaction"
+				}
+				{
+					id: "2CE3DF8E9E7AD210"
+					item: { count: 1, id: "simulated:honey_glue" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.0d
+		}
+	]
+}

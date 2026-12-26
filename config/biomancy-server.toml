@@ -42,3 +42,8 @@
 		# Default: 0.25
 		# Range: 0.01 ~ 100.0
 		scaleStep = 0.25
+
+[transliteration]
+	#Determines if clients (afflicted by primordial infestation) transliterate non-latin characters before sending text (chat messages, sign editing, item renaming) to the server.
+	#Disabling this feature makes only sense if you use a resource pack that expands the 'Caro Invitica' font with the missing non-latin characters from your language.
+	doTransliteration = true
